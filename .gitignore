@@ -1,0 +1,14 @@
+node_modules/
+dist/
+backend/.env
+backend/data/
+
+# Packages made for the server (copied with WinSCP)
+deploy/
+
+# Local backups made before changes (not part of the code)
+_backup/
+# Local Claude Code settings
+.claude/settings.local.json
+# Packed copies (238 MB control-tower.zip): too big for git
+services/*.zip

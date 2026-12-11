@@ -1,0 +1,24 @@
+# Downloaded libraries (re-created with pnpm install)
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Secrets: never commit real passwords
+.env
+.env.*
+!.env.example
+
+# Local file storage used during development
+storage/
+
+# Logs and system files
+*.log
+Thumbs.db
+.DS_Store
+
+# Prisma generated client (re-created by "prisma generate")
+packages/db/src/generated/

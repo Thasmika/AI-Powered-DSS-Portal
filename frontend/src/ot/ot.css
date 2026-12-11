@@ -1,0 +1,120 @@
+/* Module 1.3 - OT Recovery, Claim & Demurrage.
+   The report sheet keeps the layout of the Excel report it replaces: yellow header bands,
+   grey calculated rows (sunk into the sheet), white cells each site person fills in. */
+
+/* ---------- sign-in page opened from the shared link (#/ot) ---------- */
+.ot-login { position: relative; min-height: 100vh; display: grid; place-items: center; padding: 24px 16px; background: #fff; overflow: hidden; perspective: 1100px; }
+.ot-cartons { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 0; }
+.ot-login-card {
+  position: relative; z-index: 1; width: min(400px, 100%); display: grid; gap: 6px; padding: 32px 30px 26px;
+  background: rgba(255, 255, 255, 0.95); border: 1px solid #eadfd6; border-radius: 14px;
+  backdrop-filter: blur(10px) saturate(1.2);
+  box-shadow: 0 1px 0 #fff inset, 0 2px 4px rgba(60, 30, 10, 0.06), 0 18px 40px rgba(60, 30, 10, 0.14), 0 40px 80px rgba(245, 124, 0, 0.14);
+  transform-style: preserve-3d; transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform 0.25s ease-out;
+  animation: otCardIn 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes otCardIn { from { opacity: 0; transform: translateY(40px) rotateX(18deg) scale(0.96); } }
+.ot-login-logo { display: block; width: 200px; height: auto; margin-bottom: 8px; transform: translateZ(46px); }
+.ot-login-card h1 { font-size: 23px; line-height: 1.2; margin-top: 10px; transform: translateZ(24px); }
+.ot-login-card > .muted { margin: 2px 0 6px; transform: translateZ(24px); }
+.ot-login-card .field { margin-top: 8px; transform: translateZ(14px); }
+.ot-login-card .field input { min-width: 0; width: 100%; }
+.ot-login-card .btn.primary {
+  margin-top: 16px; transform: translateZ(14px); background: linear-gradient(#ff9a3c, #e06900);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.25) inset, 0 2px 0 #b35400, 0 8px 18px rgba(224, 105, 0, 0.32);
+}
+.ot-login-card .btn.primary:active { transform: translateZ(14px) translateY(2px); box-shadow: 0 1px 0 rgba(255, 255, 255, 0.2) inset, 0 0 0 #b35400, 0 2px 6px rgba(224, 105, 0, 0.3); }
+.ot-login-card .fine { margin-top: 10px; }
+.ot-login-card .alert, .ot-login-card .note { margin: 6px 0 0; }
+
+/* ---------- report page ---------- */
+.ot .page-head h1 { font-size: 24px; }
+.ot-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.ot-toolbar select { font-weight: 600; min-width: 210px; padding: 9px 10px; }
+.ot-state { font-size: 11.5px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 3px 10px; border-radius: 99px; background: var(--brand-soft); color: var(--brand-deep); }
+.ot-state.locked { background: var(--red-soft); color: var(--red); }
+.ot-live { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.ot-live i { width: 8px; height: 8px; border-radius: 50%; background: #22a35a; animation: otPulse 2s infinite; }
+.ot-live.off i { background: var(--red); animation: none; }
+@keyframes otPulse { 0% { box-shadow: 0 0 0 0 rgba(34, 163, 90, 0.5); } 70% { box-shadow: 0 0 0 8px rgba(34, 163, 90, 0); } 100% { box-shadow: 0 0 0 0 rgba(34, 163, 90, 0); } }
+.ot-actions { margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px; }
+
+.ot-sheet {
+  background: #fff; border: 1px solid #ece6e1; border-radius: 16px; padding: 22px 22px 16px; min-width: 0;
+  box-shadow: 0 1px 1px rgba(60, 30, 10, 0.04), 0 6px 14px rgba(60, 30, 10, 0.06), 0 24px 50px rgba(60, 30, 10, 0.08);
+  transform-origin: 50% 0;
+}
+.ot-sheet.enter { animation: otSheetIn 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes otSheetIn { from { opacity: 0; transform: perspective(1600px) translateY(24px) rotateX(8deg); } }
+.ot-letter { margin: 0 0 10px; font-size: 14.5px; }
+.ot-title { font-size: 14px; margin: 16px 0 6px; }
+.ot-legend { margin: 12px 0 0; color: var(--muted); font-size: 12px; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.ot-sw { display: inline-block; width: 14px; height: 14px; border: 1px solid #b9b2ac; vertical-align: -2px; }
+.ot-sw.grey { background: #dcdfdd; }
+
+.ot-table { border-collapse: collapse; min-width: 100%; font-size: 13.5px; font-variant-numeric: tabular-nums; font-family: Calibri, 'Segoe UI', Arial, sans-serif; }
+.ot-table th, .ot-table td { border: 1px solid #a9a39e; padding: 0; height: 27px; vertical-align: middle; }
+.ot-table .lbl { text-align: left; padding: 3px 9px; white-space: nowrap; min-width: 290px; position: sticky; left: 0; z-index: 2; background: #fff; font-weight: 400; }
+.ot-table .people th { border: 0; border-bottom: 1px solid #a9a39e; font-weight: 400; text-align: left; padding: 2px 9px; background: #fff; }
+.ot-table .you { display: inline-block; margin-left: 6px; font-size: 10.5px; font-weight: 800; letter-spacing: 0.05em; color: #fff; background: var(--brand); border-radius: 4px; padding: 0 5px; box-shadow: 0 2px 0 var(--brand-deep), 0 4px 10px rgba(245, 124, 0, 0.35); }
+.ot-table .band th {
+  background: linear-gradient(#ffd75e, #ffc000 55%, #e9ae00); font-weight: 700; text-align: center; padding: 3px 9px; min-width: 150px;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.55) inset, 0 -1px 0 rgba(150, 100, 0, 0.25) inset; text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+.ot-table .band th.lbl { background: linear-gradient(#ffd75e, #ffc000 55%, #e9ae00); text-align: center; }
+.ot-table tr.auto td, .ot-table tr.auto th { background: linear-gradient(#d4d8d6, #e0e3e1 40%, #e3e6e4); box-shadow: inset 0 2px 3px rgba(20, 40, 30, 0.1); }
+.ot-table tr.spacer td, .ot-table tr.spacer th { height: 20px; }
+.ot-table .gap td { border: 0; height: 18px; background: transparent; }
+.ot-table td.num { text-align: right; padding: 3px 9px; white-space: nowrap; }
+.ot-table td.mid { text-align: center; padding: 3px 9px; }
+.ot-table td.txt { text-align: left; padding: 3px 9px; white-space: pre-wrap; max-width: 260px; }
+.ot-table td.note { font-style: italic; color: var(--muted); font-size: 12.5px; white-space: normal; }
+.ot-table .bad { color: var(--red); }
+.ot-table .sub { display: block; font-size: 11.5px; color: var(--muted); font-style: italic; white-space: normal; line-height: 1.25; text-align: left; margin-top: 2px; }
+.ot-table .mine { box-shadow: inset 2px 0 0 var(--brand), inset -2px 0 0 var(--brand); }
+.ot-table tr:not(.auto) td.mine { background: #fffaf5; }
+.ot-table .band th.mine { box-shadow: inset 2px 0 0 var(--brand), inset -2px 0 0 var(--brand), inset 0 2px 0 var(--brand); }
+.ot-table tfoot td { border: 0; padding: 6px 9px 0; font-size: 11.5px; color: var(--muted); vertical-align: top; white-space: normal; height: auto; }
+.ot-table.enter tbody tr { animation: otRowIn 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: calc(var(--i, 0) * 22ms); }
+@keyframes otRowIn { from { opacity: 0; transform: translateY(8px); } }
+
+.ot-in { display: block; width: 100%; min-width: 140px; min-height: 27px; border: 0; padding: 3px 9px; background: transparent; text-align: right; font: inherit; color: inherit; border-radius: 0; transition: transform 0.15s, box-shadow 0.15s, background 0.3s; }
+.ot-in.text { text-align: left; }
+textarea.ot-in { resize: vertical; text-align: left; line-height: 1.3; overflow: hidden; }
+.ot-in:hover { background: #fff6ef; }
+.ot-in:focus { outline: 2px solid var(--brand); outline-offset: -2px; background: #fff; position: relative; z-index: 4; transform: translateY(-2px) scale(1.03); box-shadow: 0 8px 18px rgba(245, 124, 0, 0.25), 0 2px 0 var(--brand-deep); border-radius: 3px; }
+.ot-in.saving { background: #fffbe6; }
+.ot-in.saved { background: #eaf7ef; animation: otSaved 0.9s ease; }
+.ot-in.failed { background: var(--red-soft); outline: 2px solid var(--red); outline-offset: -2px; }
+@keyframes otSaved { 0% { box-shadow: 0 0 0 0 rgba(34, 163, 90, 0.5); } 100% { box-shadow: 0 0 0 10px rgba(34, 163, 90, 0); } }
+.ot-table td.bump { animation: otBump 0.7s ease; }
+@keyframes otBump { 30% { color: var(--brand-deep); text-shadow: 0 0 8px rgba(245, 124, 0, 0.4); } }
+.ot-table td.remote { animation: otRemote 2.4s ease; }
+@keyframes otRemote { 0%, 30% { background-color: #fff2cc; box-shadow: inset 0 0 0 2px #ffc000; } 100% { box-shadow: inset 0 0 0 0 transparent; } }
+
+.ot-toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 130; background: #1c1917; color: #fff; padding: 10px 16px; border-radius: 10px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25); max-width: calc(100vw - 32px); animation: otToast 0.3s ease; }
+.ot-toast.err { background: var(--red); }
+@keyframes otToast { from { opacity: 0; transform: translate(-50%, 14px); } }
+
+/* ---------- manage page ---------- */
+.ot-manage .rtable input[type='text'], .ot-manage .rtable input[type='password'], .ot-manage .rtable select { width: 100%; min-width: 110px; border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; background: #fff; text-align: left; }
+.ot-manage .rtable td { white-space: normal; }
+.ot-manage .row-actions { display: flex; gap: 6px; justify-content: flex-end; flex-wrap: wrap; }
+.ot-add { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-top: 16px; }
+.ot-add .field input, .ot-add .field select { min-width: 150px; }
+.ot-link { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.ot-link input { flex: 1; min-width: 240px; border: 1px solid var(--brand-line); border-radius: 10px; padding: 9px 12px; background: var(--brand-soft); font-weight: 600; color: var(--brand-deep); }
+
+@media (max-width: 720px) {
+  .ot-actions { margin-left: 0; }
+  .ot-table .lbl { min-width: 200px; white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ot-login-card, .ot-sheet.enter, .ot-table.enter tbody tr, .ot-in, .ot-table td.bump, .ot-table td.remote { animation: none !important; transition: none !important; }
+  .ot-login-card { transform: none !important; }
+}
+
+/* sidebar: who is signed in to Module 1.3 (portal users sign in to 1.3 separately) */
+.ot-signed { display: grid; gap: 4px; padding: 10px 12px; border-radius: 12px; background: var(--brand-soft); border: 1px solid var(--brand-line); }
+.ot-signed strong { font-size: 13px; color: var(--brand-deep); }
+.ot-signed .btn { margin-top: 4px; }

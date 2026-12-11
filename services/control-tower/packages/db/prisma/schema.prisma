@@ -1,0 +1,1004 @@
+generator client {
+  provider            = "prisma-client"
+  output              = "../src/generated/prisma"
+  moduleFormat        = "esm"
+  importFileExtension = "js"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+/// Module registry (BRS PLT-02). One row per module, e.g. SOP Workflow Management.
+model Module {
+  id                  Int                  @id @default(autoincrement())
+  key                 String               @unique @db.VarChar(50)
+  name                String               @db.VarChar(100)
+  description         String?              @db.VarChar(500)
+  isEnabled           Boolean              @default(true)
+  sortOrder           Int                  @default(0)
+  createdAt           DateTime             @default(now())
+  updatedAt           DateTime             @updatedAt
+  workItems           WorkItem[]
+  reports             Report[]
+  workflowDefinitions WorkflowDefinition[]
+
+  @@map("modules")
+}
+
+/// Common work item shared by every module (BRS PLT-04). My Tasks, queues and dashboards
+/// read this table, so a later module only adds rows here. The SOP workflow keeps it in step
+/// with its current stage inside the same transaction.
+model WorkItem {
+  id             Int        @id @default(autoincrement())
+  moduleId       Int
+  module         Module     @relation(fields: [moduleId], references: [id])
+  itemType       String     @db.VarChar(50)
+  referenceCode  String     @unique @db.VarChar(100)
+  title          String     @db.VarChar(255)
+  status         String     @db.VarChar(30)
+  currentStage   String?    @db.VarChar(50)
+  dueAt          DateTime?
+  warehouseId    Int?
+  warehouse      Warehouse? @relation(fields: [warehouseId], references: [id])
+  clientId       Int?
+  client         Client?    @relation(fields: [clientId], references: [id])
+  /// The team that owns the current stage: DSS, MBD or OPS.
+  teamKey        String?    @db.VarChar(10)
+  assigneeUserId Int?
+  assignee       User?      @relation("WorkItemAssignee", fields: [assigneeUserId], references: [id])
+  workflow       Workflow?
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+
+  @@index([moduleId, status])
+  @@index([assigneeUserId, status])
+  @@index([teamKey, status])
+  @@index([warehouseId])
+  @@index([clientId])
+  @@map("work_items")
+}
+
+/// Audit trail (BRS PLT-08). Rows are only ever added, never changed or deleted.
+/// Enforced by the database triggers audit_logs_no_update and audit_logs_no_delete (D7).
+/// actorUserId is empty for actions done by the system set-up or an unknown caller.
+/// The actor link is Restrict on purpose: MySQL does not run triggers for changes made
+/// by a foreign key (SET NULL, CASCADE), so any other setting could alter audit rows.
+model AuditLog {
+  id          Int      @id @default(autoincrement())
+  occurredAt  DateTime @default(now())
+  actorUserId Int?
+  actor       User?    @relation(fields: [actorUserId], references: [id], onDelete: Restrict, onUpdate: Restrict)
+  action      String   @db.VarChar(50)
+  entityType  String   @db.VarChar(50)
+  entityId    String   @db.VarChar(100)
+  beforeValue Json?
+  afterValue  Json?
+  ipAddress   String?  @db.VarChar(45)
+
+  @@index([entityType, entityId])
+  @@index([occurredAt])
+  @@map("audit_logs")
+}
+
+/// Background job queue read by the worker (decision: MySQL instead of Redis).
+model Job {
+  id          Int       @id @default(autoincrement())
+  type        String    @db.VarChar(100)
+  payload     Json
+  status      JobStatus @default(PENDING)
+  attempts    Int       @default(0)
+  maxAttempts Int       @default(5)
+  runAt       DateTime  @default(now())
+  lockedAt    DateTime?
+  lockedBy    String?   @db.VarChar(100)
+  lastError   String?   @db.Text
+  dedupeKey   String?   @unique @db.VarChar(191)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@index([status, runAt])
+  @@map("jobs")
+}
+
+enum JobStatus {
+  PENDING
+  RUNNING
+  DONE
+  FAILED
+}
+
+// ---------------------------------------------------------------------------
+// Step 2: Access (Step 2 guide section 5)
+// ---------------------------------------------------------------------------
+
+/// LOCAL = e-mail and password. MICROSOFT = single sign-on, added later (C-01).
+/// DSS_PORTAL = signed in through the EFL DSS Portal (Module 3).
+enum AuthProvider {
+  LOCAL
+  MICROSOFT
+  DSS_PORTAL
+}
+
+enum GrantEffect {
+  GRANT
+  REVOKE
+}
+
+enum TokenPurpose {
+  INVITE
+  RESET
+}
+
+/// DSS, MBD, OPS and Internal reviewers. The team lead receives overdue notices (A-18).
+model Team {
+  id         Int      @id @default(autoincrement())
+  key        String   @unique @db.VarChar(30)
+  name       String   @db.VarChar(100)
+  isActive   Boolean  @default(true)
+  leadUserId Int?
+  lead       User?    @relation("TeamLead", fields: [leadUserId], references: [id])
+  members    User[]   @relation("TeamMembers")
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@map("teams")
+}
+
+/// The seven roles (Decision Log C-19). Created by the seed, not edited on screen.
+model Role {
+  id           Int               @id @default(autoincrement())
+  key          String            @unique @db.VarChar(30)
+  name         String            @db.VarChar(100)
+  description  String?           @db.VarChar(500)
+  users        UserRole[]
+  reportGrants RoleReportGrant[]
+
+  @@map("roles")
+}
+
+/// A person who can sign in. Never deleted, only disabled (isActive = false).
+/// passwordHash is empty until the invite link is used.
+model User {
+  id                Int                  @id @default(autoincrement())
+  /// Stored trimmed and in lower case (N-16). Also the login name.
+  email             String               @unique @db.VarChar(254)
+  fullName          String               @db.VarChar(150)
+  teamId            Int
+  team              Team                 @relation("TeamMembers", fields: [teamId], references: [id])
+  isActive          Boolean              @default(true)
+  authProvider      AuthProvider         @default(LOCAL)
+  /// Microsoft account ID once single sign-on exists.
+  externalId        String?              @unique @db.VarChar(255)
+  passwordHash      String?              @db.VarChar(255)
+  passwordChangedAt DateTime?
+  failedLoginCount  Int                  @default(0)
+  lockedUntil       DateTime?
+  lastLoginAt       DateTime?
+  createdById       Int?
+  createdBy         User?                @relation("UserCreatedBy", fields: [createdById], references: [id])
+  createdUsers      User[]               @relation("UserCreatedBy")
+  createdAt         DateTime             @default(now())
+  updatedAt         DateTime             @updatedAt
+  roles             UserRole[]           @relation("RoleHolder")
+  rolesAssigned     UserRole[]           @relation("RoleAssigner")
+  warehouses        UserWarehouse[]
+  siteHeadOf        Warehouse[]          @relation("WarehouseSiteHead")
+  ledTeams          Team[]               @relation("TeamLead")
+  reportGrants      UserReportGrant[]    @relation("GrantUser")
+  grantsGiven       UserReportGrant[]    @relation("GrantGivenBy")
+  sessions          Session[]
+  passwordTokens    PasswordToken[]      @relation("TokenUser")
+  tokensCreated     PasswordToken[]      @relation("TokenCreator")
+  settingsUpdated   Setting[]
+  auditLogs         AuditLog[]
+  mbdClients        Client[]             @relation("ClientMbdOwner")
+  holidaysCreated   Holiday[]            @relation("HolidayCreatedBy")
+  sopsOwned         Sop[]                @relation("SopOwner")
+  sopsCreated       Sop[]                @relation("SopCreatedBy")
+  versionsCreated   SopVersion[]         @relation("SopVersionCreatedBy")
+  draftsCreated     SopDraft[]           @relation("SopDraftCreatedBy")
+  filesUploaded     StoredFile[]         @relation("FileUploadedBy")
+  importsCreated    ImportBatch[]        @relation("ImportCreatedBy")
+  importsCommitted  ImportBatch[]        @relation("ImportCommittedBy")
+  importsSignedOff  ImportBatch[]        @relation("ImportSignedOffBy")
+  importFiles       ImportFile[]         @relation("ImportFileUploadedBy")
+  workItemsAssigned WorkItem[]           @relation("WorkItemAssignee")
+  definitionsSaved  WorkflowDefinition[] @relation("WorkflowDefinitionUpdatedBy")
+  workflowsStarted  Workflow[]           @relation("WorkflowStartedBy")
+  cancelsRequested  Workflow[]           @relation("WorkflowCancelRequestedBy")
+  stageTasks        StageTask[]          @relation("StageTaskAssignee")
+  stagesCompleted   StageTask[]          @relation("StageTaskCompletedBy")
+  intervalsStarted  StageInterval[]      @relation("StageIntervalStartedBy")
+  intervalsEnded    StageInterval[]      @relation("StageIntervalEndedBy")
+  stageEvents       StageEvent[]         @relation("StageEventActor")
+  reviewsAsked      ReviewerNomination[] @relation("NominationReviewer")
+  reviewsNominated  ReviewerNomination[] @relation("NominationNominatedBy")
+  reviewsRemoved    ReviewerNomination[] @relation("NominationRemovedBy")
+  reviewsRecorded   ReviewerNomination[] @relation("NominationRecordedBy")
+  notifications     Notification[]       @relation("NotificationUser")
+  templatesUpdated  NotificationTemplate[] @relation("NotificationTemplateUpdatedBy")
+  weeklyRecipient   WeeklyReportRecipient? @relation("WeeklyRecipient")
+  weeklyRecipientsAdded WeeklyReportRecipient[] @relation("WeeklyRecipientAddedBy")
+  filePurgesCreated     FilePurge[]             @relation("FilePurgeCreatedBy")
+  filePurgesDownloaded  FilePurge[]             @relation("FilePurgeDownloadedBy")
+  filePurgesDeleted     FilePurge[]             @relation("FilePurgeDeletedBy")
+
+  @@index([teamId])
+  @@map("users")
+}
+
+/// Which roles each user holds. A user may hold several.
+model UserRole {
+  userId       Int
+  roleId       Int
+  user         User     @relation("RoleHolder", fields: [userId], references: [id])
+  role         Role     @relation(fields: [roleId], references: [id])
+  assignedById Int?
+  assignedBy   User?    @relation("RoleAssigner", fields: [assignedById], references: [id])
+  assignedAt   DateTime @default(now())
+
+  @@id([userId, roleId])
+  @@index([roleId])
+  @@map("user_roles")
+}
+
+/// Site Head is a field, not a role. No delegate (C-15). Warehouses are disabled, never deleted.
+model Warehouse {
+  id             Int               @id @default(autoincrement())
+  code           String            @unique @db.VarChar(10)
+  name           String            @db.VarChar(100)
+  timeZone       String            @default("Asia/Colombo") @db.VarChar(50)
+  isActive       Boolean           @default(true)
+  siteHeadUserId Int?
+  siteHead       User?             @relation("WarehouseSiteHead", fields: [siteHeadUserId], references: [id])
+  users          UserWarehouse[]
+  clients        ClientWarehouse[]
+  sops           Sop[]
+  workItems      WorkItem[]
+  createdAt      DateTime          @default(now())
+  updatedAt      DateTime          @updatedAt
+
+  @@map("warehouses")
+}
+
+// ---------------------------------------------------------------------------
+// Step 3: Reference data
+// ---------------------------------------------------------------------------
+
+/// A client of the department. The code is part of every SOP ID (WH01-ABC) and never changes.
+/// The MBD owner runs stages 4 and 7 for this client and is the only MBD member who sees it (D5).
+model Client {
+  id             Int               @id @default(autoincrement())
+  code           String            @unique @db.VarChar(10)
+  name           String            @db.VarChar(150)
+  isActive       Boolean           @default(true)
+  mbdOwnerUserId Int?
+  mbdOwner       User?             @relation("ClientMbdOwner", fields: [mbdOwnerUserId], references: [id])
+  warehouses     ClientWarehouse[]
+  sops           Sop[]
+  workItems      WorkItem[]
+  createdAt      DateTime          @default(now())
+  updatedAt      DateTime          @updatedAt
+
+  @@index([mbdOwnerUserId])
+  @@map("clients")
+}
+
+/// Which warehouses serve a client. A link is switched off, never deleted, so history stays readable.
+model ClientWarehouse {
+  clientId    Int
+  warehouseId Int
+  isActive    Boolean   @default(true)
+  client      Client    @relation(fields: [clientId], references: [id])
+  warehouse   Warehouse @relation(fields: [warehouseId], references: [id])
+  createdAt   DateTime  @default(now())
+
+  @@id([clientId, warehouseId])
+  @@index([warehouseId])
+  @@map("client_warehouses")
+}
+
+/// Sri Lanka holidays. Weekends are never stored; SLA days skip both (C-20).
+model Holiday {
+  id          Int      @id @default(autoincrement())
+  /// The calendar day in Sri Lanka time.
+  date        DateTime @unique @db.Date
+  name        String   @db.VarChar(100)
+  createdById Int?
+  createdBy   User?    @relation("HolidayCreatedBy", fields: [createdById], references: [id])
+  createdAt   DateTime @default(now())
+
+  @@map("holidays")
+}
+
+/// Warehouses a person may see when their roles do not give all warehouses (section 8.3).
+model UserWarehouse {
+  userId      Int
+  warehouseId Int
+  user        User      @relation(fields: [userId], references: [id])
+  warehouse   Warehouse @relation(fields: [warehouseId], references: [id])
+
+  @@id([userId, warehouseId])
+  @@index([warehouseId])
+  @@map("user_warehouses")
+}
+
+/// The 17 outputs, owned by a module so future modules bring their own reports.
+model Report {
+  id          Int               @id @default(autoincrement())
+  key         String            @unique @db.VarChar(50)
+  name        String            @db.VarChar(150)
+  category    String            @db.VarChar(50)
+  description String?           @db.VarChar(500)
+  moduleId    Int
+  module      Module            @relation(fields: [moduleId], references: [id])
+  sortOrder   Int               @default(0)
+  isActive    Boolean           @default(true)
+  roleGrants  RoleReportGrant[]
+  userGrants  UserReportGrant[]
+
+  @@map("reports")
+}
+
+/// Default export rights per role (Decision Log section 3.2).
+model RoleReportGrant {
+  roleId   Int
+  reportId Int
+  role     Role   @relation(fields: [roleId], references: [id])
+  report   Report @relation(fields: [reportId], references: [id])
+
+  @@id([roleId, reportId])
+  @@index([reportId])
+  @@map("role_report_grants")
+}
+
+/// Individual exception for one user. Effective = role defaults + GRANT - REVOKE.
+/// Deleting the row returns the user to the default.
+model UserReportGrant {
+  id          Int         @id @default(autoincrement())
+  userId      Int
+  reportId    Int
+  effect      GrantEffect
+  reason      String?     @db.VarChar(500)
+  grantedById Int
+  user        User        @relation("GrantUser", fields: [userId], references: [id])
+  report      Report      @relation(fields: [reportId], references: [id])
+  grantedBy   User        @relation("GrantGivenBy", fields: [grantedById], references: [id])
+  createdAt   DateTime    @default(now())
+
+  @@unique([userId, reportId])
+  @@map("user_report_grants")
+}
+
+/// Server-side login session (D1). Only the SHA-256 hash of the cookie value is stored.
+model Session {
+  id         Int       @id @default(autoincrement())
+  tokenHash  String    @unique @db.Char(64)
+  userId     Int
+  user       User      @relation(fields: [userId], references: [id])
+  createdAt  DateTime  @default(now())
+  lastSeenAt DateTime  @default(now())
+  expiresAt  DateTime
+  endedAt    DateTime?
+  /// LOGOUT, IDLE, EXPIRED, ADMIN, DISABLED, PASSWORD_CHANGED, PASSWORD_RESET
+  endReason  String?   @db.VarChar(30)
+  ipAddress  String?   @db.VarChar(45)
+  userAgent  String?   @db.VarChar(255)
+
+  @@index([userId])
+  @@map("sessions")
+}
+
+/// One-time invite or reset code. Only the hash is stored; the raw code exists only in the e-mail (N-03).
+model PasswordToken {
+  id          Int          @id @default(autoincrement())
+  tokenHash   String       @unique @db.Char(64)
+  userId      Int
+  user        User         @relation("TokenUser", fields: [userId], references: [id])
+  purpose     TokenPurpose
+  expiresAt   DateTime
+  usedAt      DateTime?
+  revokedAt   DateTime?
+  createdById Int?
+  createdBy   User?        @relation("TokenCreator", fields: [createdById], references: [id])
+  createdAt   DateTime     @default(now())
+
+  @@index([userId, purpose])
+  @@map("password_tokens")
+}
+
+// ---------------------------------------------------------------------------
+// Step 4: SOP library
+// ---------------------------------------------------------------------------
+
+enum SopLevel {
+  WAREHOUSE
+  CLIENT
+}
+
+enum DocumentStatus {
+  DRAFT
+  IN_APPROVAL
+  ACTIVE
+  OBSOLETE
+  CANCELLED
+}
+
+enum VersionReason {
+  NEW_SOP
+  CLIENT_REQUEST
+  PROCESS_CHANGE
+  AGREEMENT_CHANGE
+  PERIODIC_REVIEW
+  AUDIT_FINDING
+  OTHER
+  IMPORTED
+}
+
+enum FileKind {
+  SOP_DOCUMENT
+  EVIDENCE
+  ADDENDUM
+  REFERENCE
+  SIGNATURE
+}
+
+enum ScanStatus {
+  PENDING
+  CLEAN
+  INFECTED
+  SKIPPED
+}
+
+/// One SOP per client per warehouse (WH01-ABC) or one General SOP per warehouse (WH01-General), A-32.
+/// scopeKey ("3:17" or "3:GENERAL") makes the slot unique; a unique index on the client column
+/// would not, because MySQL allows any number of empty values in a unique index.
+model Sop {
+  id                     Int          @id @default(autoincrement())
+  code                   String       @unique @db.VarChar(30)
+  scopeKey               String       @unique @db.VarChar(30)
+  level                  SopLevel
+  warehouseId            Int
+  warehouse              Warehouse    @relation(fields: [warehouseId], references: [id])
+  clientId               Int?
+  client                 Client?      @relation(fields: [clientId], references: [id])
+  title                  String       @db.VarChar(200)
+  /// The Solutions (DSS) owner of the SOP.
+  ownerUserId            Int
+  owner                  User         @relation("SopOwner", fields: [ownerUserId], references: [id])
+  agreementClauseRef     String?      @db.VarChar(200)
+  currentActiveVersionId Int?         @unique
+  currentActiveVersion   SopVersion?  @relation("SopCurrentActive", fields: [currentActiveVersionId], references: [id])
+  versions               SopVersion[] @relation("SopVersions")
+  files                  StoredFile[]
+  workflows              Workflow[]
+  nominations            ReviewerNomination[]
+  createdById            Int
+  createdBy              User         @relation("SopCreatedBy", fields: [createdById], references: [id])
+  createdAt              DateTime     @default(now())
+  updatedAt              DateTime     @updatedAt
+
+  @@index([warehouseId])
+  @@index([clientId])
+  @@index([ownerUserId])
+  @@map("sops")
+}
+
+/// A version such as WH01-ABC-V2. activeKey and openKey hold the SOP id only while the version is
+/// ACTIVE, or DRAFT / IN_APPROVAL, so the database itself allows one of each per SOP (BR-02, A-25).
+model SopVersion {
+  id              Int            @id @default(autoincrement())
+  sopId           Int
+  sop             Sop            @relation("SopVersions", fields: [sopId], references: [id])
+  versionNo       Int
+  code            String         @unique @db.VarChar(40)
+  documentStatus  DocumentStatus @default(DRAFT)
+  reason          VersionReason
+  reasonNote      String?        @db.VarChar(500)
+  effectiveAt     DateTime?
+  supersededById  Int?           @unique
+  supersededBy    SopVersion?    @relation("VersionSupersededBy", fields: [supersededById], references: [id])
+  supersedes      SopVersion?    @relation("VersionSupersededBy")
+  addendumPending Boolean        @default(false)
+  activeKey       Int?           @unique
+  openKey         Int?           @unique
+  activeFor       Sop?           @relation("SopCurrentActive")
+  drafts          SopDraft[]
+  files           StoredFile[]
+  workflow        Workflow?
+  createdById     Int
+  createdBy       User           @relation("SopVersionCreatedBy", fields: [createdById], references: [id])
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @updatedAt
+
+  @@unique([sopId, versionNo])
+  @@map("sop_versions")
+}
+
+/// A draft inside a version (WH01-ABC-V2-D3). A return to stage 1 adds the next draft (BR-07).
+model SopDraft {
+  id          Int          @id @default(autoincrement())
+  versionId   Int
+  version     SopVersion   @relation(fields: [versionId], references: [id])
+  draftNo     Int
+  code        String       @unique @db.VarChar(45)
+  files       StoredFile[]
+  createdById Int
+  createdBy   User         @relation("SopDraftCreatedBy", fields: [createdById], references: [id])
+  createdAt   DateTime     @default(now())
+
+  @@unique([versionId, draftNo])
+  @@map("sop_drafts")
+}
+
+/// A file in the file store (C-12). Only its details are in MySQL. Files are never deleted (BR-11).
+/// stageTaskId links evidence to the stage it proves (BR-08).
+model StoredFile {
+  id           Int         @id @default(autoincrement())
+  /// Path inside FILE_STORE_ROOT, with forward slashes.
+  storageKey   String      @unique @db.VarChar(500)
+  originalName String      @db.VarChar(255)
+  mimeType     String      @db.VarChar(100)
+  sizeBytes    Int
+  sha256       String      @db.Char(64)
+  kind         FileKind
+  scanStatus   ScanStatus  @default(PENDING)
+  scanDetail   String?     @db.VarChar(500)
+  scannedAt    DateTime?
+  /// True once moved to the Obsolete folder and made read-only.
+  isArchived   Boolean     @default(false)
+  sopId        Int
+  sop          Sop         @relation(fields: [sopId], references: [id])
+  versionId    Int?
+  version      SopVersion? @relation(fields: [versionId], references: [id])
+  draftId      Int?
+  draft        SopDraft?   @relation(fields: [draftId], references: [id])
+  stageTaskId  Int?
+  stageTask    StageTask?  @relation(fields: [stageTaskId], references: [id])
+  uploadedById Int
+  uploadedBy   User        @relation("FileUploadedBy", fields: [uploadedById], references: [id])
+  uploadedAt   DateTime    @default(now())
+  /// Set when the bytes were deleted after a backup (B-07). The record itself is kept.
+  purgedAt     DateTime?
+  purgeItems   FilePurgeItem[]
+
+  @@index([sopId])
+  @@index([scanStatus])
+  @@index([stageTaskId])
+  @@map("stored_files")
+}
+
+// ---------------------------------------------------------------------------
+// Step 6: Workflow engine
+// ---------------------------------------------------------------------------
+
+enum WorkflowStatus {
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
+/// BRS 5.3 stage status, plus SKIPPED (C-05).
+enum StageStatus {
+  NOT_STARTED
+  IN_PROGRESS
+  AWAITING_INPUT
+  REWORK_REQUIRED
+  ON_HOLD
+  COMPLETED
+  CANCELLED
+  SKIPPED
+}
+
+enum StageTeamKey {
+  DSS
+  MBD
+  OPS
+}
+
+enum IntervalKind {
+  HOLD
+  AWAITING
+}
+
+/// A workflow configuration (PLT-03): SOP_CLIENT or SOP_GENERAL. Each save adds 1 to version;
+/// running workflows keep the snapshot they started with (A-06).
+model WorkflowDefinition {
+  id          Int               @id @default(autoincrement())
+  key         String            @unique @db.VarChar(30)
+  name        String            @db.VarChar(100)
+  moduleId    Int
+  module      Module            @relation(fields: [moduleId], references: [id])
+  version     Int               @default(1)
+  updatedById Int?
+  updatedBy   User?             @relation("WorkflowDefinitionUpdatedBy", fields: [updatedById], references: [id])
+  stages      StageDefinition[]
+  workflows   Workflow[]
+  createdAt   DateTime          @default(now())
+  updatedAt   DateTime          @updatedAt
+
+  @@map("workflow_definitions")
+}
+
+/// One stage of a definition. stageNo and key are fixed (1 DEVELOPMENT to 7 ADDENDUM).
+model StageDefinition {
+  id           Int                @id @default(autoincrement())
+  definitionId Int
+  definition   WorkflowDefinition @relation(fields: [definitionId], references: [id])
+  stageNo      Int
+  key          String             @db.VarChar(40)
+  name         String             @db.VarChar(100)
+  teamKey      StageTeamKey
+  slaDays      Int
+  evidence     String             @db.VarChar(500)
+  applies      Boolean            @default(true)
+  allowReturn  Boolean            @default(false)
+
+  @@unique([definitionId, stageNo])
+  @@map("stage_definitions")
+}
+
+/// One run of the workflow for one SOP version. runningKey holds the SOP id while the workflow
+/// is IN_PROGRESS, so the database allows only one running workflow per SOP.
+/// rowVersion is the optimistic lock: every action must name the rowVersion it saw (A-25).
+model Workflow {
+  id                  Int                @id @default(autoincrement())
+  sopId               Int
+  sop                 Sop                @relation(fields: [sopId], references: [id])
+  versionId           Int                @unique
+  version             SopVersion         @relation(fields: [versionId], references: [id])
+  definitionId        Int
+  definition          WorkflowDefinition @relation(fields: [definitionId], references: [id])
+  /// The stages, teams, SLA days and settings at start (A-06). Never changed afterwards.
+  snapshot            Json
+  status              WorkflowStatus     @default(IN_PROGRESS)
+  runningKey          Int?               @unique
+  currentStageNo      Int?
+  draftNo             Int
+  published           Boolean            @default(false)
+  cancelRequestedAt   DateTime?
+  cancelRequestedById Int?
+  cancelRequestedBy   User?              @relation("WorkflowCancelRequestedBy", fields: [cancelRequestedById], references: [id])
+  cancelReason        String?            @db.VarChar(1000)
+  rowVersion          Int                @default(0)
+  workItemId          Int                @unique
+  workItem            WorkItem           @relation(fields: [workItemId], references: [id])
+  startedById         Int
+  startedBy           User               @relation("WorkflowStartedBy", fields: [startedById], references: [id])
+  startedAt           DateTime           @default(now())
+  completedAt         DateTime?
+  cancelledAt         DateTime?
+  updatedAt           DateTime           @updatedAt
+  tasks               StageTask[]
+  events              StageEvent[]
+
+  @@index([sopId])
+  @@index([status])
+  @@index([startedAt])
+  @@index([completedAt])
+  @@map("workflows")
+}
+
+/// One stage on one draft. A return to stage 1 starts new tasks on the next draft; the old
+/// ones stay as history (BR-07). Times are kept so SLA reports need no recalculation.
+model StageTask {
+  id                     Int             @id @default(autoincrement())
+  workflowId             Int
+  workflow               Workflow        @relation(fields: [workflowId], references: [id])
+  stageNo                Int
+  draftNo                Int
+  teamKey                StageTeamKey
+  assigneeUserId         Int?
+  assignee               User?           @relation("StageTaskAssignee", fields: [assigneeUserId], references: [id])
+  status                 StageStatus
+  startedAt              DateTime?
+  dueAt                  DateTime?
+  completedAt            DateTime?
+  completedById          Int?
+  completedBy            User?           @relation("StageTaskCompletedBy", fields: [completedById], references: [id])
+  outcome                String?         @db.VarChar(40)
+  comment                String?         @db.Text
+  statusChangedAt        DateTime?
+  holdSeconds            Int             @default(0)
+  awaitingSeconds        Int             @default(0)
+  /// Working seconds left when the SLA clock stopped; empty while it runs (BR-14).
+  pausedRemainingSeconds Int?
+  statusBeforeHold       StageStatus?
+  /// What the stage recorded besides the result, such as the agreement reference or client dates (Step 7).
+  details                Json?
+  rowVersion             Int             @default(0)
+  intervals              StageInterval[]
+  events                 StageEvent[]
+  files                  StoredFile[]
+  nominations            ReviewerNomination[]
+  createdAt              DateTime        @default(now())
+  updatedAt              DateTime        @updatedAt
+
+  @@unique([workflowId, stageNo, draftNo])
+  @@index([assigneeUserId, status])
+  @@index([status, dueAt])
+  @@index([status, completedAt])
+  @@index([stageNo, completedAt])
+  @@map("stage_tasks")
+}
+
+/// A hold or awaiting-input period of a stage, with who started and ended it (BR-14).
+model StageInterval {
+  id          Int          @id @default(autoincrement())
+  stageTaskId Int
+  stageTask   StageTask    @relation(fields: [stageTaskId], references: [id])
+  kind        IntervalKind
+  startedAt   DateTime
+  endedAt     DateTime?
+  reason      String?      @db.VarChar(1000)
+  startedById Int
+  startedBy   User         @relation("StageIntervalStartedBy", fields: [startedById], references: [id])
+  endedById   Int?
+  endedBy     User?        @relation("StageIntervalEndedBy", fields: [endedById], references: [id])
+
+  @@index([stageTaskId, kind])
+  @@map("stage_intervals")
+}
+
+/// Every workflow action, in order: the stage history shown on the SOP page.
+model StageEvent {
+  id          Int          @id @default(autoincrement())
+  workflowId  Int
+  workflow    Workflow     @relation(fields: [workflowId], references: [id])
+  stageTaskId Int?
+  stageTask   StageTask?   @relation(fields: [stageTaskId], references: [id])
+  stageNo     Int?
+  draftNo     Int
+  action      String       @db.VarChar(30)
+  fromStatus  StageStatus?
+  toStatus    StageStatus?
+  outcome     String?      @db.VarChar(40)
+  reason      String?      @db.Text
+  actorUserId Int?
+  actor       User?        @relation("StageEventActor", fields: [actorUserId], references: [id])
+  occurredAt  DateTime     @default(now())
+
+  @@index([workflowId, occurredAt])
+  @@map("stage_events")
+}
+
+enum ReviewResponse {
+  APPROVED
+  APPROVED_WITH_CHANGES
+  REJECTED
+}
+
+/// A person asked to review one draft at stage 3 (B-15). A reviewer sees the SOPs they are nominated for (A-40).
+model ReviewerNomination {
+  id             Int             @id @default(autoincrement())
+  sopId          Int
+  sop            Sop             @relation(fields: [sopId], references: [id])
+  stageTaskId    Int
+  stageTask      StageTask       @relation(fields: [stageTaskId], references: [id])
+  reviewerUserId Int
+  reviewer       User            @relation("NominationReviewer", fields: [reviewerUserId], references: [id])
+  nominatedById  Int
+  nominatedBy    User            @relation("NominationNominatedBy", fields: [nominatedById], references: [id])
+  nominatedAt    DateTime
+  response       ReviewResponse?
+  comment        String?         @db.Text
+  respondedAt    DateTime?
+  removedAt      DateTime?
+  removedById    Int?
+  removedBy      User?           @relation("NominationRemovedBy", fields: [removedById], references: [id])
+  removedReason  String?         @db.VarChar(500)
+  /// Set when the SOP owner or DSS Manager recorded a review given outside the system (B-25).
+  recordedById   Int?
+  recordedBy     User?           @relation("NominationRecordedBy", fields: [recordedById], references: [id])
+
+  @@unique([stageTaskId, reviewerUserId])
+  @@index([reviewerUserId, removedAt])
+  @@map("reviewer_nominations")
+}
+
+/// ---------- SOP register import (Step 5, C-11) ----------
+
+enum ImportStatus {
+  DRY_RUN
+  VALIDATED
+  COMMITTING
+  COMMITTED
+  FAILED
+}
+
+enum IssueSeverity {
+  ERROR
+  WARNING
+}
+
+/// One uploaded workbook: checked by the worker (dry run), then committed and signed off.
+model ImportBatch {
+  id             Int           @id @default(autoincrement())
+  status         ImportStatus  @default(DRY_RUN)
+  workbookName   String        @db.VarChar(255)
+  workbookKey    String        @unique @db.VarChar(500)
+  workbookSha256 String        @db.Char(64)
+  failureReason  String?       @db.VarChar(1000)
+  errorReportKey String?       @db.VarChar(500)
+  /// Totals of the last dry run (ImportTotals in @dss/shared).
+  dryRunTotals   Json?
+  checkedAt      DateTime?
+  /// Set when files are added; the commit needs a check after this time.
+  filesChangedAt DateTime?
+  /// Totals of the commit: rows in = created + unchanged + rejected, per warehouse and level.
+  resultTotals   Json?
+  committedAt    DateTime?
+  committedById  Int?
+  committedBy    User?         @relation("ImportCommittedBy", fields: [committedById], references: [id])
+  signedOffAt    DateTime?
+  signedOffById  Int?
+  signedOffBy    User?         @relation("ImportSignedOffBy", fields: [signedOffById], references: [id])
+  signOffNote    String?       @db.VarChar(1000)
+  createdById    Int
+  createdBy      User          @relation("ImportCreatedBy", fields: [createdById], references: [id])
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+  issues         ImportIssue[]
+  files          ImportFile[]
+
+  @@map("import_batches")
+}
+
+/// A problem found by the dry run in one row (the "Import error report").
+model ImportIssue {
+  id        Int           @id @default(autoincrement())
+  batchId   Int
+  batch     ImportBatch   @relation(fields: [batchId], references: [id], onDelete: Cascade)
+  rowNumber Int
+  column    String        @db.VarChar(50)
+  severity  IssueSeverity
+  message   String        @db.VarChar(500)
+
+  @@index([batchId, rowNumber])
+  @@map("import_issues")
+}
+
+/// An SOP document uploaded with an import, matched to rows by file name.
+model ImportFile {
+  id           Int         @id @default(autoincrement())
+  batchId      Int
+  batch        ImportBatch @relation(fields: [batchId], references: [id])
+  originalName String      @db.VarChar(255)
+  /// The name in lower case: one file per name in a batch.
+  nameKey      String      @db.VarChar(255)
+  storageKey   String      @unique @db.VarChar(500)
+  sizeBytes    Int
+  sha256       String      @db.Char(64)
+  /// The library file it became when the commit attached it to an SOP.
+  storedFileId Int?        @unique
+  uploadedById Int
+  uploadedBy   User        @relation("ImportFileUploadedBy", fields: [uploadedById], references: [id])
+  uploadedAt   DateTime    @default(now())
+
+  @@unique([batchId, nameKey])
+  @@map("import_files")
+}
+
+/// Values the administrator can change without a code release (N-01). Keys in @dss/shared SETTING_KEYS.
+model Setting {
+  key         String   @id @db.VarChar(100)
+  value       Json
+  description String?  @db.VarChar(500)
+  updatedById Int?
+  updatedBy   User?    @relation(fields: [updatedById], references: [id])
+  updatedAt   DateTime @updatedAt
+
+  @@map("settings")
+}
+
+/// ---------- Tasks and notifications (Step 8) ----------
+
+/// One in-app notice for one person (the bell). dedupeKey makes every rule fire once (A-14).
+model Notification {
+  id        Int       @id @default(autoincrement())
+  userId    Int
+  user      User      @relation("NotificationUser", fields: [userId], references: [id])
+  /// A NOTIFICATION_KINDS key in @dss/shared.
+  kind      String    @db.VarChar(40)
+  title     String    @db.VarChar(255)
+  body      String    @db.Text
+  /// Where the notice leads, a path inside the web app such as /sops/12.
+  link      String?   @db.VarChar(255)
+  dedupeKey String    @unique @db.VarChar(191)
+  readAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  @@index([userId, readAt])
+  @@index([userId, createdAt])
+  @@map("notifications")
+}
+
+/// The wording of each notice, edited by the administrator. Missing rows use the defaults in code.
+model NotificationTemplate {
+  key         String   @id @db.VarChar(40)
+  subject     String   @db.VarChar(255)
+  body        String   @db.Text
+  sendInApp   Boolean  @default(true)
+  sendEmail   Boolean  @default(true)
+  updatedById Int?
+  updatedBy   User?    @relation("NotificationTemplateUpdatedBy", fields: [updatedById], references: [id])
+  updatedAt   DateTime @updatedAt
+
+  @@map("notification_templates")
+}
+
+/// ---------- Dashboards and reports (Step 9) ----------
+
+/// The department-wide weekly management PDF made by the worker on the day and hour in the
+/// settings. The file lives in the file store; people download their own scoped copy on demand.
+model WeeklyReport {
+  id          Int      @id @default(autoincrement())
+  /// The Sri Lanka calendar day the report week ends on, one report per week.
+  weekEnding  DateTime @unique @db.Date
+  storageKey  String   @unique @db.VarChar(500)
+  sizeBytes   Int
+  generatedAt DateTime @default(now())
+
+  @@map("weekly_reports")
+}
+
+/// People added to receive the weekly management PDF (B-08). Everyone with the DSS Manager
+/// role receives it anyway; an added person may also open the department-wide archive.
+model WeeklyReportRecipient {
+  userId    Int      @id
+  user      User     @relation("WeeklyRecipient", fields: [userId], references: [id])
+  addedById Int
+  addedBy   User     @relation("WeeklyRecipientAddedBy", fields: [addedById], references: [id])
+  addedAt   DateTime @default(now())
+
+  @@index([addedById])
+  @@map("weekly_report_recipients")
+}
+
+enum FilePurgeStatus {
+  READY
+  DOWNLOADED
+  DELETED
+  CANCELLED
+}
+
+/// Backup, then delete, of the files of old obsolete versions (B-07). Only the file bytes are
+/// deleted; every record and the audit log are kept.
+model FilePurge {
+  id             Int             @id @default(autoincrement())
+  /// Versions that became obsolete before this Sri Lanka day are included.
+  beforeDate     DateTime        @db.Date
+  status         FilePurgeStatus @default(READY)
+  fileCount      Int
+  totalBytes     BigInt
+  /// Where the person keeps the downloaded backup, given before the delete.
+  backupNote     String?         @db.VarChar(500)
+  createdById    Int
+  createdBy      User            @relation("FilePurgeCreatedBy", fields: [createdById], references: [id])
+  createdAt      DateTime        @default(now())
+  downloadedAt   DateTime?
+  downloadedById Int?
+  downloadedBy   User?           @relation("FilePurgeDownloadedBy", fields: [downloadedById], references: [id])
+  deletedAt      DateTime?
+  deletedById    Int?
+  deletedBy      User?           @relation("FilePurgeDeletedBy", fields: [deletedById], references: [id])
+  items          FilePurgeItem[]
+
+  @@index([createdById])
+  @@index([downloadedById])
+  @@index([deletedById])
+  @@map("file_purges")
+}
+
+/// The files in one backup, fixed when it is prepared.
+model FilePurgeItem {
+  purgeId      Int
+  purge        FilePurge  @relation(fields: [purgeId], references: [id])
+  storedFileId Int
+  storedFile   StoredFile @relation(fields: [storedFileId], references: [id])
+
+  @@id([purgeId, storedFileId])
+  @@index([storedFileId])
+  @@map("file_purge_items")
+}

@@ -1,0 +1,3997 @@
+{
+ "pharma": {
+  "key": "pharma",
+  "label": "Pharmaceuticals / Healthcare (temperature-controlled)",
+  "entity": "LPPL_OFC",
+  "vertical": "Temperature-controlled Pharmaceutical Warehouse Operation",
+  "source": "OFC-SUNSB-28.10.2026 - Pharma.docx",
+  "sections": {
+   "inbound": [
+    {
+     "activity": "{CLIENT} shall provide the weekly inbound plan and relevant packing lists for inbound operations.\nWeekly plan: Number of vehicles and planned in-house dates for the upcoming week's inbound shipments.",
+     "measurement": "Weekly plan: Weekly tentative plan should be received every Friday before 12pm - for next week's inbounds.",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "{CLIENT} provides the inbound (vehicle-wise Packing list) plan for the shipments to be in housed.",
+     "measurement": "Adherence to plan receipt cut-off time\nUnloading plan should be sent 24 working hours prior to LPPL warehouse",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "{CLIENT} provides the soft copy (excel document) of packing list and relevant shipping documents such as invoices along with SKU details and temperature requirement details.\n(LPPL will not maintain shipping documents)\nSKU details: PO No, Invoice No, SKU Code, SKU Description, Batch Code, Manufacture Date, Expiry Date, No. of carton\nAll Carton dimensions should be shared by the customer with the packing list.\nWhen a new CTN type of inbound cargo is received at LPPL, the client must provide the length, width, height, and weight details of the unit load to be entered into Korber.\n{CLIENT} should correctly mention the temperature category as Below 25°C or TNC in the packing list for each item.\nIf there is any doubt about temperature category LPPL-OIU team should clarify that with {CLIENT}.\nIf the carton length, width, and height are not provided with the packing list, or if a new item is received or existing carton dimensions change, these measurements will be taken at the dock during unloading.",
+     "measurement": "Relevant documents & information should be shared 24 working hours prior to shipment received to WH Operations Team\nAdherence to documents receipt cut-off – 100%",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "OIU Coordinator uploads the packing list and into the JMS and adds the Job ID generated from the JMS into the Job Portal.\nThen add vehicle arrival time slot in the Job Portal.\nIf any required details are missing in the packing list, OIU Coordinator should contact {CLIENT} and get the required details before creating ASN.",
+     "measurement": "Within 15min after receiving the packing list",
+     "responsibility": "OIU Account Coordinator - LPPL"
+    },
+    {
+     "activity": "Download the PL from JMS. Upload them into the Korber to create ASN and generate barcodes and update it to the Job Portal. Generated barcode stickers shall be pasted on the goods during unloading.\nCustomer reference number should be updated as Below 25°C or TNC (ambient />25°C) in the ASN according to the product temperature requirement mentioned in customer PL.\n*TNC – Temperature Not Controlled\nSample status should be maintained under attributes.",
+     "measurement": "Before vehicle arrival to LPPL gate",
+     "responsibility": "CSS Data Entry Operator - LPPL",
+     "table": [
+      [
+       "Attribute",
+       "Value"
+      ],
+      [
+       "CLIENT_CODE",
+       "{CODE}"
+      ],
+      [
+       "DISPLAY_ASN_NUMBER",
+       "ASN Number"
+      ],
+      [
+       "ASN_LINE_NUMBER",
+       "ASN Line Number"
+      ],
+      [
+       "DISPLAY_ITEM_NUMBER",
+       "Booking Number"
+      ],
+      [
+       "HU_ID",
+       "Barcode Number"
+      ],
+      [
+       "SUPPLIER_HU",
+       "CTN Number"
+      ],
+      [
+       "LOT_NUMBER",
+       "Lot Number"
+      ],
+      [
+       "QUANTITY",
+       "Pieces quantity in the CTN"
+      ],
+      [
+       "PO_LINE_NUMBER",
+       "PO Line Number"
+      ],
+      [
+       "DISPLAY_PO_NUMBER",
+       "PO Number"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE1",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE2",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE3",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE4",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE5",
+       "Temperature Category"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE6",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE7",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE8",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE9",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE10",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE11",
+       "N/A"
+      ],
+      [
+       "TYPE_QC",
+       "N"
+      ],
+      [
+       "UOM",
+       "Nos"
+      ],
+      [
+       "S_UOM",
+       "Nos"
+      ],
+      [
+       "S_QTY",
+       "1"
+      ],
+      [
+       "PACKAGE_TYPE",
+       "CBM per CTN"
+      ],
+      [
+       "VENDOR_CODE",
+       "Vendor Code"
+      ],
+      [
+       "GROSS_WEIGHT",
+       "N/A"
+      ],
+      [
+       "NET_WEIGHT",
+       "N/A"
+      ]
+     ]
+    },
+    {
+     "activity": "{CLIENT} communicates with LPPL inbound operations team on the actual clearance schedule (Vehicle Arrival time) with volume and mutually agrees on the unloading plan. Overtime hours need to be agreed at the same time.",
+     "measurement": "24 hours prior to vehicle arrival time",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "Creates vehicle appointment in the Korber.",
+     "measurement": "Once actual vehicle arrival time communicates from {CODE}",
+     "responsibility": "OIU Account Coordinator - LPPL"
+    },
+    {
+     "activity": "Vehicle arrives at LPPL warehouse.\nInbound vehicles should contain security seals, and their number should be mentioned on the {CLIENT} gate pass.\n{CLIENT} needs to agree jointly whether to unload same day or next working day to avoid OT cost.\nRelevant OT cost will be agreed before unloading the goods in the timelines agreed.",
+     "measurement": "As per the agreed timelines with LPPL\nIn general, LPPL will take vehicles received before 3 pm on working days and based on the vehicle received time LPPL",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "Security will validate the relevancy of the vehicle through the appointment created in Korber.\nContact details and NIC number of drivers should be entered and printed when generating the system gate pass.",
+     "measurement": "Once the vehicle arrives at to guard room",
+     "responsibility": "Security - LPPL"
+    },
+    {
+     "activity": "Update Korber yard management module (vehicle in time) and hand over Korber gate pass with relevant dock no to the driver after authorized by LPPL security officer.",
+     "measurement": "Once the vehicle arrives at LPPL guard room",
+     "responsibility": "Security - LPPL"
+    },
+    {
+     "activity": "A vehicle inspection should be conducted according to the checklist, and the vehicle seal should be checked with the gate pass for inbound vehicles.\nGoods unloading should not start if the security seal is broken or mismatch with the {CLIENT} Gate Pass/Custom Seal.\nTake a photograph of the vehicle security seal before breaking and cross check with the mentioned seal no. of customer documents. If any deviation or security seal tampered, inform the customer immediately and obtain further instructions.",
+     "measurement": "",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "Check and record the inbound vehicle temperature and product temperature before unloading.\nTake a photograph of the temperature monitor (ensuring the temperature is clearly visible) and store it with the other vehicle photographs.\nIf products are not correctly maintained temperature (Below 25°C) inform the customer and proceed under their guidance.",
+     "measurement": "",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "Unload the cargo, paste and scan the barcode on each carton into Korber. Paste the barcode on each carton based on its batch and expiry date.\nLPPL will engage with Box in Box out (Outer Carton Level) operation with {CLIENT}\nIf cartons arrive on pallets with mixed batches secured with shrink wrap, remove the shrink wrap during unloading, segregate the cartons batch-wise, and restack them on the respective pallets according to the batch details.\nIf cartons arrive loose in the vehicle, segregate them batch-wise during unloading and stack them on separate pallets according to the respective batch details.\nIdentify sample cartons based on the packing list and the “SAMPLE” marking on the carton stickers. Unload these cartons separately and stack them on a separate pallet.\nNo dangerous goods (DG), dusty cargo, or odorous cargo will be accepted.\n{CLIENT} must inform LPPL in advance of pack-size changes and FOC sample receipts to ensure proper identification and tracking, particularly when sufficient details are not provided in the packing list.\nThe temperature category must be maintained in Korber inventory based on the product specifications and instructions provided by the client (e.g., TNC – ambient above 25°C, or Below 25°C).",
+     "measurement": "TTT:\n40ft – 6 Hrs\n20ft – 4 Hrs\nLCL – 3 Hrs",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "Total number of cartons received as per the packing list will be confirmed within 1 hour of unloading finished time.\nEach container a photograph of vehicle inner arrangement should be taken before unloading.\nUnloading cartons to pallets will be done batch-wise.\nLPPL will communicate the CBM details shipment-wise (i.e. Item level received CBM) which {CLIENT} should raise any concern within 48 Hrs. Otherwise it will consider as confirmed and taken for billing purposes.\nLPPL will only go with CBM using actual cargo dimensions.",
+     "measurement": "",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "If there is any damage, temperature deviations or shortages/excess found while unloading, unloading supervisor will communicate these details to OIU Coordinator and OIU Coordinator should communicate (via e-mail) to {CLIENT} along with photographic evidence.\nLPPL will check damages for carton level (outer appearance for carton) and will be responsible for carton qty only.",
+     "measurement": "Within 1 hours of unloading finished time",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "If there are any such discrepancies noticed, {CLIENT} should provide directions on how to proceed. Further, LPPL needs to maintain a separate location to store the damaged cargo till received the confirmation from the client end.\nIf damage/discrepancy are not addressed within 2hrs by client, it is considered as confirmed.",
+     "measurement": "Within 2 hours after communicating the discrepancies",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "Complete the Tally Sheet while unloading and check for open lines in the ASN before finalizing the unloading.\nConduct the vehicle wise GRN reconciliation based on PL, unloading scan report and discrepancy report.\nThen generate the GRN and upload it into the Job Portal.\nRaise GRN through the korber. GRN should include Item, Batch, PO no, Material code, Quantity, CBM, Manufacturing date, Expiry date.\nVehicle-wise GRN copy should be printed",
+     "measurement": "Within 15min after receiving unloading confirmation",
+     "responsibility": "CSS Data Entry Operator - LPPL"
+    },
+    {
+     "activity": "GRN should be reconciled with inbound packing list goods, signed off by the account holder and keep a copy with the LPPL.",
+     "measurement": "Within the unloading day",
+     "responsibility": "Account in charge - LPPL"
+    },
+    {
+     "activity": "Prepare Inbound Discrepancy & Receiving Damages Report and upload into the Job Portal.\nCheck for the open lines and close them if there is no discrepancy.",
+     "measurement": "",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "OIU Account Coordinator should close the relevant Job created in the Job Portal if there are not any discrepancies in the GRN reconciliation.\nSend the GRN soft copy, Gate Pass, and “Inbound Discrepancy & Receiving Damages” report via email to {CLIENT}.\nLPPL will e-mail the scanned copy of the signed GRN to {CLIENT} within 24 Hrs. of unloading.",
+     "measurement": "Within 24 hours after the unloading",
+     "responsibility": "OIU team- LPPL"
+    },
+    {
+     "activity": "Complete the inbound document file and\nhand over the file to the Office.",
+     "measurement": "",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "The gate pass should be signed by Account-In Charge and handed over to the driver and vehicle should be released.",
+     "measurement": "Within 30 Minutes after completing the Unloading",
+     "responsibility": "Document Control Operator - LPPL"
+    },
+    {
+     "activity": "{CLIENT} should raise any concern within 24 Hrs. Otherwise it will be considered as confirmed and taken for billing purpose.",
+     "measurement": "Within 48hrs from dispatch time",
+     "responsibility": "Account In Charge - {CLIENT}"
+    },
+    {
+     "activity": "Relevant documents need to be scanned to Auradocs",
+     "measurement": "Within 30min after receiving the unloading file",
+     "responsibility": "Auradocs Document Control Operator"
+    },
+    {
+     "activity": "Put away to rack locations while scanning (based on the temperature conditions mentioned on the product package).\nStorage area will be maintained at required temperature. (Below 25°C)",
+     "measurement": "",
+     "responsibility": "Put-away\nSupervisor-LPPL"
+    },
+    {
+     "activity": "Verify that cartons are in the correct location and the available no. of cartons on the location after transferring to the rack location.\nPut away audit should be conducted for all receipt cargo and moved cargo inside the WH.",
+     "measurement": "Within 24 hrs. of unloading",
+     "responsibility": "Put away supervisor - LPPL"
+    },
+    {
+     "activity": "Open inbound jobs are to be monitored through korber and close weekly by LPPL system operator.",
+     "measurement": "Daily",
+     "responsibility": "Account In Charge - LPPL"
+    }
+   ],
+   "outbound": [
+    {
+     "activity": "Receive the cargo loading plan/sample order requirement from {CLIENT}.\nCargo loading plan should be received vehicle wise.\nOvertime charges to be agreed on a case-by-case basis, considering the order receipt time, volume, and number of SKUs.\nIf the order agreed changed before loading, the outbound timelines will agree case-by-case based on the mutual agreement of both parties.",
+     "measurement": "The cargo loading plan for next week should be received by Friday at 4 p.m.\nOrder received before 3 pm to WH Operations, the cargo will be dispatched from LPPL within 24 hours adherence to Loading plan receipt cut-off – 100%",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "OIU Coordinator uploads loading plans into the JMS to generate a Job ID and adds generated Job ID into the Job Portal.\nThen add vehicle arrival time slot in the Job Portal according to the slot provided by the client.",
+     "measurement": "Within 15min after receiving the loading plan",
+     "responsibility": "OIU Account Coordinator - LPPL"
+    },
+    {
+     "activity": "Generate pick based on the Job Id uploaded into the Job Portal by the OIU Coordinator",
+     "measurement": "",
+     "responsibility": "CSS Data Entry Operator - LPPL"
+    },
+    {
+     "activity": "Generate picking list based on the sales order pick method.\nOrders will be released for picking in Korber based on the customer order quantity required to generate outbound deliveries.\nThe outbound cartons will be issued based on the batches which will be selected by {CLIENT} to pick the order. The required batches will be selected by {CLIENT} after the stock report (Excel) will be sent by the LPPL.\nCargo dispatched in Outer Carton level only\nReleased pick IDs should be shared with the Operational team.",
+     "measurement": "",
+     "responsibility": "CSS Team - LPPL"
+    },
+    {
+     "activity": "Pick the cargo while scanning and move it to the designated location (V01).",
+     "measurement": "",
+     "responsibility": "Picking Supervisor-LPPL"
+    },
+    {
+     "activity": "Vehicle arrives at LPPL warehouse.\nTransport arrangement provided by {CLIENT}. It should send the vehicle details to outbound coordinator in LPPL.",
+     "measurement": "As per the agreed schedule with LPPL team.\nVehicle to be received before 12pm.",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "Security will validate the relevance of the vehicle.\nIssue a Gate Pass for the vehicle with contact details and NIC number of drivers should be entered and printed when generating the system gate pass.\nCheck the relevance of the vehicle by matching with pre-advised vehicle arrival details.\nAdvise the vehicle to park at the loading bay",
+     "measurement": "",
+     "responsibility": "Security - LPPL"
+    },
+    {
+     "activity": "Update Korber yard management module (vehicle in time) and hand over Korber gate pass with relevant dock no to the driver after authorized by LPPL security officer.",
+     "measurement": "Once the vehicle arrives at LPPL guard room",
+     "responsibility": "Security - LPPL"
+    },
+    {
+     "activity": "Account In-Charge should hand over loading document file to the Loading Supervisor.\nFile should include loading plan, tally sheet, Vehicle check list, and Vehicle seal.",
+     "measurement": "",
+     "responsibility": "Account In Charge – LPPL"
+    },
+    {
+     "activity": "A vehicle inspection should be conducted according to the checklist.\nCheck the vehicle trailer condition before loading – the vehicle should be free of pest activities, dirt, chemicals, or microbiological (molds, fungi etc.) hazards and other contaminants.\nIf vehicle condition is not satisfactory inform customer and obtain further instructions.\nTake photographs of each loading stage – before loading, at each stack of loading, loading completed, after putting vehicle security seal\nVehicle driver needs to accept goods against the dispatch documents (GDN), and he needs to sign the cargo received in full and without any damages.\nThe temperature should be monitored before loading. If the vehicle is not at the correct temperature, inform the customer and request further instructions.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-LPPL"
+    },
+    {
+     "activity": "If any deviations are identified OIU Coordinator should contact {CLIENT} and get confirmation on how to proceed and should inform the Operations team.",
+     "measurement": "Within 15min of vehicle checking started",
+     "responsibility": "OIU Account Coordinator - LPPL"
+    },
+    {
+     "activity": "Start loading the goods while simultaneously scanning and cross-checking them against the received packing list and loading plan.",
+     "measurement": "Truck Turnaround Time\n40ft – 6 Hrs\n20ft – 4 Hrs\nLCL – 3 Hrs\n& Order fill rate – 100%",
+     "responsibility": "Loading Supervisor-LPPL"
+    },
+    {
+     "activity": "Check open lines and complete loading goods and add security seal to the vehicle. If the container has a side door, a separate seal is not required for it. And LPPL is only responsible for GDN quantity.\nSeal numbers should be mentioned on the GDN.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-LPPL"
+    },
+    {
+     "activity": "Vehicle wise GDN reconciliation is done by the CSS based on the customer requirement and loading scanned report.\nThen generate the GDN and upload it into the Job Portal\nVehicle-wise GDN should be reconciled with the dispatch quantity in the pick list and signed off by the account holder to verify.",
+     "measurement": "Within 30 minutes of loading is completed",
+     "responsibility": "CSS Data Entry Operator - LPPL"
+    },
+    {
+     "activity": "OIU Account Coordinator should close the relevant Job created in the Job Portal if there are not any discrepancies in the GRN reconciliation.\nSend the GDN soft copy, and Gate Pass report automated via email to {CLIENT}.",
+     "measurement": "Within 15min after GDN reconciliation",
+     "responsibility": "OIU Account Coordinator - LPPL"
+    },
+    {
+     "activity": "Complete the outbound document file and hand over the file to the Document Control Team.\nFile should include the Outbound Vehicle Check list, and Gate Pass.",
+     "measurement": "Within 15min after raising the GDN",
+     "responsibility": "Loading Supervisor- LPPL"
+    },
+    {
+     "activity": "The Gate Pass should be signed by the Account-in-Charge and handed over to the driver before releasing the vehicle.\nHand over the GDN and related dispatch documents to the driver. The driver must acknowledge receipt of the GDN and the outer carton quantity and sign to confirm that the goods have been received in full and without any damages.",
+     "measurement": "Within 30 Minutes after completing the Unloading",
+     "responsibility": "Document Control Operator - LPPL"
+    },
+    {
+     "activity": "Also need to get the Drive name/ ID/ Signature for future reference by LPPL.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-LPPL"
+    },
+    {
+     "activity": "Release the vehicle and communicate dispatch details.",
+     "measurement": "Within 2 hrs. from dispatch time",
+     "responsibility": "Loading Supervisor-LPPL"
+    },
+    {
+     "activity": "Relevant documents, such as the GDN or Gate Pass, should be checked at the LPPL gate security.",
+     "measurement": "",
+     "responsibility": "Security - LPPL"
+    },
+    {
+     "activity": "{CLIENT} acknowledge the receipt of goods. (i.e. e-mail scanned copy of the GDN with {CLIENT} authorized signatory & seal). Otherwise, consider that cargo delivered full of zero discrepancy & damages",
+     "measurement": "within 24 hrs from dispatch time",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "Relevant documents need to be scanned to Auradocs",
+     "measurement": "Within 30min after receiving the unloading file",
+     "responsibility": "Auradocs Document Control Operator"
+    },
+    {
+     "activity": "Complete the outbound document file and hand over the completed file to the Office",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-LPPL"
+    },
+    {
+     "activity": "Open outbound jobs to be monitored through Korber and close weekly by LPPL system operator.",
+     "measurement": "Daily",
+     "responsibility": "Data Entry Operator - LPPL"
+    }
+   ],
+   "inventory": [
+    {
+     "activity": "A cycle count should be conducted daily, covering a percentage of the inventory to ensure that all items are counted within 90 days.",
+     "measurement": "",
+     "responsibility": "Inventory Control team"
+    }
+   ]
+  },
+  "objective": "Objective of this standard operating procedure (SOP) is to explain the management of the temperature-controlled warehousing operation carried out for {CLIENT}.",
+  "scope": [
+   [
+    "Inbound Operation",
+    "Yes"
+   ],
+   [
+    "Outbound Operation",
+    "Yes"
+   ],
+   [
+    "Korber Inventory Management",
+    "Yes"
+   ],
+   [
+    "General VAS Operations",
+    "Not Required"
+   ],
+   [
+    "Annexure 01 – Client ERP Management",
+    "Not Required"
+   ],
+   [
+    "Annexure 02 – Volume Matrix",
+    "Yes"
+   ],
+   [
+    "Annexure 03 – KPIs",
+    "Yes"
+   ]
+  ],
+  "definitions": [
+   "LPPL : Logistics Park (PVT) Ltd",
+   "WMS : Warehouse Management System",
+   "PO : Purchase Order",
+   "PL : Packing List",
+   "GRN : Goods Receipts Note",
+   "GDN: Goods Delivery Note",
+   "WH : Warehouse",
+   "SKU: Stock Keeping Unit"
+  ],
+  "volume": [
+   [
+    "S/N",
+    "Activity",
+    "Measurement",
+    "Monthly Volume"
+   ],
+   [
+    "1",
+    "Inbound Volume",
+    "CBM",
+    "12.5"
+   ],
+   [
+    "2",
+    "Outbound Volume",
+    "CBM",
+    "12.5"
+   ],
+   [
+    "3",
+    "No of Inbound Vehicles",
+    "No of Vehicles (20 ft or Equivalent volume)",
+    "1"
+   ],
+   [
+    "4",
+    "No of Invoice /Packing list",
+    "No of packing lists",
+    "1"
+   ],
+   [
+    "6",
+    "No of Outbound Orders",
+    "No of orders",
+    "1"
+   ],
+   [
+    "7",
+    "No of Outbound Vehicle",
+    "No of Vehicles (20 ft or Equivalent volume)",
+    "1"
+   ]
+  ],
+  "volumeNote": "",
+  "kpis": [
+   [
+    "1",
+    "Truck Turnaround Time – Inbound/ Outbound",
+    "40 Ft – 6 hrs.\n20 Ft – 4 hrs.\nLCL – 3 hrs."
+   ],
+   [
+    "2",
+    "Cycle count Execution Achievement",
+    "100%"
+   ],
+   [
+    "3",
+    "Inventory Accuracy",
+    "100%"
+   ],
+   [
+    "4",
+    "Location Accuracy",
+    "100%"
+   ],
+   [
+    "5",
+    "Put away Audits",
+    "100%"
+   ],
+   [
+    "6",
+    "Working Hours",
+    "Weekdays - 8.00 a.m. to 5.00 p.m."
+   ]
+  ]
+ },
+ "apparel": {
+  "key": "apparel",
+  "label": "Apparel – Finished Goods",
+  "entity": "LPPL_OFC",
+  "vertical": "Apparel",
+  "source": "OFC-BRANDIX-21.09.2026 - Apparal FG.docx",
+  "sections": {
+   "inbound": [
+    {
+     "activity": "{CLIENT} shall provide the weekly inbound plan and relevant packing lists for inbound operations.\nWeekly plan: Number of vehicles and planned in-house dates for the upcoming week's inbound shipments.\n{CLIENT} will send one PO at a time. Multiple vehicles may be arranged for the same PO, with a maximum of 2 inbound vehicles per day.\nDaily plan: Vehicle details, driver details, expected vehicle arrival time, and the unloading plan should be shared at least 24 hours before the vehicle arrives at the LPPL gate.\n{CLIENT} will provide the Finished Goods (FG) Packing List, in the agreed format.",
+     "measurement": "Weekly plan: Weekly tentative plan should be received every Friday before 12pm - for next week's inbounds.\nDaily plan: Daily inbound plan must be confirmed 24 working hours prior to cargo being received at LPPL WH.",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "{CLIENT} provides the soft copy of vehicle-wise packing list in excel format with details.\nDetails mentioned in the packing list:\n{CLIENT} will share the FG PL with PO No, Style No, Schedule No, Barcode ID, Size, Color Code, Color, Carton Qty, Qty per Ctn (Packs) & Qty per Ctn (PCS) prior to FG receiving at LPPL.\nThe CTN dimensions provided by {CLIENT} shall be used for the operation and entered into Korber.\nThe shared CTN dimension is: 24\" (L) × 20\" (W) × 12\" (H)\n(24 × 20 × 12 inches = approximately 0.094 CBM.)",
+     "measurement": "Relevant documents & information: 24 working hours prior to shipment received to WH Operations Team\nAdherence to documents receipt cut-off – 100%",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "OIU Coordinator uploads the packing list and into the JMS and adds the Job ID generated from the JMS into the Job Portal.\nThen add vehicle arrival time slot in the Job Portal.\nIf any required details are missing in the packing list, OIU Coordinator should contact {CLIENT} and get the required details before creating ASN.",
+     "measurement": "Within 15min after receiving the packing list",
+     "responsibility": "OIU Account Coordinator - LPPL"
+    },
+    {
+     "activity": "Download the PL from JMS. Upload them into the Korber to create ASN and generate barcodes and update it to the Job Portal.\nASN attributes should be updated as below,\nFor FG:",
+     "measurement": "",
+     "responsibility": "CSS Data Entry Operator - LPPL",
+     "table": [
+      [
+       "Attribute",
+       "Value"
+      ],
+      [
+       "CLIENT_CODE",
+       "{CLIENT}"
+      ],
+      [
+       "DISPLAY_ASN_NUMBER",
+       "ASN Number"
+      ],
+      [
+       "ASN_LINE_NUMBER",
+       "ASN Line Number"
+      ],
+      [
+       "DISPLAY_ITEM_NUMBER",
+       "PO Number"
+      ],
+      [
+       "HU_ID",
+       "Barcode ID"
+      ],
+      [
+       "SUPPLIER_HU",
+       "N/A"
+      ],
+      [
+       "LOT_NUMBER",
+       "N/A"
+      ],
+      [
+       "QUANTITY",
+       "Qty per Ctn (PCS)"
+      ],
+      [
+       "PO_LINE_NUMBER",
+       "PO Line Number"
+      ],
+      [
+       "DISPLAY_PO_NUMBER",
+       "PO Number"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE1",
+       "Color Code"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE2",
+       "Size"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE3",
+       "Style Number"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE4",
+       "Schedule No"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE5",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE6",
+       "Plant"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE7",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE8",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE9",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE10",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE11",
+       "N/A"
+      ],
+      [
+       "TYPE_QC",
+       "N"
+      ],
+      [
+       "UOM",
+       "PCS"
+      ],
+      [
+       "S_UOM",
+       "CTN"
+      ],
+      [
+       "S_QTY",
+       "1"
+      ],
+      [
+       "PACKAGE_TYPE",
+       "CBM per CTN"
+      ],
+      [
+       "VENDOR_CODE",
+       "{CLIENT}"
+      ]
+     ]
+    },
+    {
+     "activity": "{CLIENT} communicates with LPPL inbound operations team on the actual clearance schedule (Vehicle Arrival time) with volume and mutually agrees on the unloading plan. Overtime hours need to be agreed at the same time.",
+     "measurement": "3 hours prior to vehicle arrival time",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "Creates vehicle appointment in the Korber.",
+     "measurement": "Once actual vehicle arrival time communicates from {CLIENT}",
+     "responsibility": "OIU Account Coordinator - LPPL"
+    },
+    {
+     "activity": "Vehicle arrives at LPPL warehouse.\n{CLIENT} shall provide the container security seal for inbound vehicles. The seal number shall be mentioned in the relevant {CLIENT} Gate Pass.\n{CLIENT} needs to agree jointly whether to unload same day or next working day to avoid OT cost.\nRelevant OT cost will be agreed before unloading the goods in the timelines agreed.",
+     "measurement": "As per the agreed timelines with LPPL\nLPPL will take vehicles received before 2 pm on working days and based on the vehicle received time.",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "Security will validate the relevancy of the vehicle through the appointment created in Korber and validate the AOD by checking the {CLIENT} Gate Pass.\nContact details and NIC number of drivers should be entered and printed when generating the system gate pass.",
+     "measurement": "Once the vehicle arrives at the guard room",
+     "responsibility": "Security - LPPL"
+    },
+    {
+     "activity": "Update Korber yard management module (vehicle in time) and hand over Korber gate pass with relevant dock no to the driver after authorized by LPPL security officer.",
+     "measurement": "Once the vehicle arrives at LPPL guard room",
+     "responsibility": "Security - LPPL"
+    },
+    {
+     "activity": "The vehicle seal should be checked with the gate pass for inbound vehicles, and a vehicle inspection should be conducted according to the checklist.\nGoods unloading should not start if the security seal is broken or mismatched with the {CLIENT} Gate Pass.\nTake a photograph of the vehicle security seal before breaking and cross check with the mentioned seal no. of customer documents. If any deviation or security seal tampered, inform the customer immediately and obtain further instructions.",
+     "measurement": "",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "Unload the cargo and scan the unique and readable pink sticker barcode provided by {CLIENT} on each master CTN.\nThe master CTNs shall be unloaded and arranged size-wise on the pallets.\nThe unloading supervisor should mark the tally sheet against the packing list and the physical quantity.\nNo DG, dusty, odor cargo will be accepted\nIf there are any changes in pack size, {CLIENT} should inform LPPL in advance.\nIf the CTN length, width, and height are not provided with the packing list, measurements will be check at the dock during unloading.\n(24 × 20 × 12 inches = approximately 0.094 CBM.)\n{CLIENT} shall provide the required EDI stickers, which will be sent along with the FG in the same inbound vehicle.\nAll inbound vehicles for the {CLIENT} PDQ operation will be 40ft .",
+     "measurement": "TTT:\n40ft – 6 Hrs\n20ft – 4 Hrs\nLCL – 3 Hrs",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "Each container a photograph of vehicle inner arrangement should be taken before unloading.\nPalletize the cargo and scan the barcode on the CTN.\nLPPL will only go with CBM using actual cargo dimensions.",
+     "measurement": "",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "If there is any damage or shortages/excess found while unloading, unloading supervisor will communicate these details to OIU Coordinator and OIU Coordinator should communicate (via e-mail) to {CLIENT} along with photographic evidence.\nLPPL will check damages for CTN level (outer appearance for CTN) and will be responsible for CTN qty only.",
+     "measurement": "Within 1 hour of unloading finished time",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "If there are any such discrepancies noticed, {CLIENT} should provide directions on how to proceed.\nIf discrepancies are not addressed within 1hr by client, it is considered as confirmed.\nIf there is an excess quantity compared to the packing list, a new ASN should be created to inbound the excess quantity.\nThe Unloading Supervisor should inform the CSS Data Entry Operator of this through the OIU Coordinator.\nThen, the CSS team should create a new ASN and communicate the details to the Unloading Supervisor through the OIU Coordinator.",
+     "measurement": "Within 1 hour after communicating the discrepancies",
+     "responsibility": "Executive In Charge - {CLIENT}"
+    },
+    {
+     "activity": "Prepare Inbound Discrepancy & Receiving Damages Report and upload into the Job Portal.\nCheck for the open lines and close them if there is no discrepancy.",
+     "measurement": "",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "Conduct the vehicle wise GRN reconciliation based on PL, unloading scan report and discrepancy report.\nThen generate the GRN and upload it into the Job Portal.",
+     "measurement": "Within 15min after receiving unloading confirmation",
+     "responsibility": "CSS Data Entry Operator - LPPL"
+    },
+    {
+     "activity": "OIU Account Coordinator should close the relevant Job created in the Job Portal if there are not any discrepancies in the GRN reconciliation.\nSend the GRN soft copy, Gate Pass, and “Inbound Discrepancy & Receiving Damages” report via automated email to {CLIENT}.",
+     "measurement": "Within 15min after GRN reconciliation",
+     "responsibility": "OIU Account Coordinator - LPPL"
+    },
+    {
+     "activity": "Complete the inbound document file and hand over the file to the Document Control Team.\nFile should include the Tally sheet, Inbound Vehicle Check list, remaining barcodes (if available), Discrepancy report, and Gate Pass.",
+     "measurement": "Within 15 mins after raising the GRN",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "The gate pass should be signed by Account-In Charge and handed over to the driver and vehicle should be released.",
+     "measurement": "Within 30 Minutes after completing the Unloading",
+     "responsibility": "Document Control Operator - LPPL"
+    },
+    {
+     "activity": "{CLIENT} should raise any concern within 24 Hrs. Otherwise it will be considered as confirmed and taken for billing purpose.",
+     "measurement": "Within 48hrs from dispatch time",
+     "responsibility": "Account In Charge - {CLIENT}"
+    },
+    {
+     "activity": "Relevant documents need to be scanned to Auradocs",
+     "measurement": "Within 30min after receiving the unloading file",
+     "responsibility": "Auradocs Document Control Operator"
+    },
+    {
+     "activity": "Put away the cargo to the designated rack locations while scanning, maintaining the agreed size-wise arrangement.",
+     "measurement": "Within same day",
+     "responsibility": "Put-away\nSupervisor-LPPL"
+    },
+    {
+     "activity": "Verify that CTNs are in the correct location and the available no. of CTNs on the location after transferring to the rack location.\nPut away audit should be conducted for all receipt cargo and moved cargo inside the WH.",
+     "measurement": "Within 24 hrs. of unloading",
+     "responsibility": "Put away supervisor - LPPL"
+    },
+    {
+     "activity": "Access will be given to {CLIENT} to get only inventory visibility at any given time.",
+     "measurement": "",
+     "responsibility": "OIU Account Coordinator - LPPL"
+    },
+    {
+     "activity": "Open inbound jobs are to be monitored through Korber and close daily by LPPL Account In Charge.",
+     "measurement": "Daily",
+     "responsibility": "Account In Charge - LPPL"
+    }
+   ],
+   "outbound": [
+    {
+     "activity": "{CLIENT} shall share the vehicle-wise loading plan, including size-wise CTN details.",
+     "measurement": "Weekly plan: Weekly tentative plan should be received every Friday by 4pm - for the next week's outbound shipments.\nDaily plan:\n3 working days prior to dispatch",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "OIU Coordinator uploads shipping plans into the JMS to generate a Job ID and adds generated Job ID into the Job Portal.\nThen add vehicle arrival time slot in the Job Portal according to the slot provided by the client.",
+     "measurement": "Within 15min after receiving the loading plan",
+     "responsibility": "OIU Account Coordinator - LPPL"
+    },
+    {
+     "activity": "Generate pick based on the Job Id uploaded into the Job Portal by the OIU Coordinator",
+     "measurement": "",
+     "responsibility": "CSS Data Entry Operator - LPPL"
+    },
+    {
+     "activity": "Generate picking list based on the sales order pick method.\nOrders will be released for picking in Korber based on the customer order quantity required to generate outbound deliveries. After creating outbound deliveries orders need to be released.\nReleased pick IDs should be uploaded into the Job Portal communicate with the Operational team.",
+     "measurement": "",
+     "responsibility": "CSS Data Entry Operator - LPPL"
+    },
+    {
+     "activity": "If any discrepancies are identified in the order quantity with LPPL inventory, CSS Data Entry Operator communicates to OIU Coordinator and OIU Account Coordinator should get confirmation from client on how to proceed through OIU.",
+     "measurement": "",
+     "responsibility": "OIU Account Coordinator - LPPL"
+    },
+    {
+     "activity": "Scan and pick the CTNs.\nPick and palletize the cargo and move into the designated location (V01).",
+     "measurement": "",
+     "responsibility": "Picking Supervisor-LPPL"
+    },
+    {
+     "activity": "Vehicle arrives at LPPL warehouse.\nTransport arrangement provided by {CLIENT}. They should send the vehicle details to the LPPL OIU coordinator.\nVehicle should be in proper condition and should be able to be sealed.\nThe outbound vehicles should arrive at LPPL 4 days before the planned shipment date\n({CLIENT} shall share the vehicle arrival plan with LPPL in advance to facilitate loading planning and preparation.)\nAll outbound vehicles for the {CLIENT} PDQ operation will be 40ft.",
+     "measurement": "Vehicle to be received before 2pm.\nThe outbound vehicles shall arrive at the LPPL premises at least 4 days before the planned shipment date.",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "Security will validate the relevance of the vehicle.\nIssue a Gate Pass for the vehicle with contact details and NIC number of drivers should be entered and printed when generating the system gate pass.\nCheck the relevance of the vehicle by matching with pre-advised vehicle arrival details and advise the vehicle to park at the loading bay",
+     "measurement": "",
+     "responsibility": "LPPL Security"
+    },
+    {
+     "activity": "Update Korber yard management module (vehicle in time) and hand over Korber gate pass with relevant dock no to the driver after authorized by LPPL security officer.",
+     "measurement": "Once the vehicle arrives at LPPL guard room",
+     "responsibility": "Security - LPPL"
+    },
+    {
+     "activity": "Account In-Charge should hand over loading document file to the Loading Supervisor.\nFile should include loading plan, tally sheet, Vehicle check list, and Vehicle seal.",
+     "measurement": "",
+     "responsibility": ""
+    },
+    {
+     "activity": "A vehicle inspection should be conducted according to the checklist.\nCheck the vehicle trailer condition before loading according to the vehicle check list.\nIf vehicle condition is not satisfactory inform customer and obtain further instructions.\nIf any deviations identified Account In Charge should inform the OIU Coordinator.",
+     "measurement": "Before starting loading the vehicle",
+     "responsibility": "Loading Supervisor-LPPL"
+    },
+    {
+     "activity": "If any deviations are identified OIU Coordinator should contact {CLIENT} and get confirmation on how to proceed and should inform the Operations team.",
+     "measurement": "Within 15min of vehicle checking started",
+     "responsibility": "OIU Account Coordinator - LPPL"
+    },
+    {
+     "activity": "Start loading the CTNs by scanning the pink sticker barcode and cross-checking the CTNs against the size-wise packing list provided by {CLIENT}.\nTake photographs of each loading stage – before loading, at each stack of loading, loading completed, after putting vehicle security seal",
+     "measurement": "TTT:\n40ft – 6 Hrs\n20ft – 4 Hrs\nLCL – 3 Hrs\nOrder fill rate – 100%",
+     "responsibility": "Loading Supervisor-LPPL"
+    },
+    {
+     "activity": "Check open lines and complete loading goods and add security seal to the vehicle. If the container has a side door, a separate seal is not required for it. And LPPL is only responsible for GDN quantity.\nSeal numbers should be mentioned on the GDN.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-LPPL"
+    },
+    {
+     "activity": "Vehicle wise GDN reconciliation is done by the CSS based on the customer requirement and loading scanned report.\nThen generate the GDN and upload it into the Job Portal.",
+     "measurement": "Within 15min of receiving loading completion",
+     "responsibility": "CSS Data Entry Operator - LPPL"
+    },
+    {
+     "activity": "OIU Account Coordinator should close the relevant Job created in the Job Portal if there are not any discrepancies in the GRN reconciliation.\nSend the GDN soft copy, and Gate Pass report automated via email to {CLIENT}.",
+     "measurement": "Within 15min after GDN reconciliation",
+     "responsibility": "OIU Account Coordinator - LPPL"
+    },
+    {
+     "activity": "Complete the outbound document file and hand over the file to the Document Control Team.\nFile should include the Outbound Vehicle Check list, and Gate Pass.",
+     "measurement": "Within 15min after raising the GDN",
+     "responsibility": "Loading Supervisor- LPPL"
+    },
+    {
+     "activity": "The gate pass should be signed by Account-In Charge and handed over to the driver and vehicle should be released.\nVehicle driver needs to accept goods against the dispatch documents (GDN), and he needs to sign the cargo received in full and without any damages.",
+     "measurement": "Within 30 Minutes after completing the Unloading",
+     "responsibility": "Document Control Operator - LPPL"
+    },
+    {
+     "activity": "{CLIENT} acknowledges the receipt of goods. (i.e. e-mail scanned copy of the GDN with {CLIENT} authorized signatory & seal). Otherwise, consider that cargo delivered in full of zero discrepancy & damages",
+     "measurement": "Within 24hrs from dispatch time",
+     "responsibility": "Account In Charge - {CLIENT}"
+    },
+    {
+     "activity": "Relevant documents, such as the Gate Pass and security seal, should be checked at the LPPL gate security.",
+     "measurement": "",
+     "responsibility": "Security LPPL"
+    },
+    {
+     "activity": "Relevant documents need to be scanned to Auradocs",
+     "measurement": "Within 30min after receiving the unloading file",
+     "responsibility": "Auradocs Document Control Operator"
+    },
+    {
+     "activity": "Open outbound jobs to be monitored through Korber and close daily by LPPL Account In Charge.",
+     "measurement": "Daily",
+     "responsibility": "Account In Charge - LPPL"
+    }
+   ]
+  },
+  "objective": "The objective of this Standard Operating Procedure (SOP) is to define the standard processes for managing temperature not controlled warehousing operations and Value-Added Services (VAS) carried out for {CLIENT}.",
+  "scope": [
+   [
+    "Inbound Operation",
+    "Yes"
+   ],
+   [
+    "Outbound Operation",
+    "Yes"
+   ],
+   [
+    "Korber Inventory Management",
+    "Yes"
+   ],
+   [
+    "General VAS Operations",
+    "Yes"
+   ],
+   [
+    "Annexure 01 – Client ERP Management",
+    "Not Required"
+   ],
+   [
+    "Annexure 02 – Volume Matrix",
+    "Yes"
+   ],
+   [
+    "Annexure 03 – KPIs",
+    "Yes"
+   ]
+  ],
+  "definitions": [
+   "LPPL : Logistics Park (PVT) Ltd",
+   "WMS : Warehouse Management System",
+   "PO : Purchase Order",
+   "PL : Packing List",
+   "GRN : Goods Receipts Note",
+   "GDN: Goods Delivery Note",
+   "WH : Warehouse",
+   "SKU: Stock Keeping Unit",
+   "{CLIENT} : {CLIENT}",
+   "TNC : Temperature Not Controlled"
+  ],
+  "volume": [
+   [
+    "S/N",
+    "Activity",
+    "Measurement",
+    "Weekly volume",
+    "Volume"
+   ],
+   [
+    "1",
+    "Inbound Volume",
+    "CBM",
+    "",
+    "400"
+   ],
+   [
+    "2",
+    "Outbound Volume",
+    "CBM",
+    "",
+    "400"
+   ],
+   [
+    "3",
+    "No of Inbound Vehicles",
+    "No of Vehicles",
+    "3/4",
+    "3/4"
+   ],
+   [
+    "4",
+    "No of Invoice /Packing list",
+    "No of packing lists",
+    "3/4",
+    "3/4"
+   ],
+   [
+    "5",
+    "No of Inbound CTNs",
+    "CTNs",
+    "4000",
+    "4000"
+   ],
+   [
+    "6",
+    "No of Outbound Orders",
+    "No of orders",
+    "3/4",
+    "3/4"
+   ],
+   [
+    "7",
+    "No of Outbound Vehicle",
+    "No of Vehicles",
+    "3/4",
+    "3/4"
+   ],
+   [
+    "8",
+    "No of Outbound CTNs",
+    "Pallets",
+    "4000",
+    "4000"
+   ]
+  ],
+  "volumeNote": "",
+  "kpis": [
+   [
+    "1",
+    "Truck Turnaround Time – Inbound/ Outbound",
+    "40 Ft – 6 hrs.\n20 Ft – 4 hrs.\nLCL – 3 hrs."
+   ],
+   [
+    "2",
+    "Cycle count Execution Achievement",
+    "100%"
+   ],
+   [
+    "3",
+    "Inventory Accuracy",
+    "100%"
+   ],
+   [
+    "4",
+    "Location Accuracy",
+    "100%"
+   ],
+   [
+    "5",
+    "Put away Audits",
+    "100%"
+   ],
+   [
+    "6",
+    "Working Hours",
+    "Weekdays - 8.00 a.m. to 5.00 p.m."
+   ],
+   [
+    "7",
+    "Dock to Stock Time/On Time GRN",
+    "Within 24 working hours"
+   ],
+   [
+    "8",
+    "Monitor & Close Open Jobs",
+    "Within 24 working hours"
+   ]
+  ]
+ },
+ "apparel_vas": {
+  "key": "apparel_vas",
+  "label": "Apparel – FG with VAS & FCA inspection",
+  "entity": "LPPL_OFC",
+  "vertical": "Apparel",
+  "source": "OFC- MAS Activewear FG - 27.10.2026 - Draft - OFC - Apparal FG.docx",
+  "sections": {
+   "inbound": [
+    {
+     "activity": "{CLIENT} shall share the booking release including CBM details, for the current week.\n{CLIENT} shall share the finalized shipping report and PPR with the LPPL OIU team for the following week’s shipments.",
+     "measurement": "Booking release – 3 weeks in advance.\nWeekly unloading plan, Shipping report & PPR - should be shared every Friday morning for the following week’s shipping plan.",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "For FG\n{CLIENT} will share the following vehicle-wise documents via email with LPPL OIU Account in-charge:\nFinalized EDI File for Non-VAS CTNs\nFinalized SAP File for VAS CTNs\nEDI Sticker File – PDF (Related to the VAS CTNs)\nVehicle and driver details (Vehicle number, driver's name, contact number, NIC, and estimated arrival time)\n{CLIENT} will send a pre-alert with plant Loading Plan via email when the vehicle is dispatched from the plant, including the updated packing list and PO completion status.\nFor RM\n{CLIENT} will share the PL with item description, box quantity, pack quantity including printing materials.\nAll RM related to the inbound FG shipment shall be received at LPPL at least 48 hours before the arrival of the respective FG vehicle.",
+     "measurement": "All Documents and details - should be shared 24 working hours prior to cargo being received at LPPL WH.\nPre-alert should be shared at the time of vehicle dispatch from the plant.\nVehicle-wise RM PL should receive to LPPL 24 hours prior RM being received at LPPL WH.",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "OIU Coordinator uploads the Packing list (EDI file, SAP file), PPR, booking release into the JMS and adds the Job ID generated from the JMS into the Job Portal.\nThen add vehicle arrival time slot in the Job Portal.\nIf any required details are missing in the packing list, OIU Coordinator should contact {CLIENT} and get the required details before creating ASN.",
+     "measurement": "Within 15min after receiving the inbound documents",
+     "responsibility": "OIU Account In-charge - LPPL"
+    },
+    {
+     "activity": "Packing list (EDI file, SAP file), and PPR (Plant Loading Plan) shared by {CLIENT} shall be used as reference documents for ASN preparation.\nASN attributes should be updated as below,\nFor FG:\n\nFor RM:",
+     "measurement": "Within 1 hour after receiving the inbound documents",
+     "responsibility": "CSS Data Entry Operator - LPPL",
+     "table": [
+      [
+       "Attribute",
+       "Value"
+      ],
+      [
+       "CLIENT_CODE",
+       "{CLIENT}"
+      ],
+      [
+       "DISPLAY_ASN_NUMBER",
+       "ASN Number"
+      ],
+      [
+       "ASN_LINE_NUMBER",
+       "ASN Line Number"
+      ],
+      [
+       "DISPLAY_ITEM_NUMBER",
+       "Client's PO Number"
+      ],
+      [
+       "HU_ID",
+       "EDI Number- Non VAS\nSAP barcode - vas"
+      ],
+      [
+       "SUPPLIER_HU",
+       "CTN no"
+      ],
+      [
+       "LOT_NUMBER",
+       "N/A"
+      ],
+      [
+       "QUANTITY",
+       "Carton Pack Quantity"
+      ],
+      [
+       "PO_LINE_NUMBER",
+       "PO line number"
+      ],
+      [
+       "DISPLAY_PO_NUMBER",
+       "PO Number"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE1",
+       "Fleece / Non Fleece"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE2",
+       "Color"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE3",
+       "Size"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE4",
+       "SAP Material"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE5",
+       "Plant"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE6",
+       "Production SO"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE7",
+       "Production LI"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE8",
+       "Shipping SOLI"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE9",
+       "Style"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE10",
+       "VAS/ Non-VAS"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE11",
+       "PO Type"
+      ],
+      [
+       "TYPE_QC",
+       "N"
+      ],
+      [
+       "UOM",
+       "PCS"
+      ],
+      [
+       "S_UOM",
+       "CTN"
+      ],
+      [
+       "S_QTY",
+       "1"
+      ],
+      [
+       "PACKAGE_TYPE",
+       "CBM per CTN"
+      ],
+      [
+       "Vendor Code",
+       "{CLIENT}"
+      ]
+     ]
+    },
+    {
+     "activity": "Creates vehicle appointment in the Korber.",
+     "measurement": "Once actual vehicle arrival time communicates by {CLIENT}",
+     "responsibility": "OIU Account In-charge - LPPL"
+    },
+    {
+     "activity": "Vehicle arrives at LPPL warehouse.\n{CLIENT} shall provide container security seal for inbound vehicles. The seal number shall be mentioned in the relevant {CLIENT} Gate Pass.\n{CLIENT} needs to agree jointly whether to unload same day or next working day to avoid OT cost.\nCargo should be in-house (PO LI should be Completed) 48 hrs. prior to the loading date. – 90% of the cargo scheduled for loading next week should be received into the warehouse during the current week, and the relevant PO/LI must be completed.",
+     "measurement": "LPPL will receive vehicles at 8 a.m",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Security will validate the relevancy of the vehicle through the appointment created in Korber.\nContact details and NIC number of drivers should be entered and printed when generating the system gate pass.",
+     "measurement": "Once the vehicle arrives at the guard room",
+     "responsibility": "LPPL Security"
+    },
+    {
+     "activity": "Update Korber yard management module (vehicle in time) and hand over the Korber gate pass with the relevant dock no to the driver after being authorized by the LPPL security officer.",
+     "measurement": "Once the vehicle arrives at the LPPL guard room",
+     "responsibility": "Security - LPPL"
+    },
+    {
+     "activity": "A vehicle inspection should be conducted according to the checklist, and the vehicle seal should be checked with the gate pass for inbound vehicles.\nCargo unloading should not start if the security seal is broken or mismatched.\nTake a photograph of the vehicle security seal before breaking and cross-check with the mentioned seal no. of the customer documents. If any deviation or security seal is tampered, inform the customer immediately and obtain further instructions.\nScan the Gate Pass to Korber before starting the unloading to dock in the vehicle systematically.",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - LPPL"
+    },
+    {
+     "activity": "Unload the cartons and scan each barcode simultaneously using the Korber scanner for the Korber system.\nScan the EDI barcode for Non-VAS CTNs and the SAP barcode for VAS CTNs.\nLPPL unloading supervisor will mark the cargo on the tally sheet.\nA printout of loading plan from plant document will be taken by the unloading supervisor and it will be checked by the supervisor to tally the inbound quantity during unloading.\nDuring unloading, cartons shall be unloaded and segregated simultaneously according to the PO/LI level for non-VAS shipments and the SO/LI level for VAS shipments.\nPalletize the cargo according to the relevant PO/LI and SO/LI. Cartons belonging to different PO/LIs shall not be mixed on the same pallet.\nUnloading priority shall be given to urgent vehicles based on the separate action plan shared by {CLIENT}, with vehicles containing the maximum number of completed POs prioritized for unloading.",
+     "measurement": "Upon dock in the vehicle\nTruck Turnaround Time:\n20ft: 3 Hrs.",
+     "responsibility": "Inbound Supervisor - LPPL"
+    },
+    {
+     "activity": "Shopfloor transaction should be completed based on the Korber scan at unloading.",
+     "measurement": "",
+     "responsibility": "CSS - Data entry Operator"
+    },
+    {
+     "activity": "If there is any damage or shortages/excess found while unloading, unloading supervisor will communicate these details to OIU Coordinator and OIU Coordinator should communicate (via e-mail) to {CLIENT} along with photographic evidence.\nLPPL will check damages for CTN level (outer appearance for CTN) and will be responsible for CTN qty only.",
+     "measurement": "Within 1 hour of unloading finished time",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "If there are any such discrepancies noticed, {CLIENT} should provide directions on how to proceed.\nAll discrepancies raised must be resolved within a maximum of 1 hour. Further, the resolution of discrepancies must be done via email, and the respective documentation trail (including email correspondence) must be maintained in a folder as evidence of resolution and action taken thereon.\nIf a physical inspection is required, the discrepancy must be resolved within 24 hours of notification to {CLIENT}.\nIf excess Qty is found at unloading vehicle will not be released until direction received from the client.\nIf damage/discrepancy is not addressed within 1 hrs by {CLIENT}, it is considered confirmed.",
+     "measurement": "Within 1 hour after communicating discrepancies by LPPL",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Prepare Inbound Discrepancy & Receiving Damages Report and upload into the Job Portal.\nCheck for the open lines and close them if there is no discrepancy.",
+     "measurement": "",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "Vehicle-wise GRN reconciliation is done based on the plant loading plan, GRN, and discrepancy report.\nThen generate the GRN and upload it into the Job Portal.",
+     "measurement": "Within 15 mins. after receiving unloading confirmation",
+     "responsibility": "GRN/GDN Team - LPPL"
+    },
+    {
+     "activity": "OIU Account Coordinator should close the relevant Job created in the Job Portal if there are not any discrepancies in the GRN reconciliation.\nDiscrepancy Format TBA\nSend the GRN soft copy, Gate Pass, and “Inbound Discrepancy & Receiving Damages” report via automated email to {CLIENT}.",
+     "measurement": "Within 15min after GRN reconciliation",
+     "responsibility": "OIU Account Coordinator - LPPL"
+    },
+    {
+     "activity": "Complete the inbound document file and hand over the file to the Document Control Team.\nFile should include the Tally sheet, Inbound Vehicle Check list, Discrepancy report, and Gate Pass.",
+     "measurement": "Within 15 mins after raising the GRN",
+     "responsibility": "Unloading Supervisor- LPPL"
+    },
+    {
+     "activity": "The gate pass should be signed by Account-In Charge and handed over to the driver and vehicle should be released.",
+     "measurement": "Within 1 hours after raising the GRN",
+     "responsibility": "Inbound Supervisor - LPPL"
+    },
+    {
+     "activity": "{CLIENT} should raise any concern within 24 Hrs. Otherwise it will be considered as confirmed and taken for billing purpose.",
+     "measurement": "Within 24hrs from dispatch time",
+     "responsibility": "Account In Charge - {CLIENT}"
+    },
+    {
+     "activity": "Relevant documents need to be scanned to Auradocs.\n(Same unloading process should be followed to the RM)",
+     "measurement": "Within 30min after receiving the unloading file",
+     "responsibility": "Auradocs Document Control Operator"
+    },
+    {
+     "activity": "PO-completed pallets shall be arranged in the designated area, ready for CTN audit based on the priority.\nPO-incomplete pallets shall be transferred to the designated racking area for put away.\nHandling of Remaining CTNs from Previous Shipments:\nIf the current shipment contains CTNs remaining from an incomplete PO in a previous shipment, the operator shall identify the relevant pallet and its location using the RF device.\nThe pallet shall be brought to the staging area, and the remaining CTNs shall be stacked onto the relevant pallet.\nIf the PO is completed, the pallet shall be transferred to the designated area for CTN audit. If the PO remains incomplete, the pallet shall be transferred to the designated racking location for put away.",
+     "measurement": "Within same day",
+     "responsibility": "Put away supervisor - LPPL"
+    },
+    {
+     "activity": "Verify that cartons are in the correct location and the available no. of cartons in the location after transferring to the rack location.\nPut-away audit should be conducted for all received cargo and moved cargo inside the WH.",
+     "measurement": "Within 24 hrs of unloading",
+     "responsibility": "Put away supervisor - LPPL"
+    },
+    {
+     "activity": "Open inbound jobs are monitored through the Korber and closed weekly by the LPPL Account In-charge.",
+     "measurement": "Weekly",
+     "responsibility": "LPPL – Account In-charge"
+    }
+   ],
+   "inspection": [
+    {
+     "activity": "Prepare the current day FCA offering plan based on the updated PO details and pre-alert email.\nCommunicate the finalized plan to the {CLIENT} FCA team, Carton Audit team, and Inbound put away team.\nPriorities the FCA offering list based on the week and shipping plan.",
+     "measurement": "Yesterday, 4.00 PM",
+     "responsibility": "OIU Account In-charge - LPPL"
+    },
+    {
+     "activity": "Download and print the Final audit sheet, PO sheet, DI (Delivery Instructions), Factory Packing list Document from the mercury system for the FCA offering PO/LIs.\nProvide the relevant PO/LI in Nike Connect system and generate PO and DI printouts.\nThe relevant PO/LI should be marked on the PO printed and the PO/LI will be written on the top of DI document.\nThe factory packing plan is printed through the mercury system.\nWhen prioritizing the FCA offers which should be attend priorities should be as follows;\nPriority 1 = “in stock” GAC current week\nPriority 2 = “same day unload” GAC current week\nPriority 3 = All the complete POLIs",
+     "measurement": "Upon receiving FCA offering list",
+     "responsibility": "FCA Offering Supervisor"
+    },
+    {
+     "activity": "Print Diamond mark stickers with the destination port information for each PO/LI.\n(All sticker printing instructions ( Stricker size /Font type/Font size/ sticker color code) should be provided by the client)\nThe relevant diamond mark sticker qty need to be equal to the relevant PO carton qty.",
+     "measurement": "",
+     "responsibility": "Supervisor FCA Offer - LPPL"
+    },
+    {
+     "activity": "File the following FCA documents and Carton Audit Pending CTN stickers,\nFinal Audit Sheet\nPO Sheet\nDI (Delivery Instructions)\nFactory Packing List\nDiamond Stickers",
+     "measurement": "After printing all FCA documents",
+     "responsibility": "Supervisor FCA Offer - LPPL"
+    },
+    {
+     "activity": "Check the Diamond mark and destination port information on the Delivery Instruction Document & check with the stickers received. Then paste the relevant stickers on the carton.\nLPPL shall pre-check all POs against the physical carton quantities and verify that the Diamond Mark stickers are correct and match the relevant PO details.",
+     "measurement": "Before CTN audit",
+     "responsibility": "Supervisor FCA Offer - LPPL"
+    },
+    {
+     "activity": "File the following FCA documents and hand them over to the {CLIENT} Carton Audit Team:\nFinal Audit Sheet\nPO Sheet\nDI (Delivery Instructions)\nFactory Packing List",
+     "measurement": "After Sticker pasting and pre CTN audit",
+     "responsibility": "Supervisor FCA Offer - LPPL"
+    },
+    {
+     "activity": "The {CLIENT} team shall carry out the CTN audit and request the team to provide relevant CTNs for FCA.",
+     "measurement": "After communicating PO/LIs are ready for CTN Audit",
+     "responsibility": "CTN auditor – {CLIENT}"
+    },
+    {
+     "activity": "Identify the FCA offering CTNs using the documents in the file (Grid).\nPick the required cartons for the FCA offer, scan them, and stack them on pallets by PO/LI.\nMark the selected cartons on the relevant Final Audit Sheet.\nMove the pallets to the FCA Offering Room.",
+     "measurement": "",
+     "responsibility": "Supervisor FCA Offer – LPPL"
+    },
+    {
+     "activity": "Sign the PO sheet and accept the FCA offer cartons to the FCA room.",
+     "measurement": "Upon receiving the FCA cartons from warehouse",
+     "responsibility": "Supervisor FCA Room – LPPL"
+    },
+    {
+     "activity": "Select the CTNs for FCA offering and open them under CCTV surveillance.\nSelect the required garments for FCA offering and keep the open CTNs turned to the other side under CCTV surveillance in dedicated area.\nHand over the selected garments to the unpacking team for unpacking and inspection.",
+     "measurement": "After cartons transferred to FCA room",
+     "responsibility": "Supervisor FCA Room – LPPL"
+    },
+    {
+     "activity": "Complete the FCA process.\nAfter completion, the FCA auditor shall sign the PO Sheet and Final Audit Sheet.\nUpdate the Pass/Fail/Hold status of each PO/LI in the (Nike Inspection Portal) Shipping Report\nInspection approved Timeline: Within 24 hrs. after offering\n(LPPL shall have the remaining 24 hours to dispatch the cargo after FCA completion and approval.)\nThe PO lines scheduled for dispatch in the relevant week must complete the FCA process by the final cut-off time of Thursday at 5:00 p.m. of that week.",
+     "measurement": "For Holding PO lines : FCA should be cleared within 24 hrs",
+     "responsibility": "FCA Auditor – {CLIENT}"
+    },
+    {
+     "activity": "Once the inspection is completed, repack the garments and pass them through the Metal Detector (MD).\nAfter the MD, place the garments back into the CTNs and count them using the item scanner. Then, seal the CTNs with tape and apply a verification sticker.\nAny shortages shall be identified during the CTN repacking stage.",
+     "measurement": "After completing the FCA offering",
+     "responsibility": "Supervisor FCA Room – LPPL"
+    },
+    {
+     "activity": "Complete the 9-point Calibration Report Checklist for garments that have passed through the Metal Detector (MD).",
+     "measurement": "",
+     "responsibility": "Supervisor FCA Room – LPPL"
+    },
+    {
+     "activity": "Separate the inspection failed garments.\nAfter passing the inspection, update the Audit Sheets with the inspection results and move the cartons to the warehouse.\nAnd also need to update in the record book since the damage garment and the carton need to remain in the FCA room.\nHold/Rejected PO/LIs in the FCA room shall be kept separately or moved to a designated storage area to avoid mixing with other items.\nIf a PO/LI remains on hold for more than 24 hours, only the relevant cartons on hold shall be kept in a designated separate area within the FCA room. The remaining cartons belonging to the same PO/LI shall be moved to a suitable designated storage area outside the FCA room.",
+     "measurement": "After FCA completed",
+     "responsibility": "Supervisor FCA Room – LPPL"
+    },
+    {
+     "activity": "After completing the FCA process and final audit, sign the PO document and hand over the goods.",
+     "measurement": "",
+     "responsibility": "Supervisor FCA Room – LPPL"
+    },
+    {
+     "activity": "Receive the completed FCA cartons back into the warehouse. Scan and put away the goods in the designated warehouse locations (same PLT) assigned to the relevant PO/LI.",
+     "measurement": "",
+     "responsibility": "Supervisor FCA Offer – LPPL"
+    },
+    {
+     "activity": "Hand over the updated Final Audit Report, including the Pass/Fail/Hold status, to the Data Entry Operator.",
+     "measurement": "",
+     "responsibility": "Supervisor FCA Offer – LPPL"
+    },
+    {
+     "activity": "Update the Pass/Fail/Hold status of each PO/LI in the (Nike Inspection Portal) Shipping Report.",
+     "measurement": "",
+     "responsibility": "FCA auditor – {CLIENT}"
+    }
+   ],
+   "outbound": [
+    {
+     "activity": "Receive the weekly shipping plan and future shipping report details from {CLIENT}.\nOnly the finalized shipping plan shared by {CLIENT} on Friday morning shall be considered for planning.",
+     "measurement": "Every Friday morning before 12.00 PM",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "In some cases, {CLIENT} may advise LPPL by Wednesday before 12:00 p.m. to include specific POs in the shipping plan, with a maximum of 3 POs.",
+     "measurement": "Wednesday before 12:00 p.m.",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "The CSS team shall share the ERD (Estimated received date) advancement with the OIU team (Next week’s shipping plan).",
+     "measurement": "Friday evening this week",
+     "responsibility": "CSS Data Entry Operator - LPPL"
+    },
+    {
+     "activity": "Share the ERD advancement with {CLIENT}",
+     "measurement": "Friday evening this week",
+     "responsibility": "OIU Account In-charge - LPPL"
+    },
+    {
+     "activity": "Download updated summary file from the Nike Inspection Portal.\nShare the completed PO details for vehicle planning.\nCheck the FCA pass/fail/hold status in the portal and include only FCA-passed POs/LIs.",
+     "measurement": "Friday evening this week",
+     "responsibility": "CSS Data Entry Operator - LPPL"
+    },
+    {
+     "activity": "Share the completed PO details with {CLIENT}.",
+     "measurement": "Friday evening this week",
+     "responsibility": "OIU Account In-charge - LPPL"
+    },
+    {
+     "activity": "{CLIENT} shall share vehicle wise loading plan and the vehicle number, relevant vehicle details.\nVehicle seals shall be provided by {CLIENT}.",
+     "measurement": "24 prior hrs. cargo dispatched from the WH",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "OIU Coordinator uploads loading plans into the JMS to generate a Job ID and adds generated Job ID into the Job Portal.\nThen add vehicle arrival time slot in the Job Portal according to the slot provided by the client.",
+     "measurement": "Within 15 min. after receiving the shipment plan",
+     "responsibility": "OIU Account In-charge - LPPL"
+    },
+    {
+     "activity": "Based on the loading plan shared by {CLIENT}, CSS Data Entry Operator will create the pick.",
+     "measurement": "",
+     "responsibility": "CSS Data Entry Operator - LPPL"
+    },
+    {
+     "activity": "Generate picking list based on the barcode pick method.\nReleased pick IDs should be shared with the Operational team through the Job Portal.",
+     "measurement": "",
+     "responsibility": "CSS Data Entry Operator - LPPL"
+    },
+    {
+     "activity": "Pick the cargo while scanning into Korber and move it to the designated location (V01).",
+     "measurement": "",
+     "responsibility": "Picking Supervisor-LPPL"
+    },
+    {
+     "activity": "Creates vehicle appointment in the Korber.",
+     "measurement": "Once actual vehicle arrival time communicates by {CLIENT}",
+     "responsibility": "OIU Account In-charge - LPPL"
+    },
+    {
+     "activity": "Vehicle arrives at LPPL warehouse.\nTransport arrangement provided by {CLIENT}. They should send the vehicle details to the LPPL OIU coordinator.\nVehicle should be in proper condition and should be able to be sealed.",
+     "measurement": "Vehicle to be received before 8 am.",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Security will validate the relevance of the vehicle.\nIssue a Gate Pass for the vehicle with contact details and NIC number of drivers should be entered and printed when generating the system gate pass.\nCheck the relevance of the vehicle by matching pre-advised vehicle arrival details.\nAdvise the vehicle to park at the loading bay",
+     "measurement": "",
+     "responsibility": "LPPL Security"
+    },
+    {
+     "activity": "Update Korber yard management module (vehicle in time) and hand over Korber gate pass with relevant dock no to the driver after authorized by LPPL security officer.",
+     "measurement": "Once the vehicle arrives at LPPL guard room",
+     "responsibility": "Security - LPPL"
+    },
+    {
+     "activity": "Account In-Charge should hand over loading document file to the Loading Supervisor.\nFile should include vehicle loading plan, tally sheet, Vehicle check list, Vehicle seal and {CLIENT} shipment documents.",
+     "measurement": "",
+     "responsibility": "Account in charge - LPPL"
+    },
+    {
+     "activity": "A vehicle inspection should be conducted according to the checklist.\nIf vehicle condition is not satisfactory inform the customer and obtain further instructions.\nTake photographs of each loading stage – before loading, at each stack of loading, loading completed, after putting vehicle security seal.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-LPPL"
+    },
+    {
+     "activity": "Scan the gate pass to Korber before loading the cartons\nLoad the container as per instructions given by {CLIENT}.\nStart loading the goods while simultaneously scanning into Korber, scanning the Mercury system against the received loading plan.\n• Before dispatch, all EDIs shall be scanned into Mercury system. Need to finalize the PO level detail sharing method with CSS",
+     "measurement": "TTT – 4Hrs for 20ft\nTTT – 6Hrs for 40ft\nTTT – 3Hrs for LCL",
+     "responsibility": "Loading Supervisor-LPPL"
+    },
+    {
+     "activity": "Check for Loading history, before completing the loading and raise the loading confirmation to CSS team.\nUpload loading images and discrepancies with the loading confirmation upload to the job portal",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-LPPL"
+    },
+    {
+     "activity": "Generate packing list from Mercury system.",
+     "measurement": "After Mercury scanning completed",
+     "responsibility": "CSS Data Entry Operator - LPPL."
+    },
+    {
+     "activity": "Generate the loading plan and factory commercial invoice.",
+     "measurement": "",
+     "responsibility": "CSS Data Entry Operator - LPPL."
+    },
+    {
+     "activity": "Complete the PGI and Generate PGI from the SAP system.",
+     "measurement": "Within 15 min. after receiving the loading confirmation",
+     "responsibility": "CSS Data Entry Operator - LPPL."
+    },
+    {
+     "activity": "Generate the GDN in the Korber system. Hand over the documents and GDN to the driver. The GDN team shall tally the dispatch quantity in SAP system and the Korber inventory.\nVehicle-wise GDN should be reconciled with the shipment plan quantity and loading scan report. Generate the GDN in Korber and update the job portal.",
+     "measurement": "Within 15 min. after receiving the loading confirmation",
+     "responsibility": "GRN /GDN Team - LPPL"
+    },
+    {
+     "activity": "OIU Account Coordinator should close the relevant Job created in the Job Portal if there are not any discrepancies in the GRN reconciliation.\nSend the GDN soft copy, and Gate Pass report automated via email to {CLIENT}.",
+     "measurement": "Within 15min after GDN reconciliation",
+     "responsibility": "OIU Account In-charge - LPPL"
+    },
+    {
+     "activity": "LPPL ensure that the following documents are handed over to the driver:",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-LPPL",
+     "table": [
+      [
+       "Description",
+       "Hard Copy",
+       "Special comments",
+       "Responsibility"
+      ],
+      [
+       "Loading Plan",
+       "3",
+       "",
+       "CSS / LPPL"
+      ],
+      [
+       "Factory Packing List",
+       "2",
+       "Mercury System",
+       "CSS / LPPL"
+      ],
+      [
+       "Factory Commercial Invoice",
+       "1",
+       "",
+       "CSS / LPPL"
+      ],
+      [
+       "CARGO DESPATCH NOTE",
+       "3",
+       "(CDN)",
+       "Universal"
+      ],
+      [
+       "SHIPPING NOTE",
+       "3",
+       "(CDN) Only DAMCO",
+       "Universal"
+      ],
+      [
+       "GDN",
+       "1",
+       "Korber",
+       "GDN Team /LPPL"
+      ],
+      [
+       "SAP PGI print",
+       "1",
+       "",
+       "CSS / LPPL"
+      ]
+     ]
+    },
+    {
+     "activity": "Also need to get the Driver name/ ID/ Signature for future reference by LPPL.\nSeal the vehicle and provide additional seals to the vehicles which goes to the yard.\nThe outbound vehicles travelling to yard has to put a vehicle seal by security and 2 additional vehicle seals are provided to the driver.\nIf the additional seals are not used during the trip, the driver has to return the vehicle seals to EFL through the security. If second seal is required to tact, client’s representative need to come and take over the new seal after signing the 1st seal is intact.",
+     "measurement": "",
+     "responsibility": ""
+    },
+    {
+     "activity": "Release the vehicle and communicate dispatch details and Loading photos are uploaded to SharePoint for future reference.",
+     "measurement": "within 2 hrs from dispatch time",
+     "responsibility": "Loading Supervisor-LPPL"
+    },
+    {
+     "activity": "Gate Pass should be checked at the LPPL gate security.",
+     "measurement": "",
+     "responsibility": "Security LPPL"
+    },
+    {
+     "activity": "Circulated {CLIENT} loaded container details, gate pass and GDN to {CLIENT} operations team and {CLIENT} commercial team via email.",
+     "measurement": "Within 3 hours, once the vehicle is dispatched",
+     "responsibility": "OIU Account In-charge - LPPL"
+    },
+    {
+     "activity": "{CLIENT} acknowledges the receipt of goods considering the GDN shared by OIU team. Otherwise, consider that the cargo was delivered full of zero discrepancies & damages.",
+     "measurement": "within 24 hrs from LPPL dispatch time",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Complete the outbound document file and hand over the completed file to the office",
+     "measurement": "",
+     "responsibility": "LPPL – Account In-charge"
+    },
+    {
+     "activity": "Open outbound jobs to be monitored through Korber and close weekly by the LPPL system operator.",
+     "measurement": "Daily",
+     "responsibility": "LPPL – Account In-charge"
+    }
+   ],
+   "inventory": [
+    {
+     "activity": "A cycle count should be conducted daily, covering a percentage of the inventory to ensure that all items are counted within 90 days.",
+     "measurement": "",
+     "responsibility": "Inventory Control team"
+    }
+   ]
+  },
+  "objective": "Objective of this standard operating procedure (SOP) is to explain the standard process to be followed during receipt, storage & handling, carton audit, VAS and issuing finished goods for inspection from {CLIENT} at LPPL Orugodawtta – 3PL Fulfillment Center.",
+  "scope": [
+   [
+    "Inbound Operation",
+    "Yes"
+   ],
+   [
+    "Outbound Operation",
+    "Yes"
+   ],
+   [
+    "Korber Inventory Management",
+    "Yes"
+   ],
+   [
+    "General VAS Operations\nInspection Offering",
+    "Yes"
+   ],
+   [
+    "Annexure 01 – Client ERP Management",
+    "To be attached"
+   ],
+   [
+    "Annexure 02 – Volume Matrix",
+    "Yes"
+   ],
+   [
+    "Annexure 03 – KPIs",
+    "Yes"
+   ],
+   [
+    "Annexure 04 – Other Supporting Details",
+    "Yes"
+   ]
+  ],
+  "definitions": [
+   "CDN – Cargo Delivery Note",
+   "DI – Display Instructions",
+   "EDI – Electronic Data Interchange",
+   "GAC – Goods at Consolidated",
+   "LP – License Plate",
+   "LPPL – Logistics Park Pvt Ltd",
+   "MD – Metal Detection",
+   "FCA– Factory Certified Auditor",
+   "PL– Packing List",
+   "PO – Purchase Order",
+   "PO/LI – Purchase Order Line",
+   "SKU – Stock Keeping Unit",
+   "ETA– Estimated Time of Arrival",
+   "GRN– Goods Receipts Note",
+   "WH– Warehouse",
+   "WMS – Warehouse Management System"
+  ],
+  "volume": [
+   [
+    "",
+    "Per Month",
+    "Per Week",
+    "Per Day"
+   ],
+   [
+    "Total Inbound PCs",
+    "720,000",
+    "180,000",
+    "32,727"
+   ],
+   [
+    "Total Outbound PCs",
+    "720,000",
+    "180,000",
+    "32,727"
+   ],
+   [
+    "Total Inspection offering PCs",
+    "50,000",
+    "12,500",
+    "2,273"
+   ],
+   [
+    "Total VAS Pcs per month",
+    "200,000",
+    "50,000",
+    "9,091"
+   ]
+  ],
+  "volumeNote": "",
+  "kpis": [
+   [
+    "1",
+    "Unloading Rate",
+    "20 CBM Per Hour"
+   ],
+   [
+    "2",
+    "Put-Away Rate",
+    "20 CBM Per Hour"
+   ],
+   [
+    "3",
+    "Picking Efficiency",
+    "20 CBM Per Hour"
+   ],
+   [
+    "4",
+    "Loading rate",
+    "20 CBM Per Hour"
+   ]
+  ]
+ },
+ "food": {
+  "key": "food",
+  "label": "Food & Beverage",
+  "entity": "LPPL_PFC",
+  "vertical": "Finished Goods Warehouse Operation",
+  "source": "PFC - LION_13.10.2026-V01- Food.docx",
+  "sections": {
+   "inbound": [
+    {
+     "activity": "{CLIENT} provides the inbound plan for the shipments to be in-house.\nWeekly Plan: Number of vehicles and planned in-house dates for the upcoming week's inbound shipments.\nDaily Plan: Vehicle details, driver details, expected vehicle arrival time, and the unloading plan should be shared at least 24 hours before the vehicle arrives at the LPPL gate.",
+     "measurement": "Weekly Plan: Weekly tentative plan should be received every Friday by 4pm - for the next week's inbound shipments.\nDaily Plan: Daily inbound plan must be confirmed 24 working hours prior to cargo being received at LPPL WH.",
+     "responsibility": "Executive in charge- {CLIENT}"
+    },
+    {
+     "activity": "{CLIENT} provides pre-advice with invoice/ packing list (Excel preferred), and vehicle/driver details.\nSKU details mentioned in the packing list: Invoice number, Material code, Material Description, Lot Number, Quantity, UOM, Pallet No, Remark, etc.\nThe client should provide the length, width, and height details of the PLTs for item master update in Korber. If the required dimensions are not provided by the client, LPPL will measure the PLT dimensions during the inbound process and update the details in Korber.\nAll documents pertain to a single vehicle to be received at once in a single mail.",
+     "measurement": "Relevant documents & information: 24 working hours prior to shipment received to WH Operations Team\nAdherence to documents receipt by the cut-off time should be – 100%",
+     "responsibility": "Executive in charge- {CLIENT}"
+    },
+    {
+     "activity": "OIU Coordinator uploads the packing list into the JMS and adds the Job ID generated from the Job Portal.\nThen add vehicle arrival time slot in the Job Portal.\nIf any required details are missing in the packing list, OIU Coordinator should contact {CLIENT} and get the required details before creating ASN.",
+     "measurement": "Within 15min after receiving the packing list",
+     "responsibility": "OIU Account Coordinator - PFC"
+    },
+    {
+     "activity": "Download the PL from the JMS and format prepare the excel sheet. Upload it to the Korber to create ASN and update it to the Job Portal.\nASN attributes should be updated as below,\nFor PLT-In PLT-Out:",
+     "measurement": "",
+     "responsibility": "CSS Data Entry Operator - PFC",
+     "table": [
+      [
+       "Attribute",
+       "Value"
+      ],
+      [
+       "CLIENT_CODE",
+       "{CLIENT}"
+      ],
+      [
+       "DISPLAY_ASN_NUMBER",
+       "ASN Number"
+      ],
+      [
+       "ASN_LINE_NUMBER",
+       "ASN Line Number"
+      ],
+      [
+       "DISPLAY_ITEM_NUMBER",
+       "Item Code/HS Code"
+      ],
+      [
+       "HU_ID",
+       "Barcode Number"
+      ],
+      [
+       "SUPPLIER_HU",
+       "PLT no"
+      ],
+      [
+       "LOT_NUMBER",
+       "Lot Number"
+      ],
+      [
+       "QUANTITY",
+       "Number of Pallets (PLTs)"
+      ],
+      [
+       "PO_LINE_NUMBER",
+       "N/A"
+      ],
+      [
+       "DISPLAY_PO_NUMBER",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE1",
+       "Batch Number"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE2",
+       "Container Number"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE3",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE4",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE5",
+       "TBC"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE6",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE7",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE8",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE9",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE10",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE11",
+       "N/A"
+      ],
+      [
+       "TYPE_QC",
+       "N/A"
+      ],
+      [
+       "UOM",
+       "PLT"
+      ],
+      [
+       "S_UOM",
+       "PLT"
+      ],
+      [
+       "S_QTY",
+       "No of PLT QTY"
+      ],
+      [
+       "PACKAGE_TYPE",
+       "CBM per PLT"
+      ],
+      [
+       "Vendor Code",
+       "Client Code"
+      ],
+      [
+       "GROSS_WEIGHT",
+       "Weight"
+      ],
+      [
+       "NET_WEIGHT",
+       "N/A"
+      ],
+      [
+       "SUPPLIER_DESC",
+       "{CLIENT}"
+      ],
+      [
+       "EXP(MM/DD/YYYY)",
+       "Expire Date"
+      ]
+     ]
+    },
+    {
+     "activity": "Download the PL, prepare the ASN format, upload it to Korber middleware to create ASN and update the template to generate barcode stickers to paste on the goods at the point of unloading.",
+     "measurement": "Before vehicle arrival to PFC gate",
+     "responsibility": "CSS Team"
+    },
+    {
+     "activity": "Download the ASN and generate barcode stickers to be pasted on the goods at the point of unloading in PLT level.\nAccount In-Charge should hand over a file including PL, barcode stickers, tally sheet and vehicle check list to the Unloading Supervisor.\nAccount In-Charge should provide directions to supervisor to paste barcode stickers in PLT level based on the packing list.",
+     "measurement": "Before vehicle arrival to LPPL gate",
+     "responsibility": "Account In Charge - LPPL"
+    },
+    {
+     "activity": "{CLIENT} communicates with OIU team on the actual clearance schedule (Vehicle Arrival time) with volume and mutually agrees on the unloading plan. Overtime hours need to be agreed at the same time.",
+     "measurement": "24 hours prior to vehicle arrival time",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Creates vehicle appointment in the Korber.",
+     "measurement": "Once actual vehicle arrival time communicates from {CLIENT}",
+     "responsibility": "OIU Account Coordinator - PFC"
+    },
+    {
+     "activity": "Vehicle arrives at PFC warehouse.\nInbound vehicles should contain security seals, and their number should be mentioned on the gate pass.\nRelevant OT cost will be agreed before unloading the goods in the timelines agreed.",
+     "measurement": "As per the agreed timelines with PFC coordinator.\nIn general, PFC will take vehicles before 11am (non-palletized) & 2pm (palletized) on working days and based on the vehicle received time PFC",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Security will validate the relevancy of the vehicle through the appointment created in Korber and documents (Vehicle gate pass) with the driver.",
+     "measurement": "Once the vehicle arrives at PFC guard room",
+     "responsibility": "Security - PFC"
+    },
+    {
+     "activity": "Update High Jump yard management module (vehicle in time) and hand over High Jump gate pass with relevant dock no to the driver after authorized by PFC security officer.",
+     "measurement": "Once the vehicle arrives at PFC guard room",
+     "responsibility": "Security - PFC"
+    },
+    {
+     "activity": "The vehicle arrives at the pre-assigned dock.\nA vehicle inspection should be conducted according to the checklist, and the vehicle seal should be checked with the gate pass for inbound vehicles.\nMaterial unloading should not start if the security seal is broken.\nTake a photograph of the vehicle security seal before breaking and cross check with the mentioned seal no. of customer documents. If any deviation or security tampered, inform the customer immediately and obtain further instructions.",
+     "measurement": "",
+     "responsibility": "Unloading supervisor-PFC"
+    },
+    {
+     "activity": "Obtain relevant documents from the vehicle driver and check validity of documents (P/L and Check whether seal is intact against the P/L).\nUnload the cargo and segregate the trade and sample stocks separately as per the packing list.\nPaste and scan the barcode on each PLT into Korber.\nAll cargo must arrive on pallets. Loose cargo will not be accepted.\nNo damaged goods, dusty cargo will be accepted.",
+     "measurement": "Ex: TTT – 6Hrs for 40ft (non- palletized).",
+     "responsibility": "Inbound Supervisor - PFC"
+    },
+    {
+     "activity": "Total number of PLT received as per the packing list will be confirmed within 3 hours of unloading finished time.\nEach and every container a photograph of the inner arrangement should be taken before unloading.\nPhotographs of the custom samples will be shared with the customer.\nPFC will capture each case length / width /height at inbound, in order to calculate CBM for billing purposes.\nPFC will communicate the CBM details shipment-wise (i.e. Item level received CBM) which {CLIENT} should raise any concern within 48 Hrs. Otherwise it will consider as confirmed and considered for billing purpose.",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - PFC"
+    },
+    {
+     "activity": "Prepare Inbound Discrepancy & Receiving Damages Report and upload into the Job Portal.\nCheck for the open lines and close them if there is no discrepancy.",
+     "measurement": "After the unloading, discrepancy note share with the customer within 6Hrs.",
+     "responsibility": "Unloading Supervisor- PFC"
+    },
+    {
+     "activity": "If there are any such discrepancies noticed, {CLIENT} should provide directions on how to proceed.\nIf discrepancies are not addressed within 1hr by client, it is considered as confirmed.\nIf there is an excess quantity compared to the packing list, a new ASN should be created to inbound the excess quantity.\nThe Unloading Supervisor should inform the CSS Data Entry Operator of this through the OIU Coordinator.\nThen, the CSS team should create a new ASN and communicate the details to the Unloading Supervisor through the OIU Coordinator.",
+     "measurement": "Within 1 hour after communicating the discrepancies",
+     "responsibility": "Executive In Charge – {CLIENT}"
+    },
+    {
+     "activity": "Check open lines in the ASN before finalizing the unloading.\nRaise GRN through the HighJump.\nVehicle-wise GRN copy should be printed",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - PFC"
+    },
+    {
+     "activity": "GRN should be reconciled with the ASN.",
+     "measurement": "",
+     "responsibility": "GRN/GDN Team"
+    },
+    {
+     "activity": "GRN should be reconciled with inbound packing list goods, signed off by the account holder and keep a copy with the PFC.",
+     "measurement": "Within the unloading day",
+     "responsibility": "Account in charge - PFC"
+    },
+    {
+     "activity": "OIU Account Coordinator should close the relevant Job created in the Job Portal if there are not any discrepancies in the GRN reconciliation.\nSend the GRN soft copy, Gate Pass, and “Inbound Discrepancy & Receiving Damages” report via automated email to RC.\nOIU Coordinator will communicate the CBM details shipment-wise (i.e. Item level received CBM).",
+     "measurement": "Within 24hours after GRN reconciliation",
+     "responsibility": "OIU Account Coordinator - PFC"
+    },
+    {
+     "activity": "The gate pass should be signed, handed over to the driver and vehicle should be released.",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - PFC"
+    },
+    {
+     "activity": "{CLIENT} should raise any concern within 24 Hrs. Otherwise it will be considered as confirmed and taken for billing purpose.",
+     "measurement": "Within 48hrs from dispatch time",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "Relevant documents need to be scanned to AuraDoc",
+     "measurement": "Within 30min after receiving the unloading file",
+     "responsibility": "AuraDoc Document Control Operator"
+    },
+    {
+     "activity": "Complete the inbound document file and hand over the completed file to the Office along with import CUSDEC related to every shipment.",
+     "measurement": "",
+     "responsibility": "PFC-Unloading Supervisor"
+    },
+    {
+     "activity": "Put away to rack locations while scanning storage area.",
+     "measurement": "Within same day",
+     "responsibility": "Put-away\nSupervisor-PFC"
+    },
+    {
+     "activity": "Verify that PLTs are in the correct location and the available no. of pallets on the location after transferring to the rack location.\nPut away audit should be conducted for all receipt cargo and moved cargo inside the WH.",
+     "measurement": "Within 24 hrs of unloading",
+     "responsibility": "Put away supervisor - PFC"
+    },
+    {
+     "activity": "Communicate (via e-mail) a daily inventory report will be shared with related parties.",
+     "measurement": "Before 10.00 A.M",
+     "responsibility": "Inbound Supervisor - PFC"
+    },
+    {
+     "activity": "Open inbound jobs are to be monitored through Korber and close weekly by PFC system operator.",
+     "measurement": "Weekly",
+     "responsibility": "Data Entry Operator - PFC"
+    },
+    {
+     "activity": "Access will be given to RC to get the inventory at any given time",
+     "measurement": "",
+     "responsibility": "OIU Account Coordinator - PFC"
+    }
+   ],
+   "outbound": [
+    {
+     "activity": "Receive the cargo loading plan or customer order from {CLIENT} in an Excel format.\nLoading priority should be informed by the customer.\nLoading priority should be informed by the customer.\nCargo loading plans should be received vehicle wise.\nOvertime charges to be agreed on a case-by-case basis, considering the order receipt time, volume, and number of PLTs.\nIf the order agreed changed before loading, the outbound timelines will agree case-by-case based on the mutual agreement of both parties.\nOne vehicle should receive one consolidated order.\n{CLIENT} should mention whether the order is an urgent or same day order in the mail body of the outbound order requirement. (Urgent orders refer to orders received with a 3-hour lead time, while same-day orders refer to orders that are received and dispatched on the same day)",
+     "measurement": "Order received before 12 noon to WH Operations Team.\nCargo will be dispatched from LPPL within 48 working hours adherence to loading plan receipt cut-off – 100% details availability",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "OIU Coordinator uploads loading plans into the JMS to generate a Job ID and adds generated Job ID into the Job Portal.\nInventory access can be provided to the client through the system. The client can view the available inventory and submit their stock requirements directly.\nThen add vehicle arrival time slot in the Job Portal according to the slot provided by the client.",
+     "measurement": "Within 15min after receiving the loading plan",
+     "responsibility": "OIU Account Coordinator - PFC"
+    },
+    {
+     "activity": "Creates vehicle appointment in the Korber",
+     "measurement": "",
+     "responsibility": "OIU Account Coordinator - PFC"
+    },
+    {
+     "activity": "Generate pick based on the Job Id uploaded into the Job Portal by the OIU Coordinator",
+     "measurement": "",
+     "responsibility": "CSS Data Entry Operator - PFC"
+    },
+    {
+     "activity": "Generate picking list based on the sample order pick method.\nOrders will be released for picking up in Korber based on the customer order quantity required to generate outbound deliveries. After creating outbound deliveries orders need to be released.\nThe outbound PLTs will be issued based on the items which will be selected by {CLIENT} to pick the order.\nThe required items will be selected by {CLIENT} after the stock report (Excel) will be sent by the PFC.\nCargo dispatched at PLT level only.\nReleased pick IDs should be shared with the Operational team.",
+     "measurement": "",
+     "responsibility": "CSS Data Entry Operator - PFC"
+    },
+    {
+     "activity": "If identified any discrepancies in the order quantity with LPPL inventory, OIU Account Coordinator should get confirmation from client on how to proceed through OIU.",
+     "measurement": "",
+     "responsibility": "OIU Account Coordinator - PFC"
+    },
+    {
+     "activity": "Receipt of vehicle wise outbound requirement and vehicle details. (Select the requirement from the inventory report and share with PFC executive in charge.\nCommunicate the (excel preferred) report with the delivery locations.\nLoading plan and outbound vehicle/driver details to be communicated as well.",
+     "measurement": "24 hours prior to vehicle arrival",
+     "responsibility": "Executive in charge - {CLIENT}"
+    },
+    {
+     "activity": "Generate a picking list and orders will be released for picking in Korber.\nThe goods will be issued on the qty of selected by the customer for the order.\nReleased pick IDs should be shared with the Operational team.",
+     "measurement": "",
+     "responsibility": "Central System Support Team"
+    },
+    {
+     "activity": "Pick the cargo while scanning and move it to the designated location (S100).",
+     "measurement": "",
+     "responsibility": "Picking Supervisor-PFC"
+    },
+    {
+     "activity": "Vehicle arrives at PFC warehouse.\nTransport arrangement provided by {CLIENT}.\nVehicle details should be shared along with the loading plan at least 24 hours before the vehicle arrives at PFC gate.",
+     "measurement": "As per the agreed schedule with PFC team.",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Security will validate the relevance of the vehicle.\nIssue a Gate Pass for the vehicle with contact details and NIC number of drivers should be entered and printed when generating the system gate pass.\nCheck the relevance of the vehicle by matching pre-advised vehicle arrival details.\nAdvise the vehicle to park at the loading bay",
+     "measurement": "",
+     "responsibility": "PFC Security"
+    },
+    {
+     "activity": "Update Korber yard management module (vehicle in time) and hand over KORBER gate pass with relevant dock no to the driver after authorized by PFC security officer.",
+     "measurement": "Once the vehicle arrives at PFC guard room",
+     "responsibility": "Security - PFC"
+    },
+    {
+     "activity": "The vehicle shall be parked at the preassigned dock PFC loading supervisor.",
+     "measurement": "TTT time\n40 Ft – 6 hrs.\n20 Ft – 4 hrs.\nLCL – 3 hrs.",
+     "responsibility": "PFC -Loading Supervisor"
+    },
+    {
+     "activity": "A vehicle inspection should be conducted according to the checklist.\nIf the vehicle condition is not satisfactory inform customer and obtain further instructions.\nTake photographs of each loading stage – before loading, at each stack of loading, loading completed, after putting vehicle security seal\nVehicle driver needs to accept goods against the dispatch documents (GDN), and he needs to sign the cargo received in full and without any damages.\nIf any deviations identified Account In Charge should inform the OIU Coordinator.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-PFC"
+    },
+    {
+     "activity": "If the vehicle is in good condition, loading shall be done while scanning license plate into Korber. Check the pick note against the customer requirement before loading.\nTake photographs of the vehicle and cargo while loading and after loading. Photos to be taken at each stack level as clearly seeing the stickers. These photos need to be uploaded to one-drive folder for future purposes.",
+     "measurement": "",
+     "responsibility": "PFC-Outbound Supervisor"
+    },
+    {
+     "activity": "Do the loading confirmation by checking open lines in Korber.\nIf open lines are available, inform the PFC account in charge and obtain directions.",
+     "measurement": "Once completed the loading",
+     "responsibility": "PFC- Loading Supervisor"
+    },
+    {
+     "activity": "Send the loading confirmation to the team.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-PFC"
+    },
+    {
+     "activity": "After following the available directions, raise the GDN through KORBER.",
+     "measurement": "",
+     "responsibility": "PFC Loading Supervisor"
+    },
+    {
+     "activity": "Vehicle-wise GDN should be reconciled with the customer requirements and signed off by the account in charge of verification.",
+     "measurement": "",
+     "responsibility": "PFC -Account In charge"
+    },
+    {
+     "activity": "OIU Account Coordinator should close the relevant Job created in the Job Portal if there are not any discrepancies in the GRN reconciliation.\nSend the GDN soft copy, and Gate Pass report automated via email to {CLIENT}.",
+     "measurement": "Within 15 mins after GDN reconciliation",
+     "responsibility": "OIU Account Coordinator - PFC"
+    },
+    {
+     "activity": "The loading supervisor shall put the seal to the vehicle and photos will be taken.\nA security seal should be placed on the vehicle door before dispatch, and the seal number should be recorded in the GDN.\n(Seal number, vehicle number, Container number should be visible in those photos)\nReleased vehicles and at the same time loading supervisor should hand over documents and get acknowledgment from the Driver for the received goods quantity.\nCopy of the GDN\nPick List\nAlso need to get the Driver name/ ID/ Signature for future reference by PFC. At the same time the loading supervisor shall share the gate pass to security officer.",
+     "measurement": "",
+     "responsibility": "PFC- Loading Supervisor"
+    },
+    {
+     "activity": "The security officer shall verify the details of the gate pass (seal number, vehicle number/container number etc.) and put the signature on KORBER GDN and Gate pass.\nThe gate pass should be signed by Account-In Charge and handed over to the driver and vehicle should be released.",
+     "measurement": "",
+     "responsibility": "Security – PFC"
+    },
+    {
+     "activity": "The vehicle will be released.",
+     "measurement": "",
+     "responsibility": "Security – PFC"
+    },
+    {
+     "activity": "Send the delivery confirmation, including a scanned copy of the signed KORBER GDN and relevant photographs, to the {CLIENT} executive in charge.",
+     "measurement": "",
+     "responsibility": "PFC -Account in charge"
+    },
+    {
+     "activity": "Send the Loading confirmation to CSS team along with signed GDN scanning Copy.\nVehicle wise GDN reconciliation is done by the CSS team based on the customer requirement and GDN.",
+     "measurement": "",
+     "responsibility": "PFC- Account in charge"
+    },
+    {
+     "activity": "Receive cargo acceptance confirmation from the Executive in charge of {CLIENT}.\n(If cargo acceptance confirmation is not received within the period, PFC will consider the goods as received.)",
+     "measurement": "",
+     "responsibility": "Executive in charge -{CLIENT}"
+    },
+    {
+     "activity": "Relevant documents need to be scanned to AuraDoc",
+     "measurement": "Within 30min after receiving the unloading file",
+     "responsibility": "AuraDoc Document Control Operator"
+    },
+    {
+     "activity": "Complete the outbound document file and hand over the completed file to the Office.",
+     "measurement": "",
+     "responsibility": "PFC-Loading Supervisor"
+    },
+    {
+     "activity": "Open outbound jobs to be monitored through Korber and close weekly by PFC system operator.",
+     "measurement": "Weekly",
+     "responsibility": "Data Entry Operator - PFC"
+    }
+   ],
+   "inventory": [
+    {
+     "activity": "Give access to the customer to view the inventory report.",
+     "measurement": "Weekly",
+     "responsibility": "Account in charge - LPPL"
+    },
+    {
+     "activity": "A cycle count should be conducted daily, covering a percentage of the inventory to ensure that all items are counted within 90 days.",
+     "measurement": "",
+     "responsibility": "Inventory Control team"
+    },
+    {
+     "activity": "{CLIENT} should share the inventory report for weekly system inventory reconciliation.",
+     "measurement": "By or before 8:00 a.m. every Monday.",
+     "responsibility": "Executive in charge - {CLIENT}"
+    }
+   ]
+  },
+  "objective": "Objective of this standard operating procedure (SOP) is to explain the management of warehousing operation carried out for {CLIENT}.",
+  "scope": [
+   [
+    "Inbound Operation",
+    "Yes"
+   ],
+   [
+    "Outbound Operation",
+    "Yes"
+   ],
+   [
+    "HJ Inventory Management",
+    "Yes"
+   ],
+   [
+    "General VAS Operations",
+    "Not Required"
+   ],
+   [
+    "Annexure 01 – HighJump Transactions",
+    "Yes"
+   ],
+   [
+    "Annexure 02 – Client ERP Management",
+    "Not Required"
+   ],
+   [
+    "Annexure 03 – Volume Matrix",
+    "Yes"
+   ],
+   [
+    "Annexure 04 – KPIs",
+    "Yes"
+   ],
+   [
+    "Annexure 05 – General SOP",
+    "No"
+   ],
+   [
+    "Annexure 06 – Other Supporting Details",
+    "No"
+   ]
+  ],
+  "definitions": [
+   "PFC : Peliyagoda Fulfilment Center.",
+   "PO : Purchase Order",
+   "PL : Packing List",
+   "ETA : Estimated Time of Arrival",
+   "GRN : Goods Receipts Note",
+   "GDN: Goods Delivery Note",
+   "WH : Warehouse"
+  ],
+  "volume": [
+   [
+    "S/N",
+    "Activity",
+    "Measurement",
+    "Daily Volume",
+    "Monthly Volume"
+   ],
+   [
+    "1",
+    "Inbound Volume",
+    "CBM",
+    "",
+    ""
+   ],
+   [
+    "2",
+    "Outbound Volume",
+    "CBM",
+    "",
+    ""
+   ],
+   [
+    "3",
+    "No of Inbound Vehicles",
+    "No of Vehicles",
+    "",
+    ""
+   ],
+   [
+    "4",
+    "No of Invoice /Packing list",
+    "No of Packing lists",
+    "",
+    ""
+   ],
+   [
+    "5",
+    "No of Inbound PLTs",
+    "Pallets",
+    "",
+    ""
+   ],
+   [
+    "6",
+    "No of Outbound Orders",
+    "No of orders",
+    "",
+    ""
+   ],
+   [
+    "7",
+    "No of Outbound Vehicle",
+    "No of Vehicles",
+    "",
+    ""
+   ],
+   [
+    "8",
+    "No of Outbound Units",
+    "Pallets",
+    "",
+    ""
+   ]
+  ],
+  "volumeNote": "",
+  "kpis": [
+   [
+    "1",
+    "Truck Turnaround Time – Inbound/ Outbound",
+    "40 Ft – 6 hrs.\n20 Ft – 4 hrs.\nLCL – 3 hrs."
+   ],
+   [
+    "2",
+    "Cycle count Execution Achievement",
+    "100%"
+   ],
+   [
+    "3",
+    "Inventory Accuracy",
+    "100%"
+   ],
+   [
+    "4",
+    "Location Accuracy",
+    "100%"
+   ],
+   [
+    "5",
+    "Put away Audits",
+    "100%"
+   ],
+   [
+    "6",
+    "Working Hours",
+    "Weekdays - 8.00 a.m. to 5.00 p.m."
+   ]
+  ]
+ },
+ "general": {
+  "key": "general",
+  "label": "General Warehousing (paints, chemicals, FMCG, other)",
+  "entity": "LPPL_PFC",
+  "vertical": "General Warehouse Operation",
+  "source": "PFC-Causeway Paint - 6 Oct 2026 -V01 - Paints.docx",
+  "sections": {
+   "inbound": [
+    {
+     "activity": "{CLIENT} provides the inbound plan for the shipments to be in-house.\nWeekly plan: Number of vehicles and planned in-house dates for the upcoming week's inbound shipments.\nDaily plan: Vehicle details, driver details, expected vehicle arrival time, and the unloading plan should be shared at least 24 hours before the vehicle arrives at the LPPL gate.",
+     "measurement": "Weekly plan: Weekly tentative plan should be received every Friday by 4pm - for the next week's inbound shipments.\nDaily plan: Daily inbound plan must be confirmed 24 working hours prior to cargo being received at LPPL WH.",
+     "responsibility": "{CLIENT}\n– Executive in charge"
+    },
+    {
+     "activity": "{CLIENT} Service Lanka provides pre-advice with invoice/ packing list (Excel preferred) and vehicle/driver details.\nSKU details mentioned in the packing list:\nInvoice number, Material code, Material Description, Quantity, UOM, Pallet No.\n(Stickers will be generated and in-housed at the pallet level only)\nIt is assumed that each pallet contains homogeneous items only, with no mixed pallet received.\nAll pallet dimensions will be measured at the unloading point, and the pallet CBM will be allocated as the CBM value in Korber.\nAll documents pertain to a single vehicle to be received at once in a single mail.",
+     "measurement": "Relevant documents & information: 24 working hours prior to shipment received to WH Operations Team\nAdherence to documents receipt by the cut-off time should be – 100%",
+     "responsibility": "{CLIENT} – Executive in charge"
+    },
+    {
+     "activity": "OIU Coordinator uploads the packing list into the JMS and adds the Job ID generated from the Job Portal.\nThen add vehicle arrival time slot in the Job Portal.\nIf any required details are missing from the packing list, OIU Coordinator should contact {CLIENT} and get the required details before creating ASN.",
+     "measurement": "Within 15min after receiving the packing list",
+     "responsibility": "OIU Account Coordinator - PFC"
+    },
+    {
+     "activity": "Download the PL from the JMS and format prepare the excel sheet. Upload it to the Korber to create ASN and update it to the Job Portal.\nASN attributes should be updated as below,\nFor PLT-In PLT-Out:",
+     "measurement": "",
+     "responsibility": "CSS Data Entry Operator - PFC",
+     "table": [
+      [
+       "Attribute",
+       "Value"
+      ],
+      [
+       "CLIENT_CODE",
+       "{CLIENT}"
+      ],
+      [
+       "DISPLAY_ASN_NUMBER",
+       "ASN Number"
+      ],
+      [
+       "ASN_LINE_NUMBER",
+       "ASN Line Number"
+      ],
+      [
+       "DISPLAY_ITEM_NUMBER",
+       "Item Code"
+      ],
+      [
+       "HU_ID",
+       "Barcode Number"
+      ],
+      [
+       "SUPPLIER_HU",
+       "PLT no"
+      ],
+      [
+       "LOT_NUMBER",
+       "N/A"
+      ],
+      [
+       "QUANTITY",
+       "Quantity of a Pallet"
+      ],
+      [
+       "PO_LINE_NUMBER",
+       "N/A"
+      ],
+      [
+       "DISPLAY_PO_NUMBER",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE1",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE2",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE3",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE4",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE5",
+       "TNC"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE6",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE7",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE8",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE9",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE10",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE11",
+       "N/A"
+      ],
+      [
+       "TYPE_QC",
+       "N/A"
+      ],
+      [
+       "UOM",
+       "PLT"
+      ],
+      [
+       "S_UOM",
+       "PLT"
+      ],
+      [
+       "S_QTY",
+       "No of PLT QTY"
+      ],
+      [
+       "PACKAGE_TYPE",
+       "CBM per PLT"
+      ],
+      [
+       "Vendor Code",
+       "Client Code"
+      ],
+      [
+       "GROSS_WEIGHT",
+       "Weight"
+      ],
+      [
+       "NET_WEIGHT",
+       "N/A"
+      ],
+      [
+       "SUPPLIER_DESC",
+       "{CLIENT}"
+      ],
+      [
+       "EXP(MM/DD/YYYY)",
+       "N/A"
+      ]
+     ]
+    },
+    {
+     "activity": "Download the PL, prepare the ASN format, upload it to Korber middleware to create the ASN, and update the template to generate barcode stickers to paste on the goods at the point of unloading.",
+     "measurement": "Before vehicle arrival to PFC gate",
+     "responsibility": "CSS Team"
+    },
+    {
+     "activity": "Download the ASN and generate barcode stickers to be pasted on the goods at the point of unloading.\nAccount In-Charge should hand over a file including PL, barcode stickers, tally sheet and vehicle checklist to the Unloading Supervisor.\nAccount In-Charge should provide directions to supervisor to paste barcode stickers in PLT level based on the packing list.",
+     "measurement": "Before vehicle arrival to LPPL gate",
+     "responsibility": "Account In Charge - LPPL"
+    },
+    {
+     "activity": "{CLIENT} PAINTS communicates with OIU team on the actual clearance schedule (Vehicle Arrival time) with volume and mutually agrees on the unloading plan. Overtime hours need to be agreed at the same time.",
+     "measurement": "24 hours prior to vehicle arrival time",
+     "responsibility": "{CLIENT} PAINTS – executive in charge"
+    },
+    {
+     "activity": "Creates vehicle appointment in the Korber.",
+     "measurement": "Once actual vehicle arrival time communicates from {CLIENT} PAINTS",
+     "responsibility": "OIU Account Coordinator - PFC"
+    },
+    {
+     "activity": "The vehicle arrives at PFC warehouse.\nInbound vehicles should contain security seals, and their number should be mentioned on the gate pass.\nRelevant OT cost will be agreed before unloading the goods in the timelines agreed.",
+     "measurement": "As per the agreed timelines with PFC coordinator.\nIn general, PFC will take vehicles received before 11am (non-palletized) & 2pm (palletized) on working days and based on the vehicle received time PFC.",
+     "responsibility": "{CLIENT} PAINTS – executive in charge"
+    },
+    {
+     "activity": "Security will validate the relevancy of the vehicle through the appointment created in Korber and documents (Vehicle gate pass) with the driver.",
+     "measurement": "Once the vehicle arrives at PFC guard room",
+     "responsibility": "Security - PFC"
+    },
+    {
+     "activity": "Update Korber yard management module (vehicle in time, vehicle seal number) print and hand over Korber gate pass with relevant dock no to the driver.",
+     "measurement": "Once the vehicle arrives at PFC guard room",
+     "responsibility": "Security – PFC"
+    },
+    {
+     "activity": "The vehicle arrives at the pre-assigned dock.\nA vehicle inspection should be conducted according to the checklist, and the vehicle seal should be checked with the gate pass for inbound vehicles.\nMaterial unloading should not start if the security seal is broken.\nCargo will be accepted in an orderly condition, free from dust and dirt.\nTake a photograph of the vehicle security seal before breaking and cross check with the mentioned seal no. of customer documents. If any deviation or security tampered, inform the customer immediately and obtain further instructions.",
+     "measurement": "",
+     "responsibility": "Unloading supervisor-PFC"
+    },
+    {
+     "activity": "Loose cargo must be palletized by the client, and the warehouse team will not be responsible for palletizing.\nThe cargo must be handed over to the warehouse team with a pallet-wise, detailed packing list within two hours of docking, once palletization is completed.",
+     "measurement": "Within 2 hours of the vehicle's Dock In",
+     "responsibility": "{CLIENT} PAINTS – executive in charge"
+    },
+    {
+     "activity": "In case goods are received without the receipt documents, inform the customer immediately.\n{CLIENT} should provide directions on how to proceed.\n(Vehicle will not be unloaded and kept in the yard area until the required documents are received).",
+     "measurement": "Within 1 hour of the vehicle's arrival",
+     "responsibility": "PFC -Account In charge"
+    },
+    {
+     "activity": "Obtain relevant documents from the vehicle driver and check validity of documents (P/L and Check whether seal is intact against the P/L).\nUnload the cargo while cross checking with the supplier invoice/ packing list.\nPaste barcode stickers on each PLT and scan the same to Korber\nAll cargo must arrive on pallets. Lose cargo will not be accepted.\nCross-check the details on the supplier sticker, including batch number, quantity etc.\nCargo will be accepted in an orderly condition, free from dust and dirt.",
+     "measurement": "Once the vehicle arrives at the preassigned dock",
+     "responsibility": "Unloading supervisor-PFC"
+    },
+    {
+     "activity": "Total number of pallets received as per the packing list will be confirmed within 1 hour of unloading finished time.\nEach and every container a photograph of the inner arrangement should be taken before unloading.\nPFC will capture each case length / width /height at inbound, in order to calculate CBM for billing purposes.",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - PFC"
+    },
+    {
+     "activity": "If there is any damage, or shortages/excess found while unloading, PFC will communicate these details (via e-mail) to {CLIENT} PAINTS, along with photographic evidence.\nNo returns will be accepted and damaged cargo (received from inbound vehicles and WH related handling damages) without the directions of {CLIENT} PAINTS.",
+     "measurement": "Within 4 hours of unloading finished time",
+     "responsibility": "Inbound Supervisor - PFC"
+    },
+    {
+     "activity": "Prepare Inbound Discrepancy & Receiving Damages Report and upload into the Job Portal.\nCheck for the open lines and close them if there is no discrepancy.",
+     "measurement": "After the unloading, discrepancy note share with the customer within 6Hrs.",
+     "responsibility": "Unloading Supervisor- PFC"
+    },
+    {
+     "activity": "If there are any such discrepancies noticed, {CLIENT} should provide directions on how to proceed.\nIf discrepancies are not addressed within 1hr by client, it is considered as confirmed.\nIf there is an excess quantity compared to the packing list, a new ASN should be created to inbound the excess quantity.\nThe Unloading Supervisor should inform the CSS Data Entry Operator of this through the OIU Coordinator.\nThen, the CSS team should create a new ASN and communicate the details to the Unloading Supervisor through the OIU Coordinator.",
+     "measurement": "Within 1 hour after communicating the discrepancies",
+     "responsibility": "Executive In Charge – {CLIENT}"
+    },
+    {
+     "activity": "Check open lines in the ASN before finalizing the unloading.\nRaise GRN through Korber.\nVehicle-wise GRN copy should be printed.",
+     "measurement": "Within the unloading day",
+     "responsibility": "PFC-Unloading Supervisor"
+    },
+    {
+     "activity": "GRN should be reconciled with the ASN.",
+     "measurement": "",
+     "responsibility": "GRN/GDN Team"
+    },
+    {
+     "activity": "GRN should be reconciled with the inbound packing list, signed off by the account in charge, and a copy should be kept with PFC.",
+     "measurement": "Within the unloading day",
+     "responsibility": "PFC-Account - In charge"
+    },
+    {
+     "activity": "OIU Account Coordinator should close the relevant Job created in the Job Portal if there are not any discrepancies in the GRN reconciliation.\nSend the GRN soft copy, Gate Pass, and “Inbound Discrepancy & Receiving Damages” report via automated email to {CLIENT}.\nOIU Coordinator will communicate the CBM details shipment-wise (i.e. Item level received CBM).",
+     "measurement": "Within 24hours after GRN reconciliation",
+     "responsibility": "OIU Account Coordinator - PFC"
+    },
+    {
+     "activity": "The gate pass should be signed, handed over to the driver and vehicle should be released.",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - PFC"
+    },
+    {
+     "activity": "{CLIENT} should raise any concern within 24 Hrs. Otherwise it will be considered as confirmed and taken for billing purpose.",
+     "measurement": "Within 48hrs from dispatch time",
+     "responsibility": "Account In Charge – {CLIENT}"
+    },
+    {
+     "activity": "Relevant documents need to be scanned to AuraDoc",
+     "measurement": "Within 30min after receiving the unloading file",
+     "responsibility": "AuraDoc Document Control Operator"
+    },
+    {
+     "activity": "Complete the inbound document file and hand over the completed file to the Office along with import CUSDEC related to every shipment.",
+     "measurement": "",
+     "responsibility": "PFC-Unloading Supervisor"
+    },
+    {
+     "activity": "Put away to rack locations while scanning storage area.\nThe client has informed that previously the cargo was stored in a separate quarantine location. Therefore, such cargo must be put away to the designated quarantine location as per the agreed process.",
+     "measurement": "Within same day",
+     "responsibility": "Put-away\nSupervisor-PFC"
+    },
+    {
+     "activity": "Verify that cartons are in the correct location and the available no. of cartons on the location after transferring to the rack location.\nPut away audit should be conducted for all receipt cargo and moved cargo inside the WH.",
+     "measurement": "Within 24 hrs of unloading",
+     "responsibility": "Put away supervisor - PFC"
+    },
+    {
+     "activity": "Communicate (via e-mail) a daily inventory report will be shared with related parties.",
+     "measurement": "Before 10.00 A.M",
+     "responsibility": "Inbound Supervisor - PFC"
+    },
+    {
+     "activity": "Open inbound jobs are to be monitored through Korber and close weekly by PFC system operator.",
+     "measurement": "Weekly",
+     "responsibility": "Data Entry Operator - PFC"
+    },
+    {
+     "activity": "Access will be given to {CLIENT} to get the inventory at any given time",
+     "measurement": "",
+     "responsibility": "OIU Account Coordinator - PFC"
+    }
+   ],
+   "outbound": [
+    {
+     "activity": "Receipt of Weekly tentative outbound plan to PFC for the next week (Monday - Friday) from {CLIENT} PAINTS Service Lanka.",
+     "measurement": "Every Thursday before 3:00 PM",
+     "responsibility": "{CLIENT} PAINTS – Executive in charge"
+    },
+    {
+     "activity": "Receive the cargo loading plan or customer order from {CLIENT} PAINTS in Excel.\nLoading priority should be informed by the customer.\nCargo loading plans should be received vehicle wise.\nOvertime charges to be agreed on a case-by-case basis, considering the order receipt time, volume, and number of PLTs.\nIf the order agreed changed before loading, the outbound timelines will agree case-by-case based on the mutual agreement of both parties.\nOne vehicle should receive one consolidated order.\n{CLIENT} should mention whether the order is an urgent or same day order in the mail body of the outbound order requirement. (Urgent orders refer to orders received with a 3-hour lead time, while same-day orders refer to orders that are received and dispatched on the same day)",
+     "measurement": "Order received before 12 noon to WH Operations Team.\nCargo will be dispatched from LPPL within 48 working hours adherence to loading plan receipt cut-off – 100% details availability",
+     "responsibility": "Account in charge - {CLIENT} PAINTS"
+    },
+    {
+     "activity": "OIU Coordinator uploads loading plans into the JMS to generate a Job ID and adds generated Job ID into the Job Portal.\nInventory access will be provided to the client through the system. The client can view the available inventory and submit their stock requirements directly.\nThen add vehicle arrival time slot in the Job Portal according to the slot provided by the client.",
+     "measurement": "Within 15min after receiving the loading plan",
+     "responsibility": "OIU Account Coordinator - PFC"
+    },
+    {
+     "activity": "Creates vehicle appointment in the Korber",
+     "measurement": "",
+     "responsibility": "OIU Account Coordinator - PFC"
+    },
+    {
+     "activity": "Generate pick based on the Job Id uploaded into the Job Portal by the OIU Coordinator",
+     "measurement": "",
+     "responsibility": "CSS Data Entry Operator - PFC"
+    },
+    {
+     "activity": "Generate picking list based on the sample order pick method.\nOrders will be released for picking up in Korber based on the customer order quantity required to generate outbound deliveries. After creating outbound deliveries orders need to be released.\nThe outbound PLT will be issued based on the items which will be selected by {CLIENT} PAINTS to pick the order.\nThe required items will be selected by {CLIENT} PAINTS after the stock report (Excel) will be sent by the PFC.\nThe outbound request will consider only the SKU-wise pallet quantity for the First-In, First-Out (FIFO) method. No other attributes will be considered.\nCargo dispatched at PLT level only.\nReleased pick IDs should be shared with the Operational team.",
+     "measurement": "",
+     "responsibility": "CSS Data Entry Operator - PFC"
+    },
+    {
+     "activity": "If identified any discrepancies in the order quantity with LPPL inventory, OIU Account Coordinator should get confirmation from client on how to proceed through OIU.",
+     "measurement": "",
+     "responsibility": "OIU Account Coordinator - PFC"
+    },
+    {
+     "activity": "Receipt of vehicle wise outbound requirement and vehicle details. (Select the requirement from the inventory report and share with PFC executive in charge.\nCommunicate the (excel preferred) report with the delivery locations.\nLoading plan and outbound vehicle/driver details to be communicated as well.\nAny priority requirements to the plant to be communicated to Expo team to avoid any loading of non-priority materials in the event where vehicle capacity is not sufficient for the required materials. {CLIENT} PAINTS Service Lanka to use the volume of the materials mentioned in the stock report for planning the required vehicle capacity.",
+     "measurement": "24 hours prior to vehicle arrival",
+     "responsibility": "{CLIENT} PAINTS – Executive in charge"
+    },
+    {
+     "activity": "Generate a picking list and orders will be released for picking in Korber.\nThe goods will be issued on the qty of selected by the customer for the order.\nReleased pick IDs should be shared with the Operational team.",
+     "measurement": "",
+     "responsibility": "Central System Support Team"
+    },
+    {
+     "activity": "Pick cargo from storage area according to received requirement while scanning the barcodes to Korber.",
+     "measurement": "",
+     "responsibility": "PFC- loading supervisor"
+    },
+    {
+     "activity": "The vehicle arrives at PFC warehouse gate.\nTransport arrangement provided by {CLIENT} PAINTS.\nVehicle details should be shared along with the loading plan at least 48 hours before the vehicle arrives at PFC gate.",
+     "measurement": "",
+     "responsibility": "{CLIENT} PAINTS – Executive in charge"
+    },
+    {
+     "activity": "The security officer will validate the relevancy of the vehicle through the appointment created in KORBER.",
+     "measurement": "Once the vehicle arrives to the guard room",
+     "responsibility": "Security - PFC"
+    },
+    {
+     "activity": "Update Korber yard management module (vehicle in time) and hand over KORBER gate pass with relevant dock no to the driver after authorized by PFC security officer.",
+     "measurement": "Once the vehicle arrives at PFC guard room",
+     "responsibility": "Security - PFC"
+    },
+    {
+     "activity": "The vehicle shall be parked at the preassigned dock PFC loading supervisor.",
+     "measurement": "TTT time\n40 Ft – 6 hrs.\n20 Ft – 4 hrs.\nLCL – 3 hrs.",
+     "responsibility": "PFC -Loading Supervisor"
+    },
+    {
+     "activity": "A vehicle inspection should be conducted according to the checklist.\nIf the vehicle condition is not satisfactory inform customer and obtain further instructions.\nTake photographs of each loading stage – before loading, at each stack of loading, loading completed, after putting vehicle security seal\nVehicle driver needs to accept goods against the dispatch documents (GDN), and he needs to sign the cargo received in full and without any damages.\nIf any deviations identified Account In Charge should inform the OIU Coordinator.",
+     "measurement": "",
+     "responsibility": "PFC -Loading Supervisor"
+    },
+    {
+     "activity": "If the vehicle is in good condition, loading shall be done while scanning license plate into Korber. Check the pick note against the customer requirement before loading.\nTake photographs of the vehicle and cargo while loading and after loading. Photos to be taken at each stack level as clearly seeing the stickers. These photos need to be uploaded to one-drive folder for future purposes.",
+     "measurement": "",
+     "responsibility": "PFC-Outbound Supervisor"
+    },
+    {
+     "activity": "The cargo will be moved in palletized form to the designated area near the vehicle docking line, where the client will be responsible for loading and stacking it inside the vehicle; after the cargo is handed over to the client’s delivery team on a pallet-wise basis and the pallets are emptied, the warehouse team will move the empty bins to the staging area.",
+     "measurement": "Within 2 hours of the vehicle's Dock In",
+     "responsibility": "{CLIENT} PAINTS – executive in charge"
+    },
+    {
+     "activity": "The warehouse team will move the empty bins from the dock area to the staging area after the customer has loaded the cargo onto the vehicle.\nDo the loading confirmation by checking open lines in Korber.\nIf open lines are available, inform the PFC account in charge and obtain directions.",
+     "measurement": "Once completed the loading",
+     "responsibility": "PFC- Loading Supervisor"
+    },
+    {
+     "activity": "Send the loading confirmation to the team.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-PFC"
+    },
+    {
+     "activity": "After following the available directions, raise the GDN through KORBER.",
+     "measurement": "",
+     "responsibility": "PFC Loading Supervisor"
+    },
+    {
+     "activity": "Vehicle-wise GDN should be reconciled with the customer requirements and signed off by the account in charge for verification.",
+     "measurement": "",
+     "responsibility": "PFC -Account In charge"
+    },
+    {
+     "activity": "OIU Account Coordinator should close the relevant Job created in the Job Portal if there are not any discrepancies in the GRN reconciliation.\nSend the GDN soft copy, and Gate Pass report automated via email to {CLIENT} PAINTS.",
+     "measurement": "Within 15 mins after GDN reconciliation",
+     "responsibility": "OIU Account Coordinator - PFC"
+    },
+    {
+     "activity": "The loading supervisor shall put the seal to the vehicle and photos will be taken.\nA security seal should be placed on the vehicle door before dispatch, and the seal number should be recorded in the GDN.\n(Seal number, vehicle number, Container number should be visible in those photos)\nReleased vehicles and at the same time loading supervisor should hand over documents and get acknowledgment from the Driver for the received goods quantity.\nCopy of the GDN\nPick List\nAlso need to get the Driver name/ ID/ Signature for future reference by PFC. At the same time the loading supervisor shall share the gate pass to security officer.",
+     "measurement": "",
+     "responsibility": "PFC- Loading Supervisor"
+    },
+    {
+     "activity": "The security officer shall verify the details of the gate pass (seal number, vehicle number/container number etc.) and put the signature on KORBER GDN and Gate pass.\nThe gate pass should be signed by Account-In Charge and handed over to the driver and vehicle should be released.",
+     "measurement": "",
+     "responsibility": "Security – PFC"
+    },
+    {
+     "activity": "The vehicle will be released.",
+     "measurement": "",
+     "responsibility": "Security – PFC"
+    },
+    {
+     "activity": "Send the delivery confirmation, including a scanned copy of the signed KORBER GDN and relevant photographs, to the {CLIENT} PAINTS executive in charge.",
+     "measurement": "",
+     "responsibility": "PFC -Account in charge"
+    },
+    {
+     "activity": "Send the Loading confirmation to CSS team along with signed GDN scanning Copy.\nVehicle wise GDN reconciliation is done by the CSS team based on the customer requirement and GDN.",
+     "measurement": "",
+     "responsibility": "PFC- Account in charge"
+    },
+    {
+     "activity": "Receive cargo acceptance confirmation from the Executive in charge of {CLIENT} PAINTS.\n(If cargo acceptance confirmation is not received within the period, PFC will consider the goods as received.)",
+     "measurement": "",
+     "responsibility": "{CLIENT} PAINTS – Executive in charge"
+    },
+    {
+     "activity": "Relevant documents need to be scanned to AuraDoc",
+     "measurement": "Within 30min after receiving the unloading file",
+     "responsibility": "AuraDoc Document Control Operator"
+    },
+    {
+     "activity": "Complete the outbound document file and hand over the completed file to the Office.",
+     "measurement": "",
+     "responsibility": "PFC-Loading Supervisor"
+    },
+    {
+     "activity": "Open outbound jobs to be monitored through Korber and close weekly by PFC system operator.",
+     "measurement": "Weekly",
+     "responsibility": "Data Entry Operator - PFC"
+    }
+   ],
+   "inventory": [
+    {
+     "activity": "Give access to the customer to view the inventory report",
+     "measurement": "",
+     "responsibility": "Account in charge - PFC"
+    },
+    {
+     "activity": "A cycle count should be conducted daily, covering a percentage of the inventory to ensure that all items are counted within 90 days.",
+     "measurement": "",
+     "responsibility": "Inventory Control team"
+    },
+    {
+     "activity": "{CLIENT} PAINTS should share the inventory report for weekly inventory system reconciliation.",
+     "measurement": "Before 8:00 a.m. every Monday.",
+     "responsibility": "Executive in charge - {CLIENT} PAINTS"
+    }
+   ]
+  },
+  "objective": "The objective of this standard operating procedure (SOP) is to explain the management of general warehouse operation carried out at Peliyagoda Fulfillment Center for {CLIENT} PAINTS.",
+  "scope": [
+   [
+    "Inbound Operation",
+    "Yes"
+   ],
+   [
+    "Outbound Operation",
+    "Yes"
+   ],
+   [
+    "KORBER Inventory Management",
+    "Yes"
+   ],
+   [
+    "General VAS Operations",
+    "Not required"
+   ],
+   [
+    "Annexure 02 – Client ERP Management",
+    "Not required"
+   ],
+   [
+    "Annexure 03 – Volume Matrix",
+    "Yes"
+   ],
+   [
+    "Annexure 04 – KPIs",
+    "Yes"
+   ],
+   [
+    "Annexure 05 – General SOP",
+    "Yes"
+   ],
+   [
+    "Annexure 06 – Other Supporting Details",
+    "Yes"
+   ]
+  ],
+  "definitions": [
+   "PFC: Peliyagoda Fulfillment Center",
+   "WMS : Warehouse Management System",
+   "PO : Purchase Order",
+   "PL : Packing List",
+   "GRN : Goods Receipts Note",
+   "GDN : Goods Delivery Note",
+   "WH : Warehouse"
+  ],
+  "volume": [
+   [
+    "S/N",
+    "Activity",
+    "Measurement",
+    "Daily Volume",
+    "Monthly Volume"
+   ],
+   [
+    "1",
+    "Inbound Volume",
+    "CBM",
+    "",
+    ""
+   ],
+   [
+    "2",
+    "Outbound Volume",
+    "CBM",
+    "",
+    ""
+   ],
+   [
+    "3",
+    "No of Inbound Vehicles",
+    "No of Vehicles",
+    "2",
+    ""
+   ],
+   [
+    "4",
+    "No of Invoice /Packing list",
+    "No packing lists",
+    "2",
+    ""
+   ],
+   [
+    "5",
+    "No of Inbound cartons",
+    "Cartons",
+    "",
+    ""
+   ],
+   [
+    "6",
+    "No of Outbound Orders",
+    "No of orders",
+    "2",
+    ""
+   ],
+   [
+    "7",
+    "No of Outbound Vehicle",
+    "No of Vehicles",
+    "2",
+    ""
+   ],
+   [
+    "8",
+    "No of Outbound PLTs",
+    "Cartons",
+    "",
+    ""
+   ]
+  ],
+  "volumeNote": "LPPL – PFC will provide a minimum billable storage capacity of 500 CBM at any given time. Handling services will be accommodated based on the daily operational capacity availability. The indicated volumes below are not committed volumes, and any additional handling requirements will be accommodated based on the actual warehouse capacity available on each day, subject to mutual agreement with the Operations Team.",
+  "kpis": [
+   [
+    "1",
+    "Truck Turnaround Time – Inbound/ Outbound",
+    "40 Ft – 6 hrs.\n20 Ft – 4 hrs.\nLCL – 3 hrs."
+   ],
+   [
+    "2",
+    "Cycle count Execution Achievement",
+    "100%"
+   ],
+   [
+    "3",
+    "Inventory Accuracy",
+    "100%"
+   ],
+   [
+    "4",
+    "Location Accuracy",
+    "100%"
+   ],
+   [
+    "5",
+    "Put away Audits",
+    "100%"
+   ],
+   [
+    "6",
+    "Working Hours",
+    "Weekdays - 8.00 a.m. to 5.00 p.m."
+   ]
+  ]
+ },
+ "freeport_apparel": {
+  "key": "freeport_apparel",
+  "label": "Freeport – Apparel & Sportswear",
+  "entity": "EGF",
+  "vertical": "Freeport operation. General warehousing – Storage and Handling",
+  "source": "EGF-COLUMBIA-10.29.2026-V02 - Apparal & Sportswear.docx",
+  "sections": {
+   "inbound": [
+    {
+     "activity": "{CLIENT} to provide the inbound shipment details to be in housed. This should contain the no of vehicles to be in-housed, vehicle type, No of CTNs, and ETA.",
+     "measurement": "Inbound Shipment details need to be received 3 days prior to vessel receiving",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "{CLIENT} provides a soft copy (pdf document) of EDI packing list along with PO, Serial number of the CTN, Color, Size, Quantity, Material description, Material, GTN and relevant shipping documents such as invoices etc.",
+     "measurement": "Adherence to documents receipt cut-off – 100%",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Upload the inbound packing list requirement to the JMS.",
+     "measurement": "",
+     "responsibility": "OIU account in charge"
+    },
+    {
+     "activity": "Based on the invoice received, packing list from client clearance will be done by EFL shipping team.\nShare the details with EFL freight account in charge to create the CUSDEC.",
+     "measurement": "",
+     "responsibility": "EGF Shipping account in charge"
+    },
+    {
+     "activity": "Create the CUSDEC and share update with Shipping account in charge.",
+     "measurement": "",
+     "responsibility": "EFL freight account in charge"
+    },
+    {
+     "activity": "Download packing list from job portal and create KORBER ASN and upload it to the middle wear.",
+     "measurement": "",
+     "responsibility": "EGF CSS account in charge",
+     "table": [
+      [
+       "Attribute",
+       "Value"
+      ],
+      [
+       "CLIENT_CODE",
+       "{CLIENT}"
+      ],
+      [
+       "DISPLAY_ASN_NUMBER",
+       "Invoice number"
+      ],
+      [
+       "ASN_LINE_NUMBER",
+       "ASN Line Number"
+      ],
+      [
+       "DISPLAY_ITEM_NUMBER",
+       "N/A"
+      ],
+      [
+       "HU_ID",
+       "Barcode Number"
+      ],
+      [
+       "SUPPLIER_HU",
+       "Barcode Number / Serial Number"
+      ],
+      [
+       "LOT_NUMBER",
+       "NA"
+      ],
+      [
+       "QUANTITY",
+       "Pieces qty"
+      ],
+      [
+       "PO_LINE_NUMBER",
+       "Sequence number"
+      ],
+      [
+       "DISPLAY_PO_NUMBER",
+       "PO number"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE1",
+       "Description"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE2",
+       "Size"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE3",
+       "Color"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE4",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE5",
+       "Supplier"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE6",
+       "Country of origin"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE7",
+       "HS code"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE8",
+       "Line USD amount"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE9",
+       "CUSDEC number"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE10",
+       "Client code/ASN number/Line number"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE11",
+       "BL number"
+      ],
+      [
+       "TYPE_QC",
+       "N"
+      ],
+      [
+       "UOM",
+       "PCs"
+      ],
+      [
+       "S_UOM",
+       "CTN"
+      ],
+      [
+       "S_QTY",
+       "Package Qty"
+      ],
+      [
+       "PACKAGE_TYPE",
+       "CBM"
+      ],
+      [
+       "Vendor Code",
+       "Vendor"
+      ]
+     ]
+    },
+    {
+     "activity": "Download the PL, prepare the ASN format, upload it to KORBER middleware to create ASN.",
+     "measurement": "Before vehicle arrival to EGF gate",
+     "responsibility": "CSS data entry operator"
+    },
+    {
+     "activity": "{CLIENT} to communicate with EGF inbound operations team on the actual clearance schedule with No of Vehicles, vehicle type, volume per vehicle and mutually agree on the unloading plan.\nOvertime hours need to be agreed at the same time. Vehicle No, Driver Name, Driver NIC should be shared at least before vehicle arrival to the premises.",
+     "measurement": "48 hours prior to vehicle arrival time",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Vehicle arrives at EGF warehouse.\nInbound vehicles should contain security seals, and their number should be mentioned on the {CLIENT} gate pass.\n{CLIENT} need to agree jointly whether to unload same day or next working day to avoid OT cost.\nRelevant OT cost will be agreed before unloading the goods in the timelines agreed.",
+     "measurement": "As per the agreed timelines with EGF coordinator.\nIn general, EGF will take vehicles received before 11am TTT 40 FT -6 hours\nTTT 20FT- 4hours\nTTT LCL -3 hours",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Security will validate the relevancy of the vehicle through the appointment created in KORBER.\nContact details and NIC number of drivers should be entered and printed when generating the system gate pass.",
+     "measurement": "Once the vehicle arrives at to guard room",
+     "responsibility": "EGF Security"
+    },
+    {
+     "activity": "Update KORBER yard management module (vehicle in time) and hand over KORBER gate pass with relevant dock no to the driver after authorized by EGF security officer.",
+     "measurement": "Once the vehicle arrives at EGF guard room",
+     "responsibility": "Security - EGF"
+    },
+    {
+     "activity": "A vehicle inspection should be conducted according to the checklist, and the vehicle seal should be checked with the gate pass for inbound vehicles.\nCargo unloading should not start if the security seal is broken.\nTake a photograph of the vehicle security seal, each layer.\nBefore breaking, cross check with the mentioned seal no. of customer documents. If any deviation or security seal tampered, inform the customer immediately and obtain further instructions.)",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "Unload the cargo and segregate cargo according to PO-Color-Size as per the packing list. During loading at the {CLIENT} plant, care must be taken to avoid mixing cartons by PO Color-Size wise.\nScan the barcode on each carton into KORBER.\nNo DG, dusty, odor cargo will be accepted\nEach container a photograph of inner arrangement should be taken before unloading.\nIf any damaged or incorrect sticker is identified at the point of unloading, the {CLIENT} representative must visit the premises promptly to replace the damaged stickers.",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "If there is any damage, or shortages/excess found while unloading, EGF will communicate these details to OIU account in charge, along with photographic evidence.\nEGF will check damages for carton level (outer appearance for carton) and will be responsible for carton qty only at the point of unloading.",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "Share the discrepancies with GRN soft copies via email to the {CLIENT} account in charge.",
+     "measurement": "",
+     "responsibility": "OIU account in charge"
+    },
+    {
+     "activity": "If there are any such discrepancies noticed, {CLIENT} should provide directions on how to proceed.\nIf damage/discrepancy are not addressed within 1hr by client, it is considered accepted.",
+     "measurement": "",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Check open lines in the ASN before finalizing the unloading.\nRaise GRN through KORBER.\nVehicle-wise GRN copy should be printed.",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "GRN should be reconciled with inbound packing list goods, signed off by the account holder and keep a copy with the EGF.",
+     "measurement": "Within the unloading day",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "The gate pass should be signed, handed over to the driver and vehicle should be released.",
+     "measurement": "Within 2 hours after raising the GRN",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "Prepare “Inbound Discrepancy & Receiving Damages” Report.",
+     "measurement": "",
+     "responsibility": "Account in charge - EGF"
+    },
+    {
+     "activity": "Send the Unloading confirmation to CSS data entry operator along with signed GRN scanning Copy & discrepancy report.\nVehicle wise GRN reconciliation is done by the CSS data entry operator based on the PL, GRN and discrepancy report.",
+     "measurement": "Within 12 hours of unloading finished time",
+     "responsibility": "CSS account in charge"
+    },
+    {
+     "activity": "Send the GRN soft copy, Gate Pass, and “Inbound Discrepancy & Receiving Damages”, photographic evidence report via portal to OIU account in-charge.",
+     "measurement": "Within 1 hour prior to unloading finished time",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "OIU account in-charge send it to the customer and get the response for next step for Inbound Discrepancy & Receiving Damages",
+     "measurement": "Within 2 hours unloading finished time",
+     "responsibility": "OIU account in-charge"
+    },
+    {
+     "activity": "Complete the inbound document file and\nhand over the file to the Office.",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "Put away to the locations while scanning into KORBER",
+     "measurement": "Within 24 hrs of unloading completion",
+     "responsibility": "Put-away\nSupervisor-EGF"
+    },
+    {
+     "activity": "Verify that cartons are in the correct location and the available no. of cartons on the location after transferring to the location.\nPut away audit should be conducted for all receipt cargo and moved cargo inside the WH.",
+     "measurement": "Within 24 hrs of Put away",
+     "responsibility": "Put away supervisor - EGF"
+    },
+    {
+     "activity": "Communicate (via e-mail) a weekly inventory report with related parties.",
+     "measurement": "",
+     "responsibility": "OIU account in-charge"
+    },
+    {
+     "activity": "Open inbound jobs are to be monitored through KORBER and close weekly by EGF system operator.",
+     "measurement": "Weekly",
+     "responsibility": "Account in charge - EGF"
+    }
+   ],
+   "outbound": [
+    {
+     "activity": "Receive the cargo Loading plan from {CLIENT} in an Excel format containing No of Vehicles, No of CTNs, Vehicle Type.\nCargo loading plans should be received vehicle wise and contain PO, Size, CTNs quantity.\nIf the order agreed changed before loading, the outbound timelines will agree case-by-case based on the mutual agreement of both parties.\nLoading vehicle priority should be informed by the customer through email.",
+     "measurement": "Outbound Shipment details need to be received 3 days prior to vessel Cutoff at Port",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Update the portal to send the required details to CSS data entry operator.",
+     "measurement": "",
+     "responsibility": "OIU account in-charge"
+    },
+    {
+     "activity": "Based on the details received from client clearance will be done by EFL shipping team.\nShare the details with EFL freight account in charge to create the CUSDEC.",
+     "measurement": "",
+     "responsibility": "EGF Shipping account in charge"
+    },
+    {
+     "activity": "Create the CUSDEC and share update with Shipping account in charge.",
+     "measurement": "",
+     "responsibility": "EFL freight account in charge"
+    },
+    {
+     "activity": "Generate picking list and orders will be released for picking in KORBER.\nThe goods will be issued on the PO wise color wise size wise selected by the customer for the order. (Sales Order Pick)\nCargo dispatched in full case form. No loose items will be issued.\nSummary of picks should be shared with the operational team along with PO, Location ID, Color, Size, CTN quantity.\nIf there are any variations found in generating picklists, CSS data entry operator should obtain customer directions immediately.",
+     "measurement": "",
+     "responsibility": "CSS data entry operator"
+    },
+    {
+     "activity": "Pick the cargo while scanning and move it to the designated location.",
+     "measurement": "",
+     "responsibility": "Picking Supervisor-EGF"
+    },
+    {
+     "activity": "Vehicle arrives at EGF warehouse.\nTransport arrangement provided by {CLIENT}.\nNo of Vehicles, vehicle type, volume per vehicle should be shared along with the loading plan at least 24 hours before the vehicle arrives at EGF gate.\nVehicle No, Driver Name, Driver NIC should be shared at least before vehicle arrival to the premises.",
+     "measurement": "As per the agreed schedule with EGF team.",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Security will validate the relevance of the vehicle.\nIssue a Gate Pass for the vehicle with contact details and NIC number of drivers should be entered and printed when generating the system gate pass.\nCheck the relevance of the vehicle by matching with pre-advised vehicle arrival details.\nAdvise the vehicle to park at the loading bay",
+     "measurement": "",
+     "responsibility": "Security - EGF"
+    },
+    {
+     "activity": "Update KORBER yard management module (vehicle in time) and hand over KORBER gate pass with relevant dock no to the driver after authorized by EGF security officer.",
+     "measurement": "Once the vehicle arrives at EGF guard room",
+     "responsibility": "Security - EGF"
+    },
+    {
+     "activity": "A vehicle inspection should be conducted according to the checklist.\nIf vehicle condition is not satisfactory inform customer and obtain further instructions.\nTake photographs of each loading stage – before loading, at each stack of loading, loading completed, after putting vehicle security seal (Vehicle No should be displayed in this photo).\nVehicle driver needs to accept goods against the dispatch documents (GDN), and he needs to sign the cargo received in full and without any damages.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-EGF"
+    },
+    {
+     "activity": "Start loading the goods while simultaneously scanning and cross-checking them against the received packing list and loading plan.\nNo stacking priority will be considered for loading.\nPhotographic Evidence should be taken for each layer of stacked CTN.",
+     "measurement": "Order fill rate – 100%",
+     "responsibility": "Loading Supervisor-EGF"
+    },
+    {
+     "activity": "Raise the GDN through KORBER.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-EGF"
+    },
+    {
+     "activity": "Once the vehicle is ready to dispatch from the EGF, {CLIENT} should share Vehicle wise Invoice, Packing List and Loading plan to be handed over to driver. EGF will only be responsible for printing the document and handing over to the driver.",
+     "measurement": "",
+     "responsibility": "Account in charge - EGF"
+    },
+    {
+     "activity": "Vehicle-wise GDN should be reconciled with the dispatch quantity in the pick list and signed off by the account holder to verify.",
+     "measurement": "Within 30 minutes of loading is completed",
+     "responsibility": "Account in charge - EGF"
+    },
+    {
+     "activity": "Send the loading confirmation to CSS data entry operator along with signed GDN scanned Copy.\nGDN reconciliation is done by the CSS data entry operator based on the customer requirement, pick list and GDN.",
+     "measurement": "",
+     "responsibility": "CSS data entry operator"
+    },
+    {
+     "activity": "Security seals will be put to the vehicle door before dispatching and seal numbers (Seal 1, Seal 2) will be mentioned on the GDN.\nOne additional security seal will be issued with a dispatch vehicle for BOI purposes.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-EGF"
+    },
+    {
+     "activity": "Release the vehicle and communicate dispatch details. Gate pass will be handed over to the driver and need to get the Drive name/ ID/ Signature on GDN for future reference by EGF.",
+     "measurement": "within 2 hrs from loading time",
+     "responsibility": "Loading Supervisor-EGF"
+    },
+    {
+     "activity": "Soft copy of the GDN along with photographic evidence will be emailed to OIU account in charge.",
+     "measurement": "within 4 hrs from dispatch time",
+     "responsibility": "Loading Supervisor-EGF"
+    },
+    {
+     "activity": "Share the loading confirmation to the {CLIENT} in charge via email.",
+     "measurement": "",
+     "responsibility": "OIU account in-charge"
+    },
+    {
+     "activity": "{CLIENT} acknowledges the receipt of goods. (i.e. e-mail scanned copy of the GDN with {CLIENT} authorized signatory & seal) within 24hrs. Otherwise, consider that cargo delivered full of zero discrepancy & damages",
+     "measurement": "",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Complete the outbound document file and hand over the completed file to the Office.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-EGF"
+    },
+    {
+     "activity": "Open outbound jobs to be monitored through KORBER and close weekly by EGF system operator.",
+     "measurement": "Weekly",
+     "responsibility": "Account in charge - EGF"
+    }
+   ],
+   "inventory": [
+    {
+     "activity": "A cycle count should be conducted daily, covering a percentage of the inventory to ensure that all items are counted within 90 days.",
+     "measurement": "",
+     "responsibility": "Account Holder - EGF"
+    }
+   ]
+  },
+  "objective": "Objective of this standard operating procedure (SOP) is to explain the management of warehousing operation carried out for {CLIENT}.",
+  "scope": [
+   [
+    "Inbound Operation",
+    "Yes"
+   ],
+   [
+    "Outbound Operation",
+    "Yes"
+   ],
+   [
+    "KORBER Inventory Management",
+    "Yes"
+   ],
+   [
+    "General VAS Operations",
+    "Not Required"
+   ],
+   [
+    "Annexure 01 – Client ERP Management",
+    "Not Required"
+   ],
+   [
+    "Annexure 02 – Volume Matrix",
+    "Yes"
+   ],
+   [
+    "Annexure 03 – KPIs",
+    "Yes"
+   ]
+  ],
+  "definitions": [
+   "EGF : Expolanka Global Distribution Centre",
+   "WMS : Warehouse Management System",
+   "PO : Purchase Order",
+   "PL : Packing List",
+   "ETA : Estimated Time of Arrival",
+   "GRN : Goods Receipts Note",
+   "GDN: Goods Delivery Note",
+   "WH : Warehouse"
+  ],
+  "volume": [
+   [
+    "S/N",
+    "Activity",
+    "Measurement",
+    "Daily Volume",
+    "Monthly Volume"
+   ],
+   [
+    "1",
+    "Inbound Volume",
+    "CBM",
+    "",
+    ""
+   ],
+   [
+    "2",
+    "Outbound Volume",
+    "CBM",
+    "",
+    ""
+   ],
+   [
+    "3",
+    "No of Inbound Vehicles",
+    "No of Vehicles",
+    "",
+    ""
+   ],
+   [
+    "4",
+    "No of Invoice /Packing list",
+    "No of packing lists",
+    "",
+    ""
+   ],
+   [
+    "5",
+    "No of Inbound cartons",
+    "Cartons",
+    "",
+    ""
+   ],
+   [
+    "6",
+    "No of Outbound Orders",
+    "No of orders",
+    "",
+    ""
+   ],
+   [
+    "7",
+    "No of Outbound Vehicle",
+    "No of Vehicles",
+    "",
+    ""
+   ],
+   [
+    "8",
+    "No of Outbound Units",
+    "Cartons",
+    "",
+    ""
+   ],
+   [
+    "9",
+    "No of Inbound Units that required VAS operation",
+    "Cartons",
+    "",
+    ""
+   ]
+  ],
+  "volumeNote": "",
+  "kpis": [
+   [
+    "1",
+    "TTT",
+    "40 Ft – 6 hrs.\n20 Ft – 4 hrs.\nLCL – 3 hrs."
+   ],
+   [
+    "2",
+    "Dock to Stock Time",
+    "40 Ft – 24 hrs.\n20 Ft – 24 hrs.\nLCL – 24 hrs."
+   ],
+   [
+    "3",
+    "Unloading Rate",
+    "20 CBM Per Hour"
+   ],
+   [
+    "4",
+    "Put-Away Rate",
+    "20 CBM Per Hour"
+   ],
+   [
+    "5",
+    "Picking Efficiency",
+    "20 CBM Per Hour"
+   ],
+   [
+    "6",
+    "Loading rate",
+    "20 CBM Per Hour"
+   ],
+   [
+    "7",
+    "Cycle count Execution Achievement",
+    "100%"
+   ],
+   [
+    "8",
+    "Inventory Accuracy",
+    "100%"
+   ],
+   [
+    "9",
+    "Location Accuracy",
+    "100%"
+   ],
+   [
+    "10",
+    "Put away Audits",
+    "100%"
+   ],
+   [
+    "11",
+    "Working Hours",
+    "Weekdays - 8.00 a.m. to 5.00 p.m."
+   ]
+  ]
+ },
+ "freeport_general": {
+  "key": "freeport_general",
+  "label": "Freeport – General Cargo (home appliances, other)",
+  "entity": "EGF",
+  "vertical": "Freeport operation. General warehousing – Storage and Handling",
+  "source": "EGF-SAMITAH-15.09.2026- V01- Home Applianaces.docx",
+  "sections": {
+   "inbound": [
+    {
+     "activity": "{CLIENT} to provide the inbound shipment details to be in housed. This should contain the no of vehicles to be in-housed, vehicle type, No of CTNs, and ETA.",
+     "measurement": "Inbound Shipment details need to be received 3 days prior to vessel receiving",
+     "responsibility": "{CLIENT} account in charge"
+    },
+    {
+     "activity": "{CLIENT} provides a soft copy (excel document) of packing list along with of the , Quantity, Material description, Material relevant shipping documents such as invoices etc.",
+     "measurement": "",
+     "responsibility": "{CLIENT} account in charge"
+    },
+    {
+     "activity": "Upload the inbound packing list requirement to the JMS.",
+     "measurement": "",
+     "responsibility": "OIU account in charge"
+    },
+    {
+     "activity": "Based on the invoice received, packing list from client, clearance will be done by EFL shipping team.\nShare the details with EFL freight account in charge to create the CUSDEC.",
+     "measurement": "",
+     "responsibility": "EGF Shipping account in charge"
+    },
+    {
+     "activity": "Create the CUSDEC and share update with Shipping account in charge.",
+     "measurement": "",
+     "responsibility": "EFL freight account in charge"
+    },
+    {
+     "activity": "Download packing list from job portal and create KORBER ASN and upload it to the middle wear.",
+     "measurement": "",
+     "responsibility": "EGF CSS account in charge",
+     "table": [
+      [
+       "Attribute",
+       "Value"
+      ],
+      [
+       "CLIENT_CODE",
+       "{CLIENT}"
+      ],
+      [
+       "DISPLAY_ASN_NUMBER",
+       "Invoice number"
+      ],
+      [
+       "ASN_LINE_NUMBER",
+       "ASN Line Number"
+      ],
+      [
+       "DISPLAY_ITEM_NUMBER",
+       "N/A"
+      ],
+      [
+       "HU_ID",
+       "N/A"
+      ],
+      [
+       "SUPPLIER_HU",
+       "N/A"
+      ],
+      [
+       "LOT_NUMBER",
+       "N/A"
+      ],
+      [
+       "QUANTITY",
+       "Qty"
+      ],
+      [
+       "PO_LINE_NUMBER",
+       "Sequence number"
+      ],
+      [
+       "DISPLAY_PO_NUMBER",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE1",
+       "CONTAINER NO"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE2",
+       "Description of Goods"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE3",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE4",
+       "N/A"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE5",
+       "Supplier"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE6",
+       "Country of origin"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE7",
+       "HS code"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE8",
+       "Line USD amount"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE9",
+       "CUSDEC number"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE10",
+       "Client code/ASN number/Line number"
+      ],
+      [
+       "GEN_ATTRIBUTE_VALUE11",
+       "BL number"
+      ],
+      [
+       "TYPE_QC",
+       "N"
+      ],
+      [
+       "UOM",
+       "PCs/SET"
+      ],
+      [
+       "S_UOM",
+       "CTN"
+      ],
+      [
+       "S_QTY",
+       "Package Qty"
+      ],
+      [
+       "PACKAGE_TYPE",
+       "CBM"
+      ],
+      [
+       "Vendor Code",
+       "Vendor"
+      ]
+     ]
+    },
+    {
+     "activity": "Download the PL, prepare the ASN format, upload it to KORBER middleware to create ASN.\nEGF SKU master need to attach",
+     "measurement": "Before vehicle arrival to EGF gate",
+     "responsibility": "CSS data entry operator"
+    },
+    {
+     "activity": "{CLIENT} to communicate with EGF inbound operations team on the actual clearance schedule with No of Vehicles, vehicle type, volume per vehicle and mutually agree on the unloading plan.\nOvertime hours need to be agreed at the same time. Vehicle No, Driver Name, Driver NIC should be shared at least before vehicle arrival to the premises.",
+     "measurement": "48 hours prior to vehicle arrival time",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Vehicle arrives at EGF warehouse.\nInbound vehicles should contain security seals, and their number should be mentioned on the {CLIENT} gate pass.\n{CLIENT} need to agree jointly whether to unload same day or next working day to avoid OT cost.\nRelevant OT cost will be agreed before unloading the goods in the timelines agreed.",
+     "measurement": "TTT\n40 FT -6 hours\n20FT- 4hours\nLCL -3 hours",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Security will validate the relevancy of the vehicle through the appointment created in KORBER.\nContact details and NIC number of drivers should be entered and printed when generating the system gate pass.",
+     "measurement": "Once the vehicle arrives at to guard room",
+     "responsibility": "EGF Security"
+    },
+    {
+     "activity": "Update KORBER yard management module (vehicle in time) and hand over KORBER gate pass with relevant dock no to the driver after authorized by EGF security officer.",
+     "measurement": "Once the vehicle arrives at EGF guard room",
+     "responsibility": "Security - EGF"
+    },
+    {
+     "activity": "A vehicle inspection should be conducted according to the checklist, and the vehicle seal should be checked with the gate pass for inbound vehicles.\nCargo unloading should not start if the security seal is broken.\nTake a photograph of the vehicle security seal, each layer.\nBefore breaking, cross-check with the mentioned seal no. of customer documents. If any deviation or security seal tampered, inform the customer immediately and obtain further instructions.)",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "Start unloading the goods, while cross checking item, size and carton/package quantity against the physical cargo and packing list. Boxes will only be handled at carton level.\nPaste the LP and Scan the barcode on each carton into KORBER. Build the MLP for pallet.\nNo DG, dusty, odor cargo will be accepted\nEach container a photograph of inner arrangement should be taken before unloading.",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "If there is any damage, or shortages/excess found while unloading, EGF will communicate these details to OIU account in charge, along with photographic evidence.\nEGF will check damages for carton level (outer appearance for carton) and will be responsible for carton qty only at the point of unloading.",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "Share the discrepancies with GRN soft copies via email to the {CLIENT} account in charge",
+     "measurement": "",
+     "responsibility": "OIU account in charge"
+    },
+    {
+     "activity": "If there are any such discrepancies noticed, {CLIENT} should provide directions on how to proceed.\nIf damage/discrepancy are not addressed within 1hr by client, it is considered accepted.",
+     "measurement": "",
+     "responsibility": "Account in charge - SAMITAHE"
+    },
+    {
+     "activity": "Check open lines in the ASN before finalizing the unloading.\nRaise GRN through KORBER.\nVehicle-wise GRN copy should be printed.",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "GRN should be reconciled with inbound packing list goods, signed off by the account holder and keep a copy with the EGF",
+     "measurement": "Within the unloading day",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "The gate pass should be signed, handed over to the driver and vehicle should be released.",
+     "measurement": "Within 2 hours after raising the GRN",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "Prepare “Inbound Discrepancy & Receiving Damages” Report.",
+     "measurement": "",
+     "responsibility": "Account in charge - EGF"
+    },
+    {
+     "activity": "Send the Unloading confirmation to CSS data entry operator along with signed GRN scanning Copy & discrepancy report.\nVehicle wise GRN reconciliation is done by the CSS data entry operator based on the PL, GRN and discrepancy report.",
+     "measurement": "Within 12 hours of unloading finished time",
+     "responsibility": "CSS account in charge"
+    },
+    {
+     "activity": "Send the GRN soft copy, Gate Pass, and “Inbound Discrepancy & Receiving Damages”, photographic evidence report via portal to OIU account in-charge.",
+     "measurement": "Within 1 hour prior to unloading finished time",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "OIU account in-charge send it to the customer and get the response for next step for Inbound Discrepancy & Receiving Damages",
+     "measurement": "Within 2 hours unloading finished time",
+     "responsibility": "OIU account in-charge"
+    },
+    {
+     "activity": "Complete the inbound document file and\nhand over the file to the Office.",
+     "measurement": "",
+     "responsibility": "Inbound Supervisor - EGF"
+    },
+    {
+     "activity": "Put away to the locations while scanning into KORBER",
+     "measurement": "Within 24 hrs of unloading completion",
+     "responsibility": "Put-away\nSupervisor-EGF"
+    },
+    {
+     "activity": "Verify that cartons are in the correct location and the available no. of cartons on the location after transferring to the location.\nPut away audit should be conducted for all receipt cargo and moved cargo inside the WH.",
+     "measurement": "Within 24 hrs of Put away",
+     "responsibility": "Put away supervisor - EGF"
+    },
+    {
+     "activity": "Communicate (via e-mail) a weekly inventory report with related parties.",
+     "measurement": "",
+     "responsibility": "OIU account in-charge"
+    },
+    {
+     "activity": "Open inbound jobs are to be monitored through KORBER and close weekly by EGF system operator.",
+     "measurement": "Weekly",
+     "responsibility": "Account in charge - EGF"
+    }
+   ],
+   "outbound": [
+    {
+     "activity": "Receive the cargo Loading plan from {CLIENT} in an Excel format containing No of Vehicles, No of CTNs, Vehicle Type.\nCargo loading plans should be received vehicle wise and contain item, quantity.\nIf the order agreed changed before loading, the outbound timelines will agree case-by-case based on the mutual agreement of both parties.\nPartial issuing does not take place. Issuance is carried out based on the complete packing list associated with a specific vehicle.\nLoading vehicle priority should be informed by the customer through email.",
+     "measurement": "Outbound Shipment details need to be received 3 days prior to dispatch",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Update the job portal to send the required details to CSS data entry operator.",
+     "measurement": "",
+     "responsibility": "OIU account in-charge"
+    },
+    {
+     "activity": "Based on the details received from client clearance will be done by EFL shipping team.\nShare the details with EFL freight account in charge to create the CUSDEC.",
+     "measurement": "",
+     "responsibility": "EGF Shipping account in charge"
+    },
+    {
+     "activity": "Create the CUSDEC and share update with Shipping account in charge.",
+     "measurement": "",
+     "responsibility": "EFL freight account in charge"
+    },
+    {
+     "activity": "Generate picking list and orders will be released for picking in KORBER.\nThe goods will be issued on the PO wise quantity wise selected by the customer for the order.\nCargo dispatched in full case form. No loose items will be issued.\nSummary of picks should be shared with the operational team along with PO, Location ID, Size, CTN quantity.\nIf there are any variations found in generating picklists, CSS data entry operator should obtain customer direction immediately.\nPicking format to be attached",
+     "measurement": "",
+     "responsibility": "CSS data entry operator"
+    },
+    {
+     "activity": "Pick the cargo while scanning and move it to the designated location.",
+     "measurement": "",
+     "responsibility": "Picking Supervisor-EGF"
+    },
+    {
+     "activity": "Vehicle arrives at EGF warehouse.\nTransport arrangement provided by {CLIENT}.\nNo of Vehicles, vehicle type, volume per vehicle should be shared along with the loading plan at least 24 hours before the vehicle arrives at EGF gate.\nVehicle No, Driver Name, Driver NIC should be shared at least before vehicle arrival to the premises.",
+     "measurement": "As per the agreed schedule with EGF team.",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Security will validate the relevance of the vehicle.\nIssue a Gate Pass for the vehicle with contact details and NIC number of drivers should be entered and printed when generating the system gate pass.\nCheck the relevance of the vehicle by matching pre-advised vehicle arrival details.\nAdvise the vehicle to park at the loading bay",
+     "measurement": "",
+     "responsibility": "Security - EGF"
+    },
+    {
+     "activity": "Update KORBER yard management module (vehicle in time) and hand over KORBER gate pass with relevant dock no to the driver after authorized by EGF security officer.",
+     "measurement": "Once the vehicle arrives at EGF guard room",
+     "responsibility": "Security - EGF"
+    },
+    {
+     "activity": "A vehicle inspection should be conducted according to the checklist.\nIf vehicle condition is not satisfactory inform customer and obtain further instructions.\nTake photographs of each loading stage – before loading, at each stack of loading, loading completed, after putting vehicle security seal (Vehicle No should be displayed in this photo).\nVehicle driver needs to accept goods against the dispatch documents (GDN), and he needs to sign the cargo received in full and without any damages.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-EGF"
+    },
+    {
+     "activity": "Start loading the goods while simultaneously scanning and cross-checking them against the received packing list and loading plan.\nNo stacking priority will be considered for loading.\nPhotographic Evidence should be taken for each layer of stacked CTN.",
+     "measurement": "Order fill rate – 100%",
+     "responsibility": "Loading Supervisor-EGF"
+    },
+    {
+     "activity": "Raise the GDN through KORBER.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-EGF"
+    },
+    {
+     "activity": "Once the vehicle is ready to dispatch from the EGF, {CLIENT} should share Vehicle wise Invoice, Packing List and Loading plan to be handed over to driver. EGF will only be responsible for printing the document and handing over to the driver.",
+     "measurement": "",
+     "responsibility": "Account in charge - EGF"
+    },
+    {
+     "activity": "Vehicle-wise GDN should be reconciled with the dispatch quantity in the pick list and signed off by the account holder to verify.",
+     "measurement": "Within 30 minutes of loading is completed",
+     "responsibility": "Account in charge - EGF"
+    },
+    {
+     "activity": "Send the loading confirmation to CSS data entry operator along with signed GDN scanned Copy.\nGDN reconciliation is done by the CSS data entry operator based on the customer requirement, pick list and GDN.",
+     "measurement": "",
+     "responsibility": "CSS data entry operator"
+    },
+    {
+     "activity": "Security seals will be put to the vehicle door before dispatching and seal numbers (Seal 1, Seal 2) will be mentioned on the GDN.\nOne additional security seal will be issued with a dispatch vehicle for BOI purposes.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-EGF"
+    },
+    {
+     "activity": "Release the vehicle and communicate dispatch details. Gate pass will be handed over to the driver and need to get the Drive name/ ID/ Signature on GDN for future reference by EGF.",
+     "measurement": "within 2 hrs from loading time",
+     "responsibility": "Loading Supervisor-EGF"
+    },
+    {
+     "activity": "Soft copy of the GDN along with photographic evidence will be emailed to OIU account in charge.",
+     "measurement": "within 4 hrs from dispatch time",
+     "responsibility": "Loading Supervisor-EGF"
+    },
+    {
+     "activity": "Share the loading confirmation to the {CLIENT} account in charge via email.",
+     "measurement": "",
+     "responsibility": "OIU account in-charge"
+    },
+    {
+     "activity": "{CLIENT} acknowledges the receipt of goods. (i.e. e-mail scanned copy of the GDN with {CLIENT} authorized signatory & seal) within 24hrs. Otherwise, consider that cargo delivered full of zero discrepancy & damages",
+     "measurement": "",
+     "responsibility": "Account in charge - {CLIENT}"
+    },
+    {
+     "activity": "Complete the outbound document file and hand over the completed file to the Office.",
+     "measurement": "",
+     "responsibility": "Loading Supervisor-EGF"
+    },
+    {
+     "activity": "Open outbound jobs to be monitored through KORBER and close weekly by EGF system operator.",
+     "measurement": "Weekly",
+     "responsibility": "Account in charge - EGF"
+    }
+   ],
+   "inventory": [
+    {
+     "activity": "A cycle count should be conducted daily, covering a percentage of the inventory to ensure that all items are counted within 90 days.",
+     "measurement": "",
+     "responsibility": "Account in charge - EGF"
+    }
+   ]
+  },
+  "objective": "Objective of this standard operating procedure (SOP) is to explain the management of warehousing operation carried out for {CLIENT}",
+  "scope": [
+   [
+    "Inbound Operation",
+    "Yes"
+   ],
+   [
+    "Outbound Operation",
+    "Yes"
+   ],
+   [
+    "KORBER Inventory Management",
+    "Yes"
+   ],
+   [
+    "General VAS Operations",
+    "No"
+   ],
+   [
+    "Annexure 01 – Client ERP Management",
+    "Not Required"
+   ],
+   [
+    "Annexure 02 – Volume Matrix",
+    "Yes"
+   ],
+   [
+    "Annexure 03 – KPIs",
+    "Yes"
+   ],
+   [
+    "Annexure 04 – Other Supporting Details",
+    "Yes"
+   ]
+  ],
+  "definitions": [
+   "EGF : EGF Global Freeport",
+   "{CLIENT}: {CLIENT}",
+   "WMS : Warehouse Management System",
+   "GRN : Goods Receipts Note",
+   "GDN: Goods Delivery Note",
+   "WH : Warehouse"
+  ],
+  "volume": [
+   [
+    "S/N",
+    "Activity",
+    "Measurement",
+    "Daily Volume",
+    "Monthly Volume"
+   ],
+   [
+    "1",
+    "Inbound Volume",
+    "CBM",
+    "",
+    "290"
+   ],
+   [
+    "2",
+    "Outbound Volume",
+    "CBM",
+    "",
+    "290"
+   ],
+   [
+    "3",
+    "No of Inbound cartons",
+    "Cartons",
+    "",
+    "Approx. 5,800"
+   ],
+   [
+    "4",
+    "No of Outbound cartons",
+    "Cartons",
+    "",
+    "Approx. 5,800"
+   ],
+   [
+    "5",
+    "Storage Volume",
+    "CBM",
+    "",
+    "290"
+   ],
+   [
+    "6",
+    "No of Inbound Vehicles",
+    "No of Vehicles",
+    "",
+    "5"
+   ],
+   [
+    "7",
+    "No of Packing list",
+    "No of packing lists",
+    "",
+    "5"
+   ],
+   [
+    "8",
+    "No of Outbound Orders",
+    "No of orders",
+    "",
+    "5"
+   ],
+   [
+    "9",
+    "No of Outbound Vehicles",
+    "No of Vehicles",
+    "",
+    "5"
+   ]
+  ],
+  "volumeNote": "",
+  "kpis": [
+   [
+    "1",
+    "TTT",
+    "40 Ft – 6 hrs.\n20 Ft – 4 hrs.\nLCL – 3 hrs."
+   ],
+   [
+    "2",
+    "Cycle count Execution Achievement",
+    "100%"
+   ],
+   [
+    "3",
+    "Inventory Accuracy",
+    "100%"
+   ],
+   [
+    "4",
+    "Location Accuracy",
+    "100%"
+   ],
+   [
+    "5",
+    "Put away Audits",
+    "100%"
+   ],
+   [
+    "6",
+    "Working Hours",
+    "Weekdays - 8.30 a.m. to 5.30 p.m.\nWeekends and Mercantile holidays are non-working days."
+   ]
+  ]
+ }
+}

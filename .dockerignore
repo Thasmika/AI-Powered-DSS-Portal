@@ -1,0 +1,31 @@
+# Dependencies / build output are rebuilt inside the image
+**/node_modules
+frontend/dist
+
+# Secrets and private data must never be baked into the image
+backend/.env
+**/.env
+backend/data
+
+# Local tooling / docs not needed at runtime
+.git
+.gitignore
+.vscode
+.claude
+*.bat
+HOW TO USE.txt
+**/*.log
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Module 3 (services/control-tower) is built inside the image: leave out its local build output and documents
+**/dist
+**/generated
+**/*.tsbuildinfo
+**/*.db
+**/*.db-*
+services/control-tower/docs
+services/control-tower/storage
+services/control-tower/.github
+deploy

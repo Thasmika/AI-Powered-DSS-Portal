@@ -1,0 +1,10 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+allowBuilds:
+  '@prisma/engines': false
+  '@scarf/scarf': true
+  # SQLite driver for Module 3 of the DSS Portal (downloads its prebuilt binary)
+  better-sqlite3: true
+  esbuild: true
+  prisma: false

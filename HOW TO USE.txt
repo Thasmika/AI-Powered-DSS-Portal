@@ -1,0 +1,57 @@
+DSS PORTAL - HOW TO USE
+=======================
+
+Every module (1.1 CBM, 1.2 Forecast, 1.3 OT Recovery, 1.4 Inventory Reconciliation, 2 SOP Generator,
+3 Operations Control Tower)
+is part of the portal: when the portal is running, all of them work. Nothing else to start.
+
+FIRST TIME ONLY (needs internet)
+--------------------------------
+1. Install Node.js 22.13 or newer (the "LTS" version) from https://nodejs.org
+   (keep all default options). Check it: open PowerShell and type   node -v
+
+2. Open PowerShell in the portal folder (in File Explorer: Shift + right-click
+   the folder > "Open in Terminal") and run, one after the other:
+       npm run install:all
+       npm run build
+
+3. Create the settings file:
+   - Copy  backend\.env.example  to  backend\.env
+   - Make a secret key: in PowerShell run
+       node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"
+     and paste the result after  JWT_SECRET=  in backend\.env
+   - Change the login BEFORE the first start:
+       ADMIN_USERNAME=admin
+       ADMIN_PASSWORD=change-me      (use your own strong password)
+
+4. Turn on the AI (SOP Generator agent + AI Assistant chatbot):
+   - Get a Claude API key at https://platform.claude.com/settings/keys
+   - Open  backend\.env  with Notepad and paste it after
+       ANTHROPIC_API_KEY=
+   - Save, then restart the portal (see below).
+   The "AI Assistant" button (bottom-right) works in every module, and
+   Module 2 uses the same key to write SOPs. Both need internet.
+
+START THE PORTAL
+----------------
+In PowerShell, in the portal folder, run
+    npm start
+then open  http://localhost:5100  in the browser.
+Keep that window open while the portal is used; close it (or press Ctrl+C) to stop.
+On the server, run it the same way, or with Docker (see README.md).
+
+EVERY DAY (Module 1.1 CBM Utilization)
+--------------------------------------
+1. Open the Summary Excel sheet in Excel, let the links refresh, and SAVE it.
+2. Open the portal, sign in > Upload Summary > choose the file > check the report date
+   > Generate report.
+3. Check the yellow "Check before sending" box, if shown.
+4. Click "Print / Save PDF" to save or print the Result Report.
+
+TIPS
+----
+- Uploading again for the same date replaces that day's report.
+- Capacities, safety margins and revenue rates are on the Settings page.
+- After updating the portal's files: run  npm run install:all  and  npm run build
+  again, then restart the portal.
+- No internet is needed after install, except for the AI features.

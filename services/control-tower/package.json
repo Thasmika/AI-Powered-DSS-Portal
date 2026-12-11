@@ -1,0 +1,33 @@
+{
+  "name": "dss-control-tower",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DSS Operations Control Tower - platform core and SOP Workflow module",
+  "packageManager": "pnpm@12.16.1",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev:api": "pnpm --filter @dss/api start:dev",
+    "dev:web": "pnpm --filter @dss/web dev",
+    "dev:worker": "pnpm --filter @dss/worker dev",
+    "build:db": "pnpm --filter @dss/db build",
+    "db:migrate": "pnpm --filter @dss/db migrate:dev",
+    "db:seed": "pnpm --filter @dss/db seed",
+    "setup:admin": "pnpm --filter @dss/worker setup:admin",
+    "setup:dev-users": "pnpm --filter @dss/worker setup:dev-users",
+    "worker:test-job": "pnpm --filter @dss/worker enqueue:test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "pnpm -r --if-present --reporter=append-only lint",
+    "typecheck": "pnpm -r --if-present --reporter=append-only typecheck",
+    "test": "pnpm -r --if-present --reporter=append-only test",
+    "test:e2e": "pnpm --filter @dss/api test:e2e",
+    "test:volume": "pnpm --filter @dss/api test:volume",
+    "check": "pnpm build:packages && pnpm format:check && pnpm lint && pnpm typecheck && pnpm test",
+    "build:packages": "pnpm --filter \"./packages/**\" build"
+  },
+  "devDependencies": {
+    "prettier": "^3.9.10"
+  }
+}

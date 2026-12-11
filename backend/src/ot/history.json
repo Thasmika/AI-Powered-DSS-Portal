@@ -1,0 +1,5638 @@
+{
+ "source": "OT Recovery, Claim and Demurrage.xlsx",
+ "months": [
+  {
+   "period": "2020-08",
+   "report_date": "2020-08-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2020-09",
+   "report_date": "2020-09-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2020-10",
+   "report_date": "2020-10-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2020-11",
+   "report_date": "2020-11-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2021-01",
+   "report_date": "2021-01-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2021-02",
+   "report_date": "2021-02-28",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2021-03",
+   "report_date": "2021-03-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2021-04",
+   "report_date": "2021-04-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2021-05",
+   "report_date": "2021-05-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2021-06",
+   "report_date": "2021-06-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2021-07",
+   "report_date": "2021-07-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2021-08",
+   "report_date": "2021-08-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2021-09",
+   "report_date": "2021-09-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2021-10",
+   "report_date": "2021-10-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2021-11",
+   "report_date": "2021-11-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2021-12",
+   "report_date": "2021-12-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2022-01",
+   "report_date": "2022-01-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2022-02",
+   "report_date": "2022-02-28",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2022-03",
+   "report_date": "2022-03-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2022-04",
+   "report_date": "2022-04-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2022-05",
+   "report_date": "2022-05-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2022-06",
+   "report_date": "2022-06-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2022-07",
+   "report_date": "2022-07-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2022-08",
+   "report_date": "2022-08-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2022-09",
+   "report_date": "2022-09-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2022-10",
+   "report_date": "2022-10-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2022-11",
+   "report_date": "2022-11-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2022-12",
+   "report_date": "2022-12-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2023-01",
+   "report_date": "2023-01-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2023-02",
+   "report_date": "2023-02-28",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2023-03",
+   "report_date": "2023-03-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2023-04",
+   "report_date": "2023-04-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2023-05",
+   "report_date": "2023-05-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2023-06",
+   "report_date": "2023-06-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2023-07",
+   "report_date": "2023-07-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2023-08",
+   "report_date": "2023-08-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2023-09",
+   "report_date": "2023-09-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2023-10",
+   "report_date": "2023-10-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2023-11",
+   "report_date": "2023-11-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2023-12",
+   "report_date": "2023-12-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2024-01",
+   "report_date": "2024-01-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2024-02",
+   "report_date": "2024-02-29",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2024-03",
+   "report_date": "2024-03-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2024-04",
+   "report_date": "2024-04-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    }
+   ]
+  },
+  {
+   "period": "2024-05",
+   "report_date": "2024-05-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2024-06",
+   "report_date": "2024-06-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2024-07",
+   "report_date": "2024-07-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2024-08",
+   "report_date": "2024-08-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2024-09",
+   "report_date": "2024-09-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2024-10",
+   "report_date": "2024-10-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2024-11",
+   "report_date": "2024-11-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2024-12",
+   "report_date": "2024-12-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2025-01",
+   "report_date": "2025-01-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2025-02",
+   "report_date": "2025-02-28",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2025-03",
+   "report_date": "2025-03-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2025-04",
+   "report_date": "2025-04-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2025-05",
+   "report_date": "2025-05-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2025-06",
+   "report_date": "2025-06-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2025-07",
+   "report_date": "2025-07-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2025-08",
+   "report_date": "2025-08-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2025-09",
+   "report_date": "2025-09-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2025-10",
+   "report_date": "2025-10-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2025-11",
+   "report_date": "2025-11-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2025-12",
+   "report_date": "2025-12-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "NLL",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2026-01",
+   "report_date": "2026-01-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2026-02",
+   "report_date": "2026-02-28",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2026-03",
+   "report_date": "2026-03-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2026-04",
+   "report_date": "2026-04-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2026-05",
+   "report_date": "2026-05-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2026-06",
+   "report_date": "2026-06-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2026-07",
+   "report_date": "2026-07-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2026-08",
+   "report_date": "2026-08-31",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2026-09",
+   "report_date": "2026-09-30",
+   "locked": true,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2026-10",
+   "report_date": "2026-10-31",
+   "locked": false,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "Vajira",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "Cadir",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "Nishen",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "Marlan",
+     "service": false
+    },
+    {
+     "code": "LPSP",
+     "person": "Tharindu",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "Thusitha Amarakoon",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2026-11",
+   "report_date": "2026-11-30",
+   "locked": false,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "Vajira",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "Cadir",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "Nishen",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "Marlan",
+     "service": false
+    },
+    {
+     "code": "LPSP",
+     "person": "Tharindu",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "Thusitha Amarakoon",
+     "service": true
+    }
+   ]
+  },
+  {
+   "period": "2026-12",
+   "report_date": "2026-12-31",
+   "locked": false,
+   "sites": [
+    {
+     "code": "OFC",
+     "person": "Vajira",
+     "service": false
+    },
+    {
+     "code": "PFC",
+     "person": "Cadir",
+     "service": false
+    },
+    {
+     "code": "EGF",
+     "person": "Nishen",
+     "service": false
+    },
+    {
+     "code": "KFC",
+     "person": "Marlan",
+     "service": false
+    },
+    {
+     "code": "LPSP",
+     "person": "Tharindu",
+     "service": false
+    },
+    {
+     "code": "CSS",
+     "person": "Thusitha Amarakoon",
+     "service": true
+    }
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "period": "2020-08",
+   "site": "OFC",
+   "revenue": 830737.0,
+   "demurrage": 35000.0,
+   "reported_total": 878732.0
+  },
+  {
+   "period": "2020-08",
+   "site": "PFC",
+   "revenue": 637850.0,
+   "reported_total": 428955.0
+  },
+  {
+   "period": "2020-08",
+   "site": "EGF",
+   "revenue": 1169015.0,
+   "demurrage": 23650.0,
+   "demurrage_rec": 20400.0,
+   "reported_total": 754521.0
+  },
+  {
+   "period": "2020-08",
+   "site": "KFC",
+   "revenue": 170965.52,
+   "reported_total": 290486.16
+  },
+  {
+   "period": "2020-08",
+   "site": "NLL",
+   "revenue": 134910.97,
+   "claim_client": "Nestle",
+   "claim_cost": "39,968 - TBC",
+   "claim_reason": "Handling Damages",
+   "reported_total": 705714.33
+  },
+  {
+   "period": "2020-09",
+   "site": "OFC",
+   "revenue": 836515.0,
+   "demurrage": 6750.0,
+   "reported_total": 602493.82
+  },
+  {
+   "period": "2020-09",
+   "site": "PFC",
+   "revenue": 647662.31,
+   "reported_total": 294529.49
+  },
+  {
+   "period": "2020-09",
+   "site": "EGF",
+   "revenue": 1084941.75,
+   "demurrage": 15000.0,
+   "demurrage_rec": 12000.0,
+   "reported_total": 439265.61
+  },
+  {
+   "period": "2020-09",
+   "site": "KFC",
+   "revenue": 832166.08,
+   "reported_total": 316146.1
+  },
+  {
+   "period": "2020-09",
+   "site": "NLL",
+   "revenue_note": "Included to the case rate",
+   "claim_client": "Nestle",
+   "claim_cost": "76358",
+   "claim_reason": "Handling damages",
+   "claim_capa": "Arrange Staff training and awareness sessions",
+   "reported_total": 739901.75
+  },
+  {
+   "period": "2020-10",
+   "site": "OFC",
+   "revenue": 1867200.0,
+   "demurrage": 22675.0,
+   "reported_total": 830665.2
+  },
+  {
+   "period": "2020-10",
+   "site": "PFC",
+   "revenue": 533729.2,
+   "reported_total": 276724.51
+  },
+  {
+   "period": "2020-10",
+   "site": "EGF",
+   "revenue": 926936.85,
+   "demurrage": 48250.0,
+   "demurrage_rec": 8500.0,
+   "reported_total": 525426.67
+  },
+  {
+   "period": "2020-10",
+   "site": "KFC",
+   "revenue": 270256.64,
+   "reported_total": 249185.58
+  },
+  {
+   "period": "2020-10",
+   "site": "NLL",
+   "revenue_note": "OT cost is included in the case rate",
+   "claim_client": "Nestle",
+   "claim_cost": "55,864.88",
+   "claim_reason": "Handling Damage",
+   "claim_capa": "Staff refresh  trainings are arranged to aware the team weekly",
+   "reported_total": 995077.07
+  },
+  {
+   "period": "2020-11",
+   "site": "OFC",
+   "revenue": 1005530.0,
+   "reported_total": 646295.45
+  },
+  {
+   "period": "2020-11",
+   "site": "PFC",
+   "revenue": 1171516.52,
+   "reported_total": 349624.69
+  },
+  {
+   "period": "2021-01",
+   "site": "OFC",
+   "revenue": 3375760.0,
+   "reported_total": 1593081.0
+  },
+  {
+   "period": "2021-01",
+   "site": "PFC",
+   "revenue": 728373.0,
+   "reported_total": 297086.68
+  },
+  {
+   "period": "2021-01",
+   "site": "EGF",
+   "revenue": 1517738.98,
+   "demurrage": 115050.0,
+   "demurrage_rec": 129045.0,
+   "reported_total": 306088.25
+  },
+  {
+   "period": "2021-01",
+   "site": "KFC",
+   "revenue": 1553197.0,
+   "reported_total": 295055.0
+  },
+  {
+   "period": "2021-01",
+   "site": "NLL",
+   "revenue": 643502.0,
+   "claim_cost": "55000 Negotiation stage.",
+   "claim_reason": "Handling Damage",
+   "claim_capa": "Staff awareness in DOR",
+   "reported_total": 643502.0
+  },
+  {
+   "period": "2021-02",
+   "site": "OFC",
+   "revenue": 3377260.0,
+   "reported_total": 1176893.57
+  },
+  {
+   "period": "2021-02",
+   "site": "PFC",
+   "revenue": 304129.68,
+   "reported_total": 191530.57
+  },
+  {
+   "period": "2021-02",
+   "site": "EGF",
+   "revenue": 1727732.63,
+   "demurrage": 22775.0,
+   "demurrage_rec": 17460.0,
+   "reported_total": 687366.34
+  },
+  {
+   "period": "2021-02",
+   "site": "KFC",
+   "revenue": 1218774.19,
+   "reported_total": 233883.88
+  },
+  {
+   "period": "2021-02",
+   "site": "NLL",
+   "revenue": 100037.25,
+   "reported_total": 267432.89
+  },
+  {
+   "period": "2021-03",
+   "site": "OFC",
+   "revenue": 4373877.0,
+   "reported_total": 1197885.32
+  },
+  {
+   "period": "2021-03",
+   "site": "PFC",
+   "revenue": 891662.9,
+   "reported_total": 665444.4
+  },
+  {
+   "period": "2021-03",
+   "site": "EGF",
+   "revenue": 1926355.49,
+   "demurrage": 38950.0,
+   "demurrage_rec": 65215.0,
+   "reported_total": 1010889.35
+  },
+  {
+   "period": "2021-03",
+   "site": "KFC",
+   "revenue": 1833383.9,
+   "reported_total": 452974.0
+  },
+  {
+   "period": "2021-03",
+   "site": "NLL",
+   "revenue": 66658.25,
+   "reported_total": 285225.97
+  },
+  {
+   "period": "2021-04",
+   "site": "OFC",
+   "revenue": 4296484.0,
+   "reported_total": 1776182.48
+  },
+  {
+   "period": "2021-04",
+   "site": "PFC",
+   "revenue": 1082948.22,
+   "reported_total": 505430.15
+  },
+  {
+   "period": "2021-04",
+   "site": "EGF",
+   "revenue": 1595636.8,
+   "demurrage": 46500.0,
+   "demurrage_rec": 87918.0,
+   "reported_total": 1015605.1
+  },
+  {
+   "period": "2021-04",
+   "site": "KFC",
+   "revenue": 1263716.0,
+   "reported_total": 610427.87
+  },
+  {
+   "period": "2021-04",
+   "site": "NLL",
+   "revenue": 807121.72,
+   "reported_total": 632785.72
+  },
+  {
+   "period": "2021-05",
+   "site": "OFC",
+   "revenue": 4069073.0,
+   "reported_total": 1602401.48
+  },
+  {
+   "period": "2021-05",
+   "site": "PFC",
+   "revenue": 602240.0,
+   "reason_note": "Office renovations done by the weekend  and  Kreeda volume capacity has been increased",
+   "reported_total": 603432.63
+  },
+  {
+   "period": "2021-05",
+   "site": "EGF",
+   "revenue": 2005520.99,
+   "demurrage": 68750.0,
+   "demurrage_rec": 146178.0,
+   "reported_total": 1236944.98
+  },
+  {
+   "period": "2021-05",
+   "site": "KFC",
+   "revenue": 1720556.28,
+   "reported_total": 535659.88
+  },
+  {
+   "period": "2021-05",
+   "site": "NLL",
+   "revenue": 772175.41,
+   "claim_cost": "118,171.62",
+   "claim_reason": "Handling damage 20 cases\nStock count variance 03 cases",
+   "reported_total": 672827.06
+  },
+  {
+   "period": "2021-06",
+   "site": "OFC",
+   "revenue": 4976504.0,
+   "reported_total": 1929697.04
+  },
+  {
+   "period": "2021-06",
+   "site": "PFC",
+   "revenue": 548020.26,
+   "reason_note": "- Handled additional 2000 CBM throughput without increasing monthly manpower cost\n- PFC site renovation work done after working hours and weekends",
+   "reported_total": 659528.48
+  },
+  {
+   "period": "2021-06",
+   "site": "EGF",
+   "revenue": 1915032.43,
+   "demurrage": 121825.0,
+   "demurrage_rec": 140700.0,
+   "reported_total": 1245013.19
+  },
+  {
+   "period": "2021-06",
+   "site": "KFC",
+   "revenue": 1385782.18,
+   "reported_total": 572922.61
+  },
+  {
+   "period": "2021-06",
+   "site": "NLL",
+   "revenue": 472854.89,
+   "reported_total": 468536.89
+  },
+  {
+   "period": "2021-07",
+   "site": "OFC",
+   "revenue": 4822396.0,
+   "reported_total": 2163071.61
+  },
+  {
+   "period": "2021-07",
+   "site": "PFC",
+   "revenue": 1704682.67,
+   "reported_total": 890219.93
+  },
+  {
+   "period": "2021-07",
+   "site": "EGF",
+   "revenue": 1567538.11,
+   "demurrage": 30025.0,
+   "demurrage_rec": 30608.94,
+   "reported_total": 1139574.79
+  },
+  {
+   "period": "2021-07",
+   "site": "KFC",
+   "revenue": 1464885.09,
+   "reported_total": 571011.34
+  },
+  {
+   "period": "2021-07",
+   "site": "NLL",
+   "revenue": 510781.93,
+   "reported_total": 510298.91
+  },
+  {
+   "period": "2021-08",
+   "site": "OFC",
+   "revenue": 3849860.0,
+   "reported_total": 1904958.33
+  },
+  {
+   "period": "2021-08",
+   "site": "PFC",
+   "revenue": 842561.32,
+   "reason_note": "- PFC site renovation work done after working hours and weekends",
+   "reported_total": 1057346.34
+  },
+  {
+   "period": "2021-08",
+   "site": "EGF",
+   "revenue": 929806.58,
+   "demurrage": 63150.0,
+   "demurrage_rec": 83996.09,
+   "reported_total": 897390.06
+  },
+  {
+   "period": "2021-08",
+   "site": "KFC",
+   "revenue": 1345652.61,
+   "reported_total": 484101.4
+  },
+  {
+   "period": "2021-08",
+   "site": "NLL",
+   "revenue": 682040.32,
+   "reported_total": 647365.17
+  },
+  {
+   "period": "2021-09",
+   "site": "OFC",
+   "revenue": 3876328.0,
+   "reported_total": 2027825.7
+  },
+  {
+   "period": "2021-09",
+   "site": "PFC",
+   "revenue": 1480452.52,
+   "reported_total": 981700.01
+  },
+  {
+   "period": "2021-09",
+   "site": "EGF",
+   "revenue": 1156266.47,
+   "demurrage": 75250.0,
+   "demurrage_rec": 81314.37,
+   "reported_total": 1141564.1
+  },
+  {
+   "period": "2021-09",
+   "site": "KFC",
+   "revenue": 710098.84,
+   "reported_total": 394905.09
+  },
+  {
+   "period": "2021-09",
+   "site": "NLL",
+   "revenue": 517301.37,
+   "reported_total": 517301.37
+  },
+  {
+   "period": "2021-10",
+   "site": "OFC",
+   "revenue": 5561368.0,
+   "reported_total": 2398740.99
+  },
+  {
+   "period": "2021-10",
+   "site": "PFC",
+   "revenue": 3132299.87,
+   "reported_total": 1092237.0
+  },
+  {
+   "period": "2021-10",
+   "site": "EGF",
+   "revenue": 1848041.15,
+   "demurrage": 76575.0,
+   "demurrage_rec": 206042.96,
+   "reported_total": 1561557.06
+  },
+  {
+   "period": "2021-10",
+   "site": "KFC",
+   "revenue": 1745622.0,
+   "reported_total": 568050.0
+  },
+  {
+   "period": "2021-10",
+   "site": "NLL",
+   "revenue": 537562.83,
+   "reported_total": 534817.83
+  },
+  {
+   "period": "2021-11",
+   "site": "OFC",
+   "revenue": 4961679.0,
+   "reported_total": 969766.39
+  },
+  {
+   "period": "2021-11",
+   "site": "PFC",
+   "revenue": 3132299.87,
+   "reported_total": 1092237.0
+  },
+  {
+   "period": "2021-11",
+   "site": "EGF",
+   "revenue": 2775427.99,
+   "demurrage": 50925.0,
+   "demurrage_rec": 76025.5,
+   "reported_total": 2020708.64
+  },
+  {
+   "period": "2021-11",
+   "site": "KFC",
+   "revenue": 1517130.31,
+   "reported_total": 680187.94
+  },
+  {
+   "period": "2021-11",
+   "site": "NLL",
+   "revenue": 622177.1,
+   "reported_total": 609436.1
+  },
+  {
+   "period": "2021-12",
+   "site": "OFC",
+   "revenue": 6386490.0,
+   "reported_total": 1104776.78
+  },
+  {
+   "period": "2021-12",
+   "site": "PFC",
+   "revenue": 1708135.8,
+   "reported_total": 1222809.37
+  },
+  {
+   "period": "2021-12",
+   "site": "EGF",
+   "revenue": 2468786.58,
+   "demurrage": 71200.0,
+   "demurrage_rec": 86760.38,
+   "reported_total": 2024129.49
+  },
+  {
+   "period": "2021-12",
+   "site": "KFC",
+   "revenue": 1727664.1,
+   "reported_total": 848134.61
+  },
+  {
+   "period": "2021-12",
+   "site": "NLL",
+   "revenue": 594301.12,
+   "reported_total": 567416.17
+  },
+  {
+   "period": "2022-01",
+   "site": "OFC",
+   "revenue": 3843200.0,
+   "reported_total": 838692.41
+  },
+  {
+   "period": "2022-01",
+   "site": "PFC",
+   "revenue": 2975822.88,
+   "reported_total": 1172771.67
+  },
+  {
+   "period": "2022-01",
+   "site": "EGF",
+   "revenue": 2387517.9,
+   "demurrage": 50700.0,
+   "demurrage_rec": 87836.25,
+   "reported_total": 2027402.73
+  },
+  {
+   "period": "2022-01",
+   "site": "KFC",
+   "revenue": 2753967.93,
+   "reported_total": 877224.36
+  },
+  {
+   "period": "2022-01",
+   "site": "NLL",
+   "revenue": 1003818.95,
+   "reported_total": 812749.95
+  },
+  {
+   "period": "2022-02",
+   "site": "OFC",
+   "revenue": 3625600.0,
+   "reported_total": 1766850.94
+  },
+  {
+   "period": "2022-02",
+   "site": "PFC",
+   "revenue": 2885648.87,
+   "reported_total": 1151661.81
+  },
+  {
+   "period": "2022-02",
+   "site": "EGF",
+   "revenue": 2501836.25,
+   "demurrage": 114975.0,
+   "demurrage_rec": 133127.4,
+   "reported_total": 2191360.02
+  },
+  {
+   "period": "2022-02",
+   "site": "KFC",
+   "revenue": 2421018.42,
+   "reported_total": 795243.75
+  },
+  {
+   "period": "2022-02",
+   "site": "NLL",
+   "revenue": 575444.47,
+   "reported_total": 518158.39
+  },
+  {
+   "period": "2022-03",
+   "site": "OFC",
+   "revenue": 4753553.0,
+   "reported_total": 1885329.88
+  },
+  {
+   "period": "2022-03",
+   "site": "PFC",
+   "revenue": 4131972.85,
+   "reported_total": 1341945.0
+  },
+  {
+   "period": "2022-03",
+   "site": "EGF",
+   "revenue": 4416717.11,
+   "demurrage": 99625.0,
+   "demurrage_rec": 181912.5,
+   "reported_total": 2592033.14
+  },
+  {
+   "period": "2022-03",
+   "site": "KFC",
+   "revenue": 2766396.82,
+   "reported_total": 1060339.35
+  },
+  {
+   "period": "2022-03",
+   "site": "NLL",
+   "revenue": 1145498.23,
+   "reported_total": 727550.79
+  },
+  {
+   "period": "2022-04",
+   "site": "OFC",
+   "revenue": 4026477.0,
+   "reported_total": 2517446.0
+  },
+  {
+   "period": "2022-04",
+   "site": "PFC",
+   "revenue": 2871706.22,
+   "reported_total": 1348406.75
+  },
+  {
+   "period": "2022-04",
+   "site": "EGF",
+   "revenue": 3567698.89,
+   "demurrage": 144525.0,
+   "demurrage_rec": 315824.33,
+   "reported_total": 2030124.96
+  },
+  {
+   "period": "2022-04",
+   "site": "KFC",
+   "revenue": 2572709.12,
+   "reported_total": 1053283.7
+  },
+  {
+   "period": "2022-04",
+   "site": "NLL",
+   "revenue": 1085357.37,
+   "reported_total": 724340.47
+  },
+  {
+   "period": "2022-05",
+   "site": "OFC",
+   "revenue": 3238695.0,
+   "reported_total": 2500069.37
+  },
+  {
+   "period": "2022-05",
+   "site": "PFC",
+   "revenue": 2378487.29,
+   "reported_total": 1824642.2
+  },
+  {
+   "period": "2022-05",
+   "site": "EGF",
+   "revenue": 6195745.15,
+   "demurrage": 100200.0,
+   "demurrage_rec": 195139.85,
+   "reported_total": 2203328.84
+  },
+  {
+   "period": "2022-05",
+   "site": "KFC",
+   "revenue": 2322266.97,
+   "reported_total": 1111058.99
+  },
+  {
+   "period": "2022-05",
+   "site": "NLL",
+   "revenue": 1569250.77,
+   "reported_total": 925547.6
+  },
+  {
+   "period": "2022-06",
+   "site": "OFC",
+   "revenue": 3265680.0,
+   "reported_total": 2654851.47
+  },
+  {
+   "period": "2022-06",
+   "site": "PFC",
+   "revenue": 2993096.84,
+   "reported_total": 2028530.23
+  },
+  {
+   "period": "2022-06",
+   "site": "EGF",
+   "revenue": 4858665.73,
+   "demurrage": 101975.0,
+   "demurrage_rec": 306843.0,
+   "reported_total": 2090169.43
+  },
+  {
+   "period": "2022-06",
+   "site": "KFC",
+   "revenue": 2348162.04,
+   "reported_total": 1213967.8
+  },
+  {
+   "period": "2022-06",
+   "site": "NLL",
+   "revenue": 2309825.93,
+   "reported_total": 1195694.16
+  },
+  {
+   "period": "2022-07",
+   "site": "OFC",
+   "revenue": 2701838.96,
+   "reported_total": 2597021.0
+  },
+  {
+   "period": "2022-07",
+   "site": "PFC",
+   "revenue": 3278473.0,
+   "reported_total": 2782764.72
+  },
+  {
+   "period": "2022-07",
+   "site": "EGF",
+   "revenue": 4165958.42,
+   "demurrage": 188525.0,
+   "demurrage_rec": 374732.27,
+   "reported_total": 1409280.73
+  },
+  {
+   "period": "2022-07",
+   "site": "KFC",
+   "revenue": 2204807.04,
+   "reported_total": 1280033.14
+  },
+  {
+   "period": "2022-07",
+   "site": "NLL",
+   "revenue": 1519735.44,
+   "reported_total": 885837.58
+  },
+  {
+   "period": "2022-08",
+   "site": "OFC",
+   "revenue": 1907137.0,
+   "reported_total": 1442104.73
+  },
+  {
+   "period": "2022-08",
+   "site": "PFC",
+   "revenue": 3199690.24,
+   "reported_total": 1406079.21
+  },
+  {
+   "period": "2022-08",
+   "site": "EGF",
+   "revenue": 5062799.3,
+   "demurrage": 40000.0,
+   "demurrage_rec": 123533.53,
+   "reported_total": 1377356.37
+  },
+  {
+   "period": "2022-08",
+   "site": "KFC",
+   "revenue": 1245256.89,
+   "reported_total": 621481.24
+  },
+  {
+   "period": "2022-08",
+   "site": "NLL",
+   "revenue": 895239.42,
+   "reported_total": 723893.34
+  },
+  {
+   "period": "2022-09",
+   "site": "OFC",
+   "revenue": 996537.0,
+   "reported_total": 394342.35
+  },
+  {
+   "period": "2022-09",
+   "site": "PFC",
+   "revenue": 1548348.68,
+   "reported_total": 1068575.02
+  },
+  {
+   "period": "2022-09",
+   "site": "EGF",
+   "revenue": 4565185.89,
+   "demurrage": 41000.0,
+   "demurrage_rec": 62781.17,
+   "reported_total": 1399068.52
+  },
+  {
+   "period": "2022-09",
+   "site": "KFC",
+   "revenue": 1232179.84,
+   "reported_total": 686256.15
+  },
+  {
+   "period": "2022-09",
+   "site": "NLL",
+   "revenue": 1233163.83,
+   "reported_total": 803634.81
+  },
+  {
+   "period": "2022-10",
+   "site": "OFC",
+   "revenue": 1851955.0,
+   "reported_total": 658659.1
+  },
+  {
+   "period": "2022-10",
+   "site": "PFC",
+   "revenue": 2343659.0,
+   "reported_total": 570241.0
+  },
+  {
+   "period": "2022-10",
+   "site": "EGF",
+   "revenue": 4828386.89,
+   "demurrage": 43375.0,
+   "demurrage_rec": 228291.45,
+   "reported_total": 1452764.6
+  },
+  {
+   "period": "2022-10",
+   "site": "NLL",
+   "revenue": 538070.86,
+   "reported_total": 507403.3
+  },
+  {
+   "period": "2022-11",
+   "site": "OFC",
+   "revenue": 2796527.0,
+   "reported_total": 938614.19
+  },
+  {
+   "period": "2022-11",
+   "site": "PFC",
+   "revenue": 2389278.0,
+   "reported_total": 508870.0
+  },
+  {
+   "period": "2022-11",
+   "site": "EGF",
+   "revenue": 2414215.69,
+   "demurrage": 78400.0,
+   "demurrage_rec": 310313.75,
+   "reported_total": 839304.26
+  },
+  {
+   "period": "2022-11",
+   "site": "KFC",
+   "revenue": 828158.84,
+   "reported_total": 438985.01
+  },
+  {
+   "period": "2022-11",
+   "site": "NLL",
+   "revenue": 423582.0,
+   "reported_total": 423582.0
+  },
+  {
+   "period": "2022-12",
+   "site": "OFC",
+   "revenue": 3736010.98,
+   "reported_total": 671413.26
+  },
+  {
+   "period": "2022-12",
+   "site": "PFC",
+   "revenue": 1462729.62,
+   "reported_total": 629424.43
+  },
+  {
+   "period": "2022-12",
+   "site": "EGF",
+   "revenue": 3808906.14,
+   "demurrage": 50150.0,
+   "demurrage_rec": 323819.4,
+   "reported_total": 789882.64
+  },
+  {
+   "period": "2022-12",
+   "site": "KFC",
+   "revenue": 903095.24,
+   "reported_total": 548843.61
+  },
+  {
+   "period": "2022-12",
+   "site": "NLL",
+   "revenue": 462423.59,
+   "reported_total": 439226.07
+  },
+  {
+   "period": "2023-01",
+   "site": "OFC",
+   "revenue": 1518106.0,
+   "reported_total": 1098740.49
+  },
+  {
+   "period": "2023-01",
+   "site": "PFC",
+   "revenue": 711366.61,
+   "reported_total": 434880.48
+  },
+  {
+   "period": "2023-01",
+   "site": "EGF",
+   "revenue": 3454124.06,
+   "demurrage": 34150.0,
+   "demurrage_rec": 160378.0,
+   "reported_total": 866614.57
+  },
+  {
+   "period": "2023-01",
+   "site": "KFC",
+   "revenue": 948536.17,
+   "reported_total": 411931.54
+  },
+  {
+   "period": "2023-01",
+   "site": "NLL",
+   "revenue": 619953.63,
+   "reported_total": 557592.09
+  },
+  {
+   "period": "2023-02",
+   "site": "OFC",
+   "revenue": 3450151.7,
+   "reported_total": 1078974.93
+  },
+  {
+   "period": "2023-02",
+   "site": "PFC",
+   "revenue": 478847.69,
+   "reported_total": 598957.41
+  },
+  {
+   "period": "2023-02",
+   "site": "EGF",
+   "revenue": 2549110.25,
+   "demurrage": 48850.0,
+   "demurrage_rec": 302239.6,
+   "reported_total": 802829.7
+  },
+  {
+   "period": "2023-02",
+   "site": "KFC",
+   "revenue": 376567.12,
+   "reported_total": 241187.78
+  },
+  {
+   "period": "2023-02",
+   "site": "NLL",
+   "revenue": 613590.34,
+   "reported_total": 464130.69
+  },
+  {
+   "period": "2023-03",
+   "site": "OFC",
+   "revenue": 1797590.1,
+   "reported_total": 1401550.17
+  },
+  {
+   "period": "2023-03",
+   "site": "PFC",
+   "revenue": 1228477.95,
+   "reported_total": 566866.32
+  },
+  {
+   "period": "2023-03",
+   "site": "EGF",
+   "revenue": 3859900.89,
+   "demurrage": 24300.0,
+   "demurrage_rec": 85011.04,
+   "reported_total": 832608.18
+  },
+  {
+   "period": "2023-03",
+   "site": "KFC",
+   "revenue": 1847017.83,
+   "reported_total": 713843.99
+  },
+  {
+   "period": "2023-03",
+   "site": "NLL",
+   "revenue": 661621.62,
+   "reported_total": 471985.72
+  },
+  {
+   "period": "2023-04",
+   "site": "OFC",
+   "revenue": 1957318.0,
+   "reported_total": 1478816.0
+  },
+  {
+   "period": "2023-04",
+   "site": "PFC",
+   "revenue": 754848.99,
+   "reported_total": 702599.81
+  },
+  {
+   "period": "2023-04",
+   "site": "EGF",
+   "revenue": 3035759.69,
+   "demurrage": 67600.0,
+   "demurrage_rec": 164210.63,
+   "reported_total": 838615.12
+  },
+  {
+   "period": "2023-04",
+   "site": "KFC",
+   "revenue": 1084469.92,
+   "reported_total": 539783.39
+  },
+  {
+   "period": "2023-04",
+   "site": "NLL",
+   "revenue": 1015972.94,
+   "reported_total": 703679.18
+  },
+  {
+   "period": "2023-05",
+   "site": "OFC",
+   "revenue": 2053425.0,
+   "reported_total": 969598.51
+  },
+  {
+   "period": "2023-05",
+   "site": "PFC",
+   "staff_ot": 489770.11,
+   "css_ot": 16532.0,
+   "electricity": 241370.0,
+   "meal": 91300.0,
+   "transport": 43226.22,
+   "security": 0.0,
+   "revenue": 1502152.55
+  },
+  {
+   "period": "2023-05",
+   "site": "EGF",
+   "staff_ot": 427244.25,
+   "css_ot": 48758.2,
+   "electricity": 103616.0,
+   "meal": 179760.0,
+   "transport": 0.0,
+   "security": 0.0,
+   "revenue": 2217897.76,
+   "demurrage": 61700.0,
+   "demurrage_rec": 120969.84
+  },
+  {
+   "period": "2023-05",
+   "site": "KFC",
+   "staff_ot": 464886.2,
+   "css_ot": 18197.5,
+   "electricity": 82804.2,
+   "meal": 39330.0,
+   "security": 17934.0,
+   "revenue": 1034811.63
+  },
+  {
+   "period": "2023-05",
+   "site": "NLL",
+   "staff_ot": 589759.32,
+   "css_ot": 2580.0,
+   "revenue": 664516.25
+  },
+  {
+   "period": "2023-06",
+   "site": "OFC",
+   "staff_ot": 931991.52,
+   "css_ot": 9030.0,
+   "electricity": 0.0,
+   "meal": 184240.0,
+   "transport": 27900.0,
+   "security": 4290.0,
+   "revenue": 1871836.0
+  },
+  {
+   "period": "2023-06",
+   "site": "PFC",
+   "staff_ot": 684036.01,
+   "css_ot": 1075.0,
+   "electricity": 324150.0,
+   "meal": 136240.0,
+   "transport": 60939.66,
+   "security": 0.0,
+   "revenue": 492977.22
+  },
+  {
+   "period": "2023-06",
+   "site": "EGF",
+   "staff_ot": 518471.73,
+   "css_ot": 41869.62,
+   "electricity": 124603.2,
+   "meal": 192150.0,
+   "transport": 0.0,
+   "security": 0.0,
+   "revenue": 1866131.92,
+   "demurrage": 70200.0,
+   "demurrage_rec": 202379.52
+  },
+  {
+   "period": "2023-06",
+   "site": "KFC",
+   "staff_ot": 487717.69,
+   "css_ot": 6920.0,
+   "electricity": 49486.7,
+   "meal": 19780.0,
+   "security": 14945.0,
+   "revenue": 665481.54
+  },
+  {
+   "period": "2023-06",
+   "site": "NLL",
+   "staff_ot": 435398.22,
+   "css_ot": 8815.0,
+   "revenue": 486867.6
+  },
+  {
+   "period": "2023-07",
+   "site": "OFC",
+   "staff_ot": 694482.95,
+   "css_ot": 34165.0,
+   "electricity": 0.0,
+   "meal": 130040.0,
+   "transport": 106812.0,
+   "security": 7350.0,
+   "revenue": 1343738.0
+  },
+  {
+   "period": "2023-07",
+   "site": "PFC",
+   "staff_ot": 693251.03,
+   "css_ot": 3601.25,
+   "electricity": 152955.0,
+   "meal": 127670.0,
+   "transport": 48040.54,
+   "revenue": 938236.15
+  },
+  {
+   "period": "2023-07",
+   "site": "EGF",
+   "staff_ot": 477218.25,
+   "css_ot": 55501.17,
+   "electricity": 84952.0,
+   "meal": 174930.0,
+   "transport": 0.0,
+   "security": 356.7,
+   "revenue": 2187480.42,
+   "demurrage": 38400.0,
+   "demurrage_rec": 86876.24
+  },
+  {
+   "period": "2023-07",
+   "site": "KFC",
+   "staff_ot": 310343.01,
+   "css_ot": 18197.5,
+   "electricity": 31402.08,
+   "meal": 7130.0,
+   "security": 2989.0,
+   "revenue": 407409.67
+  },
+  {
+   "period": "2023-07",
+   "site": "NLL",
+   "staff_ot": 574082.13,
+   "css_ot": 7860.0,
+   "revenue": 777296.13
+  },
+  {
+   "period": "2023-08",
+   "site": "OFC",
+   "staff_ot": 946717.0,
+   "css_ot": 43755.0,
+   "electricity": 0.0,
+   "meal": 110620.0,
+   "transport": 115577.0,
+   "security": 4725.0,
+   "revenue": 1461793.6
+  },
+  {
+   "period": "2023-08",
+   "site": "PFC",
+   "staff_ot": 364653.84,
+   "css_ot": 860.0,
+   "electricity": 117205.0,
+   "meal": 22400.0,
+   "transport": 40621.9,
+   "revenue": 610516.2
+  },
+  {
+   "period": "2023-08",
+   "site": "EGF",
+   "staff_ot": 631770.49,
+   "css_ot": 143125.92,
+   "electricity": 95815.2,
+   "meal": 222600.0,
+   "revenue": 3308218.48,
+   "demurrage": 24050.0,
+   "demurrage_rec": 54867.42
+  },
+  {
+   "period": "2023-08",
+   "site": "KFC",
+   "staff_ot": 201087.74,
+   "css_ot": 2042.5,
+   "electricity": 9946.43,
+   "meal": 13420.0,
+   "revenue": 120947.08
+  },
+  {
+   "period": "2023-08",
+   "site": "NLL",
+   "staff_ot": 600566.34,
+   "css_ot": 7170.0,
+   "revenue": 890692.24
+  },
+  {
+   "period": "2023-09",
+   "site": "OFC",
+   "staff_ot": 822304.0,
+   "css_ot": 78105.0,
+   "electricity": 0.0,
+   "meal": 82160.0,
+   "transport": 31544.0,
+   "security": 0.0,
+   "revenue": 1069771.5,
+   "reported_total": 1214113.5
+  },
+  {
+   "period": "2023-09",
+   "site": "PFC",
+   "staff_ot": 394513.09,
+   "css_ot": 7482.75,
+   "electricity": 110605.0,
+   "meal": 29600.0,
+   "transport": 14268.54,
+   "security": 0.0,
+   "revenue": 1191757.51
+  },
+  {
+   "period": "2023-09",
+   "site": "EGF",
+   "staff_ot": 842778.82,
+   "css_ot": 180717.34,
+   "electricity": 134798.4,
+   "meal": 731430.0,
+   "security": 2675.25,
+   "revenue": 5649909.06,
+   "demurrage": 143675.0,
+   "demurrage_rec": 104707.54
+  },
+  {
+   "period": "2023-09",
+   "site": "KFC",
+   "staff_ot": 118875.6,
+   "css_ot": 8570.0,
+   "electricity": 7096.06,
+   "meal": 1840.0,
+   "revenue": 124013.0
+  },
+  {
+   "period": "2023-09",
+   "site": "NLL",
+   "staff_ot": 728570.6,
+   "css_ot": 13520.0,
+   "revenue": 1401108.34
+  },
+  {
+   "period": "2023-10",
+   "site": "OFC",
+   "staff_ot": 1154094.56,
+   "css_ot": 59438.11,
+   "electricity": 0.0,
+   "meal": 167680.0,
+   "transport": 90939.47,
+   "security": 0.0,
+   "revenue": 1726135.0
+  },
+  {
+   "period": "2023-10",
+   "site": "PFC",
+   "staff_ot": 371661.27,
+   "css_ot": 7471.25,
+   "electricity": 131082.0,
+   "meal": 28720.0,
+   "transport": 12360.7,
+   "security": 0.0,
+   "revenue": 1242742.19
+  },
+  {
+   "period": "2023-10",
+   "site": "EGF",
+   "staff_ot": 877775.61,
+   "css_ot": 91365.61,
+   "electricity": 152749.6,
+   "meal": 569940.0,
+   "revenue": 4913757.78,
+   "demurrage": 137500.0,
+   "demurrage_rec": 179770.86
+  },
+  {
+   "period": "2023-10",
+   "site": "KFC",
+   "staff_ot": 120500.4,
+   "css_ot": 8570.0,
+   "electricity": 31131.81,
+   "meal": 12190.0,
+   "revenue": 270523.74
+  },
+  {
+   "period": "2023-10",
+   "site": "NLL",
+   "staff_ot": 541397.15,
+   "css_ot": 17800.0,
+   "revenue": 907751.89
+  },
+  {
+   "period": "2023-11",
+   "site": "OFC",
+   "staff_ot": 1225686.85,
+   "css_ot": 115670.0,
+   "electricity": 0.0,
+   "meal": 259980.0,
+   "transport": 170962.18,
+   "security": 175.0,
+   "revenue": 2818788.5
+  },
+  {
+   "period": "2023-11",
+   "site": "PFC",
+   "staff_ot": 506743.67,
+   "css_ot": 1827.5,
+   "electricity": 164556.0,
+   "meal": 22210.0,
+   "transport": 6175.79,
+   "security": 0.0,
+   "revenue": 386173.0
+  },
+  {
+   "period": "2023-11",
+   "site": "EGF",
+   "staff_ot": 695296.58,
+   "css_ot": 123534.94,
+   "electricity": 167883.89,
+   "meal": 370440.0,
+   "revenue": 2701486.17,
+   "demurrage": 184075.0,
+   "demurrage_rec": 342058.95
+  },
+  {
+   "period": "2023-11",
+   "site": "KFC",
+   "staff_ot": 96865.59,
+   "css_ot": 46640.0,
+   "electricity": 34965.56,
+   "meal": 17020.0,
+   "security": 8400.0,
+   "revenue": 542912.64
+  },
+  {
+   "period": "2023-11",
+   "site": "NLL",
+   "staff_ot": 374433.9,
+   "css_ot": 16750.0,
+   "revenue": 608843.76
+  },
+  {
+   "period": "2023-12",
+   "site": "OFC",
+   "staff_ot": 1608347.3,
+   "css_ot": 169645.0,
+   "electricity": 0.0,
+   "meal": 310710.0,
+   "transport": 182270.6,
+   "security": 1050.0,
+   "revenue": 4788215.0
+  },
+  {
+   "period": "2023-12",
+   "site": "PFC",
+   "staff_ot": 542607.07,
+   "css_ot": 9052.5,
+   "electricity": 152216.0,
+   "meal": 62860.0,
+   "transport": 16569.71,
+   "security": 0.0,
+   "revenue": 1162313.0
+  },
+  {
+   "period": "2023-12",
+   "site": "EGF",
+   "staff_ot": 680430.58,
+   "css_ot": 96779.98,
+   "electricity": 175217.6,
+   "meal": 526320.0,
+   "security": 891.75,
+   "revenue": 2332993.1,
+   "demurrage": 293450.0,
+   "demurrage_rec": 278197.29
+  },
+  {
+   "period": "2023-12",
+   "site": "KFC",
+   "staff_ot": 279092.26,
+   "css_ot": 19995.0,
+   "electricity": 55456.88,
+   "meal": 37720.0,
+   "security": 21000.0,
+   "revenue": 1253893.47
+  },
+  {
+   "period": "2023-12",
+   "site": "NLL",
+   "staff_ot": 467035.43,
+   "css_ot": 15225.0,
+   "revenue": 736756.43
+  },
+  {
+   "period": "2024-01",
+   "site": "OFC",
+   "staff_ot": 1434785.0,
+   "css_ot": 93977.5,
+   "electricity": 0.0,
+   "meal": 212265.0,
+   "transport": 146475.0,
+   "security": 525.0,
+   "revenue": 3162514.8
+  },
+  {
+   "period": "2024-01",
+   "site": "PFC",
+   "staff_ot": 541988.83,
+   "css_ot": 13137.5,
+   "electricity": 249616.0,
+   "meal": 71990.0,
+   "transport": 39007.91,
+   "security": 0.0,
+   "revenue": 1502345.11
+  },
+  {
+   "period": "2024-01",
+   "site": "EGF",
+   "staff_ot": 673963.71,
+   "css_ot": 98548.64,
+   "electricity": 135910.4,
+   "meal": 405360.0,
+   "revenue": 1964017.21,
+   "demurrage": 168050.0,
+   "demurrage_rec": 243999.78
+  },
+  {
+   "period": "2024-01",
+   "site": "KFC",
+   "staff_ot": 226419.56,
+   "css_ot": 28380.0,
+   "electricity": 55379.45,
+   "meal": 23000.0,
+   "security": 2100.0,
+   "revenue": 743298.75
+  },
+  {
+   "period": "2024-01",
+   "site": "NLL",
+   "staff_ot": 481639.06,
+   "css_ot": 4085.0,
+   "revenue": 901164.05
+  },
+  {
+   "period": "2024-02",
+   "site": "OFC",
+   "staff_ot": 1562335.62,
+   "css_ot": 112037.5,
+   "electricity": 0.0,
+   "meal": 101480.0,
+   "transport": 197218.0,
+   "security": 0.0,
+   "revenue": 3489067.0
+  },
+  {
+   "period": "2024-02",
+   "site": "PFC",
+   "staff_ot": 585802.32,
+   "css_ot": 14727.5,
+   "electricity": 286796.0,
+   "meal": 55900.0,
+   "transport": 38432.37,
+   "revenue": 1188198.0
+  },
+  {
+   "period": "2024-02",
+   "site": "EGF",
+   "staff_ot": 750297.05,
+   "css_ot": 171690.42,
+   "electricity": 183024.0,
+   "meal": 482160.0,
+   "revenue": 1804873.27,
+   "demurrage": 143775.0,
+   "demurrage_rec": 117387.26
+  },
+  {
+   "period": "2024-02",
+   "site": "KFC",
+   "staff_ot": 229679.66,
+   "css_ot": 22897.5,
+   "electricity": 66271.38,
+   "meal": 26220.0,
+   "security": 2200.0,
+   "revenue": 685738.54
+  },
+  {
+   "period": "2024-02",
+   "site": "NLL",
+   "staff_ot": 574322.6,
+   "css_ot": 21000.0,
+   "revenue": 997801.9
+  },
+  {
+   "period": "2024-03",
+   "site": "OFC",
+   "staff_ot": 1328142.05,
+   "css_ot": 110052.5,
+   "electricity": 0.0,
+   "meal": 247000.0,
+   "transport": 292638.0,
+   "security": 525.0,
+   "revenue": 2694280.0
+  },
+  {
+   "period": "2024-03",
+   "site": "PFC",
+   "staff_ot": 465627.72,
+   "css_ot": 9352.5,
+   "electricity": 210028.0,
+   "meal": 50130.0,
+   "transport": 37388.82,
+   "security": 0.0,
+   "revenue": 1018883.11
+  },
+  {
+   "period": "2024-03",
+   "site": "EGF",
+   "staff_ot": 824516.4,
+   "css_ot": 215432.67,
+   "electricity": 203855.2,
+   "meal": 695760.0,
+   "revenue": 2564173.01,
+   "demurrage": 151675.0,
+   "demurrage_rec": 237211.49
+  },
+  {
+   "period": "2024-03",
+   "site": "KFC",
+   "staff_ot": 333369.98,
+   "css_ot": 25262.5,
+   "electricity": 70881.48,
+   "meal": 49220.0,
+   "revenue": 1085119.88
+  },
+  {
+   "period": "2024-03",
+   "site": "NLL",
+   "staff_ot": 492000.56,
+   "css_ot": 22700.0,
+   "revenue": 619481.82
+  },
+  {
+   "period": "2024-04",
+   "site": "OFC",
+   "staff_ot": 1625343.69,
+   "css_ot": 112695.0,
+   "electricity": 0.0,
+   "meal": 361370.0,
+   "transport": 178966.0,
+   "security": 17578.0,
+   "revenue": 3963078.0
+  },
+  {
+   "period": "2024-04",
+   "site": "PFC",
+   "staff_ot": 418116.38,
+   "css_ot": 17522.5,
+   "electricity": 217420.0,
+   "meal": 61000.0,
+   "transport": 38409.53,
+   "security": 0.0,
+   "revenue": 1429422.63
+  },
+  {
+   "period": "2024-04",
+   "site": "EGF",
+   "staff_ot": 699116.98,
+   "css_ot": 170467.69,
+   "electricity": 136680.0,
+   "meal": 508320.0,
+   "revenue": 1985645.56,
+   "demurrage": 126100.0,
+   "demurrage_rec": 271746.44
+  },
+  {
+   "period": "2024-04",
+   "site": "NLL",
+   "staff_ot": 632308.82,
+   "css_ot": 15867.5,
+   "revenue": 804905.6
+  },
+  {
+   "period": "2024-05",
+   "site": "OFC",
+   "staff_ot": 1625343.69,
+   "css_ot": 112695.0,
+   "electricity": 0.0,
+   "meal": 361370.0,
+   "transport": 178966.0,
+   "security": 17578.0,
+   "revenue": 3963078.0
+  },
+  {
+   "period": "2024-05",
+   "site": "PFC",
+   "staff_ot": 482410.22,
+   "css_ot": 17480.0,
+   "electricity": 214392.0,
+   "meal": 54950.0,
+   "transport": 45084.76,
+   "security": 0.0,
+   "revenue": 1374036.15
+  },
+  {
+   "period": "2024-05",
+   "site": "EGF",
+   "staff_ot": 659904.16,
+   "css_ot": 126876.82,
+   "electricity": 176948.8,
+   "meal": 569760.0,
+   "revenue": 2075674.89,
+   "demurrage": 196500.0,
+   "demurrage_rec": 364988.42
+  },
+  {
+   "period": "2024-05",
+   "site": "KFC",
+   "staff_ot": 656539.7,
+   "css_ot": 47652.5,
+   "electricity": 130037.5,
+   "meal": 113390.0,
+   "transport": 0.0,
+   "security": 8800.0,
+   "revenue": 1876500.0
+  },
+  {
+   "period": "2024-05",
+   "site": "NLL",
+   "staff_ot": 298439.98,
+   "css_ot": 13437.5,
+   "revenue": 422223.85
+  },
+  {
+   "period": "2024-05",
+   "site": "CSS",
+   "staff_ot": 202839.21,
+   "css_ot": 0.0,
+   "electricity": 0.0,
+   "meal": 0.0,
+   "transport": 0.0,
+   "security": 0.0,
+   "revenue": 367621.43
+  },
+  {
+   "period": "2024-06",
+   "site": "OFC",
+   "staff_ot": 1585636.36,
+   "css_ot": 0.0,
+   "electricity": 0.0,
+   "meal": 392900.0,
+   "transport": 153631.0,
+   "security": 376.25,
+   "revenue": 3095924.8
+  },
+  {
+   "period": "2024-06",
+   "site": "PFC",
+   "staff_ot": 878539.35,
+   "electricity": 307590.0,
+   "meal": 194520.0,
+   "transport": 96974.81,
+   "security": 540.0,
+   "revenue": 2149110.65
+  },
+  {
+   "period": "2024-06",
+   "site": "EGF",
+   "staff_ot": 789886.0,
+   "css_ot": 431111.55,
+   "electricity": 197076.8,
+   "meal": 685200.0,
+   "revenue": 2564214.34,
+   "demurrage": 135725.0,
+   "demurrage_rec": 217727.77
+  },
+  {
+   "period": "2024-06",
+   "site": "KFC",
+   "staff_ot": 639772.27,
+   "css_ot": 183227.29,
+   "electricity": 131215.56,
+   "meal": 123050.0,
+   "security": 8800.0,
+   "revenue": 1863554.5
+  },
+  {
+   "period": "2024-06",
+   "site": "NLL",
+   "staff_ot": 731406.47,
+   "revenue": 1017415.59
+  },
+  {
+   "period": "2024-06",
+   "site": "CSS",
+   "staff_ot": 234054.31,
+   "css_ot": 0.0,
+   "revenue": 869452.68
+  },
+  {
+   "period": "2024-07",
+   "site": "OFC",
+   "staff_ot": 2264047.47,
+   "css_ot": 0.0,
+   "electricity": 0.0,
+   "meal": 579140.0,
+   "transport": 253634.0,
+   "security": 1925.0,
+   "revenue": 3770630.0
+  },
+  {
+   "period": "2024-07",
+   "site": "PFC",
+   "staff_ot": 1371039.7,
+   "css_ot": 0.0,
+   "electricity": 430029.04,
+   "meal": 267880.0,
+   "transport": 128975.93,
+   "revenue": 1413406.56
+  },
+  {
+   "period": "2024-07",
+   "site": "EGF",
+   "staff_ot": 790548.9,
+   "css_ot": 203423.38,
+   "electricity": 165041.6,
+   "meal": 696000.0,
+   "revenue": 1911643.28,
+   "demurrage": 219875.0,
+   "demurrage_rec": 341757.34
+  },
+  {
+   "period": "2024-07",
+   "site": "KFC",
+   "staff_ot": 729013.79,
+   "css_ot": 313712.0,
+   "electricity": 126982.8,
+   "meal": 131790.0,
+   "security": 8800.0,
+   "revenue": 2364074.0
+  },
+  {
+   "period": "2024-07",
+   "site": "NLL",
+   "staff_ot": 672768.78,
+   "revenue": 1080111.08
+  },
+  {
+   "period": "2024-07",
+   "site": "CSS",
+   "staff_ot": 362800.6,
+   "revenue": 800881.78
+  },
+  {
+   "period": "2024-08",
+   "site": "OFC",
+   "staff_ot": 2538855.81,
+   "css_ot": 0.0,
+   "electricity": 0.0,
+   "meal": 589140.0,
+   "transport": 163684.0,
+   "security": 8277.0,
+   "revenue": 5470175.4
+  },
+  {
+   "period": "2024-08",
+   "site": "PFC",
+   "staff_ot": 1212827.91,
+   "electricity": 299544.25,
+   "meal": 208040.0,
+   "transport": 84723.64,
+   "revenue": 2576132.85
+  },
+  {
+   "period": "2024-08",
+   "site": "EGF",
+   "staff_ot": 675577.11,
+   "css_ot": 214523.18,
+   "electricity": 153329.6,
+   "meal": 613920.0,
+   "revenue": 1753821.04,
+   "demurrage": 167000.0,
+   "demurrage_rec": 231969.77
+  },
+  {
+   "period": "2024-08",
+   "site": "KFC",
+   "staff_ot": 674380.39,
+   "css_ot": 49727.61,
+   "electricity": 114650.17,
+   "meal": 137310.0,
+   "security": 4400.0,
+   "revenue": 2160309.67
+  },
+  {
+   "period": "2024-08",
+   "site": "NLL",
+   "staff_ot": 680992.53,
+   "revenue": 911561.92
+  },
+  {
+   "period": "2024-08",
+   "site": "CSS",
+   "staff_ot": 473562.9,
+   "revenue": 1025292.0
+  },
+  {
+   "period": "2024-09",
+   "site": "OFC",
+   "staff_ot": 1814423.6,
+   "css_ot": 0.0,
+   "electricity": 0.0,
+   "meal": 614530.0,
+   "transport": 475012.0,
+   "security": 7140.0,
+   "revenue": 3763330.61
+  },
+  {
+   "period": "2024-09",
+   "site": "PFC",
+   "staff_ot": 1196012.31,
+   "css_ot": 0.0,
+   "electricity": 281040.6,
+   "meal": 214950.0,
+   "transport": 93952.02,
+   "revenue": 3467146.0
+  },
+  {
+   "period": "2024-09",
+   "site": "EGF",
+   "staff_ot": 665144.16,
+   "css_ot": 293734.41,
+   "electricity": 149791.6,
+   "meal": 562320.0,
+   "revenue": 2261638.37,
+   "demurrage": 313075.0,
+   "demurrage_rec": 550507.36
+  },
+  {
+   "period": "2024-09",
+   "site": "KFC",
+   "staff_ot": 524037.42,
+   "css_ot": 60095.95,
+   "electricity": 86729.07,
+   "meal": 120520.0,
+   "security": 8800.0,
+   "revenue": 1932752.55
+  },
+  {
+   "period": "2024-09",
+   "site": "NLL",
+   "staff_ot": 735609.76,
+   "revenue": 1158519.45
+  },
+  {
+   "period": "2024-09",
+   "site": "CSS",
+   "staff_ot": 372225.86,
+   "css_ot": 0.0,
+   "electricity": 0.0,
+   "meal": 0.0,
+   "transport": 0.0,
+   "security": 0.0,
+   "revenue": 342531.14
+  },
+  {
+   "period": "2024-10",
+   "site": "OFC",
+   "staff_ot": 2268638.17,
+   "electricity": 0.0,
+   "meal": 980240.0,
+   "transport": 762696.0,
+   "security": 7052.0,
+   "revenue": 4364204.04
+  },
+  {
+   "period": "2024-10",
+   "site": "PFC",
+   "staff_ot": 1340760.71,
+   "electricity": 291918.05,
+   "meal": 269940.0,
+   "transport": 128888.6,
+   "security": 291918.05,
+   "revenue": 3505183.38
+  },
+  {
+   "period": "2024-10",
+   "site": "EGF",
+   "staff_ot": 810847.36,
+   "css_ot": 73815.89,
+   "electricity": 157819.2,
+   "meal": 594000.0,
+   "revenue": 1649851.92,
+   "demurrage": 155725.0,
+   "demurrage_rec": 274317.94
+  },
+  {
+   "period": "2024-10",
+   "site": "KFC",
+   "staff_ot": 437265.95,
+   "css_ot": 5308.92,
+   "electricity": 75660.65,
+   "meal": 101200.0,
+   "security": 13200.0,
+   "revenue": 1336532.94
+  },
+  {
+   "period": "2024-10",
+   "site": "NLL",
+   "staff_ot": 493124.55,
+   "revenue": 516403.23
+  },
+  {
+   "period": "2024-10",
+   "site": "CSS",
+   "staff_ot": 331192.73,
+   "revenue": 362397.9
+  },
+  {
+   "period": "2024-11",
+   "site": "OFC",
+   "staff_ot": 2104204.13,
+   "meal": 758770.0,
+   "transport": 806544.0,
+   "security": 3508.75,
+   "revenue": 6700913.4
+  },
+  {
+   "period": "2024-11",
+   "site": "PFC",
+   "staff_ot": 884783.63,
+   "electricity": 233506.05,
+   "meal": 146400.0,
+   "transport": 77666.81,
+   "security": 180.0,
+   "revenue": 3172463.0
+  },
+  {
+   "period": "2024-11",
+   "site": "EGF",
+   "staff_ot": 690397.48,
+   "css_ot": 250949.99,
+   "electricity": 127978.0,
+   "meal": 429840.0,
+   "revenue": 1543204.08,
+   "demurrage": 159675.0,
+   "demurrage_rec": 187640.4
+  },
+  {
+   "period": "2024-11",
+   "site": "KFC",
+   "staff_ot": 464884.75,
+   "css_ot": 4187.96,
+   "electricity": 63579.17,
+   "meal": 76820.0,
+   "security": 13200.0,
+   "revenue": 1362214.75
+  },
+  {
+   "period": "2024-11",
+   "site": "NLL",
+   "staff_ot": 617862.68,
+   "revenue": 702999.52
+  },
+  {
+   "period": "2024-11",
+   "site": "CSS",
+   "css_ot": 294176.07,
+   "revenue": 235545.3
+  },
+  {
+   "period": "2024-12",
+   "site": "OFC",
+   "staff_ot": 3202187.47,
+   "css_ot": 1617564.73,
+   "meal": 891480.0,
+   "transport": 822313.0,
+   "revenue": 9272586.4
+  },
+  {
+   "period": "2024-12",
+   "site": "PFC",
+   "staff_ot": 1007312.57,
+   "css_ot": 81064.19,
+   "electricity": 238826.2,
+   "meal": 157540.0,
+   "transport": 28966.86,
+   "revenue": 2980435.5
+  },
+  {
+   "period": "2024-12",
+   "site": "EGF",
+   "staff_ot": 827306.39,
+   "css_ot": 368384.46,
+   "electricity": 149742.8,
+   "meal": 592080.0,
+   "revenue": 2675388.12,
+   "demurrage": 260400.0,
+   "demurrage_rec": 427737.56
+  },
+  {
+   "period": "2024-12",
+   "site": "KFC",
+   "staff_ot": 849055.19,
+   "css_ot": 77447.58,
+   "electricity": 180420.89,
+   "meal": 66700.0,
+   "security": 22000.0,
+   "revenue": 2192488.84
+  },
+  {
+   "period": "2024-12",
+   "site": "NLL",
+   "staff_ot": 500709.14,
+   "css_ot": 27807.18,
+   "revenue": 567092.9
+  },
+  {
+   "period": "2024-12",
+   "site": "CSS",
+   "css_ot": 754402.85,
+   "revenue": 2190116.63
+  },
+  {
+   "period": "2025-01",
+   "site": "OFC",
+   "staff_ot": 2321954.75,
+   "css_ot": 1330343.12,
+   "meal": 763830.0,
+   "transport": 684828.0,
+   "revenue": 10350780.15
+  },
+  {
+   "period": "2025-01",
+   "site": "PFC",
+   "staff_ot": 928987.43,
+   "css_ot": 137321.88,
+   "electricity": 275581.9,
+   "meal": 161770.0,
+   "transport": 31847.5,
+   "security": 0.0,
+   "revenue": 3428322.18
+  },
+  {
+   "period": "2025-01",
+   "site": "EGF",
+   "staff_ot": 774344.18,
+   "css_ot": 317433.18,
+   "electricity": 134273.2,
+   "meal": 502560.0,
+   "revenue": 2239051.5,
+   "demurrage": 121000.0,
+   "demurrage_rec": 311205.0
+  },
+  {
+   "period": "2025-01",
+   "site": "KFC",
+   "staff_ot": 630996.23,
+   "css_ot": 47584.35,
+   "electricity": 135589.03,
+   "meal": 50600.0,
+   "security": 22000.0,
+   "revenue": 1713910.56
+  },
+  {
+   "period": "2025-01",
+   "site": "NLL",
+   "staff_ot": 437381.02,
+   "css_ot": 3553.26,
+   "revenue": 509469.08
+  },
+  {
+   "period": "2025-01",
+   "site": "CSS",
+   "css_ot": 754078.69,
+   "revenue": 2043927.45
+  },
+  {
+   "period": "2025-02",
+   "site": "OFC",
+   "staff_ot": 4631100.58,
+   "css_ot": 1292186.99,
+   "meal": 935410.0,
+   "transport": 364716.0,
+   "revenue": 9287526.15
+  },
+  {
+   "period": "2025-02",
+   "site": "PFC",
+   "staff_ot": 513200.45,
+   "css_ot": 7233.92,
+   "electricity": 254082.0,
+   "meal": 183308.0,
+   "transport": 44250.07,
+   "revenue": 3120808.55
+  },
+  {
+   "period": "2025-02",
+   "site": "EGF",
+   "staff_ot": 667626.21,
+   "css_ot": 294831.31,
+   "electricity": 90748.8,
+   "meal": 466800.0,
+   "revenue": 1798645.69,
+   "demurrage": 136100.0,
+   "demurrage_rec": 162629.62
+  },
+  {
+   "period": "2025-02",
+   "site": "KFC",
+   "staff_ot": 610069.52,
+   "css_ot": 78397.96,
+   "electricity": 144756.63,
+   "meal": 48400.0,
+   "security": 22000.0,
+   "revenue": 1546263.75
+  },
+  {
+   "period": "2025-02",
+   "site": "NLL",
+   "staff_ot": 560774.28,
+   "revenue": 0.0
+  },
+  {
+   "period": "2025-02",
+   "site": "CSS",
+   "css_ot": 625370.46,
+   "revenue": 3384112.88
+  },
+  {
+   "period": "2025-03",
+   "site": "OFC",
+   "staff_ot": 2165202.37,
+   "css_ot": 293160.05,
+   "meal": 492720.0,
+   "transport": 495396.0,
+   "revenue": 8390009.63
+  },
+  {
+   "period": "2025-03",
+   "site": "PFC",
+   "staff_ot": 898841.38,
+   "css_ot": 146203.58,
+   "electricity": 278142.0,
+   "meal": 211840.0,
+   "transport": 33562.73,
+   "revenue": 3239879.04
+  },
+  {
+   "period": "2025-03",
+   "site": "EGF",
+   "staff_ot": 690389.2,
+   "css_ot": 313601.89,
+   "electricity": 91245.6,
+   "meal": 507840.0,
+   "transport": 4000.0,
+   "revenue": 2186871.2,
+   "demurrage": 212925.0,
+   "demurrage_rec": 420171.9
+  },
+  {
+   "period": "2025-03",
+   "site": "KFC",
+   "staff_ot": 706358.67,
+   "css_ot": 43248.52,
+   "electricity": 171329.01,
+   "meal": 50820.0,
+   "security": 13200.0,
+   "revenue": 2113979.49
+  },
+  {
+   "period": "2025-03",
+   "site": "NLL",
+   "staff_ot": 449154.71
+  },
+  {
+   "period": "2025-03",
+   "site": "CSS",
+   "css_ot": 583117.65,
+   "revenue": 2663644.89
+  },
+  {
+   "period": "2025-04",
+   "site": "OFC",
+   "staff_ot": 1338748.86,
+   "css_ot": 569132.29,
+   "meal": 1942000.0,
+   "transport": 678132.0,
+   "revenue": 5763373.2
+  },
+  {
+   "period": "2025-04",
+   "site": "PFC",
+   "staff_ot": 605667.1,
+   "css_ot": 49227.72,
+   "electricity": 239886.0,
+   "meal": 137600.0,
+   "transport": 31389.04,
+   "security": 0.0,
+   "revenue": 3245604.02
+  },
+  {
+   "period": "2025-04",
+   "site": "EGF",
+   "staff_ot": 577917.02,
+   "css_ot": 222757.64,
+   "electricity": 80021.6,
+   "meal": 465360.0,
+   "revenue": 1770174.79,
+   "demurrage": 202750.0,
+   "demurrage_rec": 301921.07
+  },
+  {
+   "period": "2025-04",
+   "site": "KFC",
+   "staff_ot": 334317.39,
+   "css_ot": 5190.25,
+   "electricity": 106307.89,
+   "meal": 37620.0,
+   "security": 13200.0,
+   "revenue": 1012040.86
+  },
+  {
+   "period": "2025-04",
+   "site": "NLL",
+   "staff_ot": 371985.31,
+   "revenue": 0.0
+  },
+  {
+   "period": "2025-04",
+   "site": "CSS",
+   "css_ot": 359407.85,
+   "revenue": 913164.83
+  },
+  {
+   "period": "2025-05",
+   "site": "OFC",
+   "staff_ot": 1568606.0,
+   "css_ot": 602775.12,
+   "meal": 1913710.0,
+   "transport": 305424.0,
+   "revenue": 7875775.6
+  },
+  {
+   "period": "2025-05",
+   "site": "PFC",
+   "staff_ot": 971102.51,
+   "css_ot": 167477.02,
+   "electricity": 277899.0,
+   "meal": 264150.0,
+   "transport": 84396.63,
+   "security": 9000.0,
+   "revenue": 4967368.92
+  },
+  {
+   "period": "2025-05",
+   "site": "EGF",
+   "staff_ot": 579061.03,
+   "css_ot": 513165.02,
+   "electricity": 93527.2,
+   "meal": 503760.0,
+   "revenue": 2109343.5,
+   "demurrage": 185650.0,
+   "demurrage_rec": 327491.12
+  },
+  {
+   "period": "2025-05",
+   "site": "KFC",
+   "staff_ot": 535328.95,
+   "css_ot": 12929.86,
+   "electricity": 163103.27,
+   "meal": 54560.0,
+   "security": 13200.0,
+   "revenue": 1290818.21
+  },
+  {
+   "period": "2025-05",
+   "site": "NLL",
+   "staff_ot": 388916.83
+  },
+  {
+   "period": "2025-05",
+   "site": "CSS",
+   "css_ot": 411818.98,
+   "revenue": 1363461.63
+  },
+  {
+   "period": "2025-06",
+   "site": "OFC",
+   "staff_ot": 1486115.0,
+   "css_ot": 559921.35,
+   "meal": 1876660.0,
+   "revenue": 4707229.15
+  },
+  {
+   "period": "2025-06",
+   "site": "PFC",
+   "staff_ot": 982024.75,
+   "css_ot": 55275.6,
+   "electricity": 236373.0,
+   "meal": 232200.0,
+   "transport": 101586.71,
+   "security": 14220.0,
+   "revenue": 3746334.13
+  },
+  {
+   "period": "2025-06",
+   "site": "EGF",
+   "staff_ot": 713638.39,
+   "css_ot": 611812.2,
+   "electricity": 116905.6,
+   "meal": 588000.0,
+   "transport": 28730.0,
+   "revenue": 3023074.94,
+   "demurrage": 144950.0,
+   "demurrage_rec": 381916.53
+  },
+  {
+   "period": "2025-06",
+   "site": "KFC",
+   "staff_ot": 684792.92,
+   "css_ot": 12238.45,
+   "electricity": 186175.99,
+   "meal": 103500.0,
+   "security": 17600.0,
+   "revenue": 1788819.24
+  },
+  {
+   "period": "2025-06",
+   "site": "CSS",
+   "css_ot": 341235.42,
+   "revenue": 1287850.14
+  },
+  {
+   "period": "2025-07",
+   "site": "OFC",
+   "staff_ot": 2115471.08,
+   "css_ot": 731208.14,
+   "meal": 407330.0,
+   "transport": 402664.68,
+   "revenue": 4498108.35
+  },
+  {
+   "period": "2025-07",
+   "site": "PFC",
+   "staff_ot": 1054530.43,
+   "css_ot": 107114.34,
+   "electricity": 261942.0,
+   "meal": 255750.0,
+   "transport": 40816.71,
+   "security": 1530.0,
+   "revenue": 5897487.0
+  },
+  {
+   "period": "2025-07",
+   "site": "EGF",
+   "staff_ot": 740978.94,
+   "css_ot": 464326.64,
+   "electricity": 121004.8,
+   "meal": 580560.0,
+   "revenue": 1929046.17,
+   "demurrage": 121950.0,
+   "demurrage_rec": 252506.51
+  },
+  {
+   "period": "2025-07",
+   "site": "KFC",
+   "staff_ot": 999346.39,
+   "css_ot": 13640.51,
+   "electricity": 255440.11,
+   "meal": 111090.0,
+   "security": 17600.0,
+   "revenue": 2980293.6
+  },
+  {
+   "period": "2025-07",
+   "site": "CSS",
+   "css_ot": 448829.24,
+   "revenue": 1368758.28
+  },
+  {
+   "period": "2025-08",
+   "site": "OFC",
+   "staff_ot": 2290698.12,
+   "css_ot": 621471.5,
+   "meal": 460000.0,
+   "transport": 435974.6,
+   "revenue": 5351482.88
+  },
+  {
+   "period": "2025-08",
+   "site": "PFC",
+   "staff_ot": 1383942.66,
+   "css_ot": 230530.72,
+   "electricity": 396126.0,
+   "meal": 347110.0,
+   "transport": 147220.04,
+   "security": 34170.0,
+   "revenue": 5501066.09
+  },
+  {
+   "period": "2025-08",
+   "site": "EGF",
+   "staff_ot": 806024.45,
+   "css_ot": 542352.83,
+   "electricity": 118003.2,
+   "meal": 577200.0,
+   "transport": 22500.0,
+   "revenue": 2587885.77,
+   "demurrage": 291100.0,
+   "demurrage_rec": 369339.61
+  },
+  {
+   "period": "2025-08",
+   "site": "KFC",
+   "staff_ot": 757664.45,
+   "css_ot": 11943.27,
+   "electricity": 227122.3,
+   "meal": 97290.0,
+   "security": 17600.0,
+   "revenue": 1690170.79
+  },
+  {
+   "period": "2025-08",
+   "site": "CSS",
+   "css_ot": 451253.17,
+   "revenue": 1451475.86
+  },
+  {
+   "period": "2025-09",
+   "site": "OFC",
+   "staff_ot": 2861094.53,
+   "css_ot": 798197.95,
+   "meal": 741045.6,
+   "transport": 446817.69,
+   "revenue": 8088178.39
+  },
+  {
+   "period": "2025-09",
+   "site": "PFC",
+   "staff_ot": 1320015.12,
+   "electricity": 396273.0,
+   "meal": 310460.0,
+   "transport": 109199.43,
+   "security": 26520.0,
+   "revenue": 3721044.88
+  },
+  {
+   "period": "2025-09",
+   "site": "EGF",
+   "staff_ot": 775391.53,
+   "css_ot": 542797.05,
+   "electricity": 131107.2,
+   "meal": 556080.0,
+   "transport": 0.0,
+   "revenue": 2194431.54,
+   "demurrage": 123325.0,
+   "demurrage_rec": 170961.92
+  },
+  {
+   "period": "2025-09",
+   "site": "KFC",
+   "staff_ot": 798856.54,
+   "css_ot": 12565.51,
+   "electricity": 270844.77,
+   "meal": 111090.0,
+   "security": 17600.0,
+   "revenue": 1245437.65
+  },
+  {
+   "period": "2025-09",
+   "site": "CSS",
+   "css_ot": 497582.6,
+   "revenue": 1708716.0
+  },
+  {
+   "period": "2025-10",
+   "site": "OFC",
+   "staff_ot": 3306171.27,
+   "css_ot": 1691134.14,
+   "meal": 832172.7,
+   "transport": 736580.5,
+   "revenue": 11254322.7
+  },
+  {
+   "period": "2025-10",
+   "site": "PFC",
+   "staff_ot": 1418652.52,
+   "css_ot": 211221.87,
+   "electricity": 381395.0,
+   "meal": 376600.0,
+   "transport": 98456.12,
+   "security": 25061.25,
+   "revenue": 4702350.2
+  },
+  {
+   "period": "2025-10",
+   "site": "EGF",
+   "staff_ot": 727279.39,
+   "css_ot": 477388.06,
+   "electricity": 141299.2,
+   "meal": 601440.0,
+   "revenue": 2842916.87,
+   "demurrage": 482875.0,
+   "demurrage_rec": 741905.48
+  },
+  {
+   "period": "2025-10",
+   "site": "KFC",
+   "staff_ot": 1111083.1,
+   "css_ot": 19042.05,
+   "electricity": 246262.14,
+   "meal": 122360.0,
+   "security": 22000.0,
+   "revenue": 1901474.41
+  },
+  {
+   "period": "2025-10",
+   "site": "CSS",
+   "css_ot": 909774.74,
+   "revenue": 2445399.36
+  },
+  {
+   "period": "2025-11",
+   "site": "OFC",
+   "staff_ot": 2759618.17,
+   "css_ot": 1523840.33,
+   "meal": 761428.0,
+   "transport": 759443.42,
+   "revenue": 9217510.61
+  },
+  {
+   "period": "2025-11",
+   "site": "PFC",
+   "staff_ot": 1809658.99,
+   "css_ot": 458941.68,
+   "electricity": 344290.0,
+   "meal": 455220.0,
+   "transport": 237412.44,
+   "security": 53178.75,
+   "revenue": 5298738.34
+  },
+  {
+   "period": "2025-11",
+   "site": "EGF",
+   "staff_ot": 623722.98,
+   "css_ot": 284775.79,
+   "electricity": 100016.0,
+   "meal": 435120.0,
+   "revenue": 1833167.1,
+   "demurrage": 288450.0,
+   "demurrage_rec": 576310.35
+  },
+  {
+   "period": "2025-11",
+   "site": "KFC",
+   "staff_ot": 1182346.6,
+   "css_ot": 12565.51,
+   "electricity": 307060.96,
+   "meal": 117530.0,
+   "security": 17600.0,
+   "revenue": 1850241.91
+  },
+  {
+   "period": "2025-11",
+   "site": "CSS",
+   "css_ot": 909774.81,
+   "revenue": 2359229.18
+  },
+  {
+   "period": "2025-12",
+   "site": "OFC",
+   "staff_ot": 2677111.89,
+   "css_ot": 1496478.34,
+   "meal": 685227.3,
+   "transport": 751724.14,
+   "revenue": 9286618.0
+  },
+  {
+   "period": "2025-12",
+   "site": "PFC",
+   "staff_ot": 1692904.89,
+   "css_ot": 138912.37,
+   "electricity": 281557.0,
+   "meal": 353110.0,
+   "transport": 219684.38,
+   "security": 7097.5,
+   "revenue": 3799367.22
+  },
+  {
+   "period": "2025-12",
+   "site": "EGF",
+   "staff_ot": 867512.18,
+   "css_ot": 365590.84,
+   "electricity": 119145.6,
+   "meal": 716670.0,
+   "revenue": 3453879.19,
+   "demurrage": 412340.0,
+   "demurrage_rec": 443752.95
+  },
+  {
+   "period": "2025-12",
+   "site": "KFC",
+   "staff_ot": 1020659.78,
+   "css_ot": 38708.92,
+   "electricity": 279190.88,
+   "meal": 117530.0,
+   "security": 39600.0,
+   "revenue": 2069568.94
+  },
+  {
+   "period": "2025-12",
+   "site": "NLL",
+   "css_ot": 0.0
+  },
+  {
+   "period": "2025-12",
+   "site": "CSS",
+   "css_ot": 1040672.32,
+   "revenue": 2127769.89
+  },
+  {
+   "period": "2026-01",
+   "site": "OFC",
+   "staff_ot": 2033607.94,
+   "css_ot": 1022844.11,
+   "meal": 421619.0,
+   "transport": 238117.56,
+   "revenue": 6635963.58
+  },
+  {
+   "period": "2026-01",
+   "site": "PFC",
+   "staff_ot": 1839350.88,
+   "css_ot": 166882.23,
+   "electricity": 361121.0,
+   "meal": 431300.0,
+   "transport": 170542.87,
+   "security": 23879.17,
+   "revenue": 5566542.41
+  },
+  {
+   "period": "2026-01",
+   "site": "EGF",
+   "staff_ot": 974949.83,
+   "css_ot": 282048.87,
+   "electricity": 119100.8,
+   "meal": 592080.0,
+   "revenue": 2858411.87,
+   "demurrage": 336350.0,
+   "demurrage_rec": 656426.33
+  },
+  {
+   "period": "2026-01",
+   "site": "KFC",
+   "staff_ot": 1040324.96,
+   "css_ot": 26980.88,
+   "electricity": 143371.81,
+   "meal": 112470.0,
+   "security": 52800.0,
+   "revenue": 2157252.95
+  },
+  {
+   "period": "2026-01",
+   "site": "CSS",
+   "css_ot": 1564169.72,
+   "revenue": 1564169.72,
+   "reported_total": 1106737.24
+  },
+  {
+   "period": "2026-02",
+   "site": "OFC",
+   "staff_ot": 1644757.62,
+   "css_ot": 1215407.39,
+   "meal": 399505.5,
+   "transport": 292942.56,
+   "revenue": 5213583.8
+  },
+  {
+   "period": "2026-02",
+   "site": "PFC",
+   "staff_ot": 1339070.95,
+   "css_ot": 122920.93,
+   "electricity": 297643.0,
+   "meal": 338465.0,
+   "transport": 87097.32,
+   "security": 11787.63,
+   "revenue": 4934703.71
+  },
+  {
+   "period": "2026-02",
+   "site": "EGF",
+   "staff_ot": 902596.46,
+   "css_ot": 519708.47,
+   "electricity": 118832.0,
+   "meal": 545520.0,
+   "revenue": 2171156.58,
+   "demurrage": 154650.0,
+   "demurrage_rec": 169371.91
+  },
+  {
+   "period": "2026-02",
+   "site": "KFC",
+   "staff_ot": 1006795.51,
+   "css_ot": 25228.69,
+   "electricity": 161009.34,
+   "meal": 117530.0,
+   "security": 52800.0,
+   "revenue": 1842464.56
+  },
+  {
+   "period": "2026-02",
+   "site": "CSS",
+   "css_ot": 1045795.42,
+   "revenue": 1932311.6
+  },
+  {
+   "period": "2026-03",
+   "site": "OFC",
+   "staff_ot": 1967781.81,
+   "css_ot": 530609.89,
+   "meal": 526405.6,
+   "transport": 345779.6,
+   "revenue": 7756686.62
+  },
+  {
+   "period": "2026-03",
+   "site": "PFC",
+   "staff_ot": 1479538.77,
+   "css_ot": 298317.28,
+   "electricity": 309871.0,
+   "meal": 349950.0,
+   "transport": 105995.1,
+   "security": 13676.25,
+   "revenue": 4353994.92
+  },
+  {
+   "period": "2026-03",
+   "site": "EGF",
+   "staff_ot": 918794.03,
+   "css_ot": 526382.05,
+   "electricity": 134131.2,
+   "meal": 535440.0,
+   "revenue": 2729440.35,
+   "demurrage": 184075.0,
+   "demurrage_rec": 358473.15
+  },
+  {
+   "period": "2026-03",
+   "site": "KFC",
+   "css_ot": 126270.98
+  },
+  {
+   "period": "2026-03",
+   "site": "CSS",
+   "css_ot": 1314539.51,
+   "revenue": 1517801.96
+  },
+  {
+   "period": "2026-04",
+   "site": "OFC",
+   "staff_ot": 1674805.29,
+   "css_ot": 683441.55,
+   "meal": 436921.5,
+   "transport": 281086.63,
+   "revenue": 5279000.18
+  },
+  {
+   "period": "2026-04",
+   "site": "PFC",
+   "staff_ot": 1000152.22,
+   "css_ot": 143230.18,
+   "electricity": 388394.0,
+   "meal": 259570.0,
+   "transport": 59098.5,
+   "security": 13546.0,
+   "revenue": 3766197.95
+  },
+  {
+   "period": "2026-04",
+   "site": "EGF",
+   "staff_ot": 786542.77,
+   "css_ot": 412070.33,
+   "electricity": 141636.0,
+   "meal": 483120.0,
+   "revenue": 2109635.71,
+   "demurrage": 321075.0,
+   "demurrage_rec": 531261.75
+  },
+  {
+   "period": "2026-04",
+   "site": "KFC",
+   "css_ot": 80162.46
+  },
+  {
+   "period": "2026-04",
+   "site": "CSS",
+   "css_ot": 1104457.66,
+   "revenue": 1344626.56
+  },
+  {
+   "period": "2026-05",
+   "site": "OFC",
+   "staff_ot": 1494957.83,
+   "css_ot": 1044061.0,
+   "meal": 440066.5,
+   "transport": 349685.62,
+   "revenue": 3574001.14
+  },
+  {
+   "period": "2026-05",
+   "site": "PFC",
+   "staff_ot": 1066842.65,
+   "css_ot": 181790.0,
+   "electricity": 385378.0,
+   "meal": 315592.0,
+   "transport": 54550.0,
+   "security": 7380.83,
+   "revenue": 3525816.37
+  },
+  {
+   "period": "2026-05",
+   "site": "EGF",
+   "staff_ot": 778050.63,
+   "css_ot": 780720.0,
+   "electricity": 165492.6,
+   "meal": 689000.0,
+   "revenue": 2233286.13,
+   "demurrage": 480150.0,
+   "demurrage_rec": 545733.31,
+   "reported_total": 2218083.36
+  },
+  {
+   "period": "2026-05",
+   "site": "KFC",
+   "css_ot": 57365.0
+  },
+  {
+   "period": "2026-05",
+   "site": "CSS",
+   "css_ot": 1419720.89,
+   "revenue": 2063976.0
+  },
+  {
+   "period": "2026-06",
+   "site": "OFC",
+   "staff_ot": 1314531.22,
+   "css_ot": 514354.0,
+   "meal": 418513.55,
+   "transport": 220515.41,
+   "revenue": 5312024.22
+  },
+  {
+   "period": "2026-06",
+   "site": "PFC",
+   "staff_ot": 1212264.86,
+   "css_ot": 222207.49,
+   "electricity": 411022.0,
+   "meal": 404150.0,
+   "transport": 129382.8,
+   "security": 16281.25,
+   "revenue": 1525783.0
+  },
+  {
+   "period": "2026-06",
+   "site": "EGF",
+   "staff_ot": 835752.49,
+   "css_ot": 836525.4,
+   "electricity": 200655.0,
+   "meal": 847080.0,
+   "security": 9581.4,
+   "revenue": 2760171.13,
+   "demurrage": 917220.0,
+   "demurrage_rec": 551915.41
+  },
+  {
+   "period": "2026-06",
+   "site": "KFC",
+   "css_ot": 216501.28
+  },
+  {
+   "period": "2026-06",
+   "site": "CSS",
+   "css_ot": 1165235.9,
+   "revenue": 1789588.0
+  },
+  {
+   "period": "2026-07",
+   "site": "OFC",
+   "staff_ot": 1622921.27,
+   "css_ot": 981959.32,
+   "meal": 492924.0,
+   "transport": 347596.64,
+   "revenue": 5472621.61
+  },
+  {
+   "period": "2026-07",
+   "site": "PFC",
+   "staff_ot": 1207389.78,
+   "css_ot": 265209.49,
+   "electricity": 420964.0,
+   "meal": 336340.0,
+   "transport": 72620.13,
+   "security": 13676.25,
+   "revenue": 2805892.39
+  },
+  {
+   "period": "2026-07",
+   "site": "EGF",
+   "staff_ot": 1050403.41,
+   "css_ot": 793738.59,
+   "electricity": 196560.0,
+   "meal": 743600.0,
+   "security": 22037.22,
+   "revenue": 2096187.67,
+   "demurrage": 898390.0,
+   "demurrage_rec": 514237.8
+  },
+  {
+   "period": "2026-07",
+   "site": "KFC",
+   "css_ot": 367735.29
+  },
+  {
+   "period": "2026-07",
+   "site": "CSS",
+   "css_ot": 1279571.0,
+   "revenue": 2673222.0
+  },
+  {
+   "period": "2026-08",
+   "site": "OFC",
+   "staff_ot": 1417114.29,
+   "css_ot": 1622109.22,
+   "meal": 364325.5,
+   "transport": 214225.85,
+   "revenue": 5307277.82
+  },
+  {
+   "period": "2026-08",
+   "site": "PFC",
+   "staff_ot": 945587.27,
+   "css_ot": 239621.29,
+   "electricity": 339462.0,
+   "meal": 239910.0,
+   "transport": 52969.48,
+   "security": 11722.5,
+   "revenue": 3325808.32
+  },
+  {
+   "period": "2026-08",
+   "site": "EGF",
+   "css_ot": 1117014.0,
+   "electricity": 160032.6,
+   "meal": 609960.0,
+   "revenue": 2274085.69,
+   "demurrage": 569065.0,
+   "demurrage_rec": 321350.11
+  },
+  {
+   "period": "2026-08",
+   "site": "KFC",
+   "staff_ot": 1056164.45,
+   "css_ot": 48296.3,
+   "electricity": 58697.25,
+   "meal": 24800.0,
+   "security": 8800.0,
+   "revenue": 1202071.24
+  },
+  {
+   "period": "2026-08",
+   "site": "CSS",
+   "css_ot": 1261933.0,
+   "revenue": 3535079.0
+  },
+  {
+   "period": "2026-09",
+   "site": "OFC",
+   "staff_ot": 995030.9,
+   "css_ot": 1556876.79,
+   "meal": 255234.0,
+   "transport": 95855.49,
+   "revenue": 2253347.56
+  },
+  {
+   "period": "2026-09",
+   "site": "PFC",
+   "staff_ot": 740660.03,
+   "css_ot": 198644.29,
+   "electricity": 302554.0,
+   "meal": 144480.0,
+   "transport": 22612.01,
+   "security": 6729.58,
+   "revenue": 2291086.1
+  },
+  {
+   "period": "2026-09",
+   "site": "EGF",
+   "staff_ot": 1084762.29,
+   "css_ot": 1214332.0,
+   "electricity": 175020.3,
+   "meal": 856960.0,
+   "security": 7984.5,
+   "revenue": 3254838.77,
+   "demurrage": 1606515.0,
+   "demurrage_rec": 514739.33
+  },
+  {
+   "period": "2026-09",
+   "site": "KFC",
+   "staff_ot": 245825.45,
+   "css_ot": 72671.9,
+   "electricity": 63983.76,
+   "meal": 35600.0,
+   "transport": 8800.0,
+   "revenue": 1030112.13
+  },
+  {
+   "period": "2026-09",
+   "site": "CSS",
+   "css_ot": 1314543.0,
+   "revenue": 3323123.0
+  },
+  {
+   "period": "2026-10",
+   "site": "OFC",
+   "staff_ot": 1401155.0,
+   "css_ot": 504419.07,
+   "meal": 386163.0,
+   "transport": 193069.42,
+   "revenue": 3779993.68
+  },
+  {
+   "period": "2026-10",
+   "site": "PFC",
+   "staff_ot": 762110.12,
+   "css_ot": 130727.48,
+   "electricity": 266092.0,
+   "meal": 146690.0,
+   "transport": 26009.59,
+   "security": 1411.04,
+   "revenue": 1082975.53
+  },
+  {
+   "period": "2026-10",
+   "site": "EGF",
+   "css_ot": 660123.09
+  },
+  {
+   "period": "2026-10",
+   "site": "KFC",
+   "css_ot": 333020.88
+  },
+  {
+   "period": "2026-10",
+   "site": "LPSP",
+   "css_ot": 16150.9
+  },
+  {
+   "period": "2026-10",
+   "site": "CSS",
+   "css_ot": 1853663.91,
+   "revenue": 1116880.44
+  }
+ ]
+}

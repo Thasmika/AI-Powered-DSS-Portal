@@ -1,0 +1,13 @@
+{
+  "name": "dss-portal",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend && node services/control-tower/portal-build.mjs install",
+    "dev:api": "npm run dev --prefix backend",
+    "dev:web": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend && node services/control-tower/portal-build.mjs build",
+    "start": "npm start --prefix backend",
+    "m3:setup-db": "node services/control-tower/portal-setup-db.mjs",
+    "m3:build": "node services/control-tower/portal-build.mjs build"
+  }
+}

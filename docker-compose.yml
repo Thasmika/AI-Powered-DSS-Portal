@@ -1,0 +1,42 @@
+# DSS Portal
+#   1. Copy backend/.env.example to backend/.env and fill it in (JWT_SECRET, ADMIN_PASSWORD, ANTHROPIC_API_KEY, PUBLIC_URL).
+#   2. docker compose up -d --build
+#   3. Open http://<server>:5100   (change the host port with HOST_PORT=8080 docker compose up -d)
+
+services:
+  dss-portal:
+    build: .
+    image: dss-portal:latest
+    container_name: dss-portal
+    restart: unless-stopped
+    init: true # forwards stop signals to Node so the container stops cleanly
+    # Hardening: the app needs no Linux capabilities and must never gain privileges.
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    env_file:
+      - ./backend/.env
+    environment:
+      # The app always listens on 5100 inside the container; HOST_PORT picks the port on the server.
+      PORT: "5100"
+      NODE_ENV: production
+    ports:
+      - "${HOST_PORT:-5100}:5100"
+    volumes:
+      - dss-data:/app/backend/data
+    # Module 3 (Operations Control Tower) runs inside this container too, started by the portal.
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # ---------------------------------------------------------------------------
+  # MODULES: do NOT add services here.
+  # The portal and every module run in the ONE container above. The live server builds and starts only
+  # "dss-portal" (sudo appctl app13 rebuild), so a second service would never run there.
+  # A module that is its own program is built in the portal Dockerfile and started by the portal
+  # (like Module 3: services/control-tower, backend/src/m3/service.js). See README "Adding a new module".
+  # ---------------------------------------------------------------------------
+
+volumes:
+  dss-data:

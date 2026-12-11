@@ -1,0 +1,41 @@
+/* Module 1.1 - Generate Utilization Report (4 steps). Scoped under .gen. */
+.page.gen { grid-template-columns: minmax(0, 1fr); }
+
+.gen .gen-step-head { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 14px; }
+.gen .gen-step-head h3 { font-size: 15px; }
+.gen .gen-step-head p { margin: 3px 0 0; color: var(--muted); font-size: 13px; }
+.gen .gen-num { flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--brand-soft); color: var(--brand-deep); border: 1px solid var(--brand-line); display: grid; place-items: center; font-weight: 700; font-size: 13px; }
+.gen .gen-step.done .gen-num { background: var(--brand); border-color: var(--brand); color: #fff; }
+
+.gen .gen-drop { display: flex; flex-direction: column; gap: 4px; align-items: center; justify-content: center; padding: 22px 16px; border: 2px dashed #e3d6c8; border-radius: 12px; cursor: pointer; background: #fff; text-align: center; transition: border-color 0.15s, background 0.15s; }
+.gen .gen-drop.compact { padding: 14px 16px; margin-top: 12px; }
+.gen .gen-drop:hover, .gen .gen-drop.over { border-color: var(--brand); background: var(--brand-soft); }
+.gen .gen-drop:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+.gen .gen-sites { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 8px; margin-top: 14px; }
+.gen .gen-site { display: flex; gap: 10px; align-items: center; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; min-width: 0; }
+.gen .gen-site.ok { border-color: #a7e0bf; background: #f3fbf6; }
+.gen .gen-tick { flex: none; width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; font-size: 12px; font-weight: 700; color: #fff; }
+.gen .gen-site.ok .gen-tick { background: #34a36b; border-color: #34a36b; }
+.gen .gen-site-text { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.gen .gen-site-text strong { font-size: 13px; }
+.gen .gen-site-text .muted { font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.gen .gen-commit { display: flex; gap: 12px; align-items: center; justify-content: space-between; padding: 12px 14px; border: 1px solid #a7e0bf; background: #f3fbf6; border-radius: 10px; }
+.gen .gen-commit > div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.gen .gen-commit .muted { font-size: 12px; }
+.gen .gen-list { max-height: 360px; overflow: auto; margin-top: 10px; }
+
+.gen .gen-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+.gen .gen-hold input { width: 160px; }
+
+.gen .gen-preview { margin-top: 16px; display: flex; flex-direction: column; gap: 14px; }
+.gen .gen-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.gen .gen-sub { display: block; font-size: 11px; color: var(--muted); font-weight: 400; }
+.gen .gen-total td { font-weight: 700; background: var(--brand-soft); }
+.gen .gen-details summary { cursor: pointer; font-weight: 600; font-size: 13px; padding: 6px 0; }
+
+@media (max-width: 760px) {
+  .gen .gen-grid { grid-template-columns: 1fr; }
+  .gen .gen-sites { grid-template-columns: 1fr; }
+}
